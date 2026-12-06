@@ -310,7 +310,7 @@ The app needs only the files in the repository: model, results, `data/processed`
 
 ---
 
-## 10. Deployment note (Vercel)
+## 10. Deployment note (Vercel). Full steps: `docs/DEPLOYMENT.md`
 
 **Vercel cannot host this app as it is.** Streamlit needs a long-running Python server with a WebSocket connection; Vercel runs static sites and short serverless functions.
 

@@ -205,3 +205,11 @@ Newest entries at the bottom. Every entry records what was done, files touched, 
   - Credit and licence appear under the viewer, on the Conclusion page and in `docs/ASSET_CREDITS.md`.
   - Beside it, a short explanation of the five telemetry signals.
 - **Fix:** long KPI values (e.g. "Random Forest") now wrap in a smaller font instead of being cut off.
+
+## Checkpoint 15 — Deployment readiness (2026-12-06)
+- **Fresh-clone check:** the committed repository (cloned to a clean folder) passes all **53 tests**, including every app page. No file the app needs is missing from git.
+- **New `docs/DEPLOYMENT.md`:**
+  - step-by-step for **Streamlit Community Cloud**: repo `kenzyyy132/trackdna`, branch `main`, file `app.py`, Python 3.13, private / invite-only viewers;
+  - Hugging Face Spaces as the alternative;
+  - why Vercel cannot run Streamlit.
+- The deploy itself needs the repo owner's GitHub login at share.streamlit.io, so it cannot be done from the command line. It is left for the team, following the guide.

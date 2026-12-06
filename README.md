@@ -156,6 +156,7 @@ Feature engineering matters: with whole-lap statistics only, the Decision Tree r
 | `docs/ACADEMIC_REVIEW.md` | comparison with the Task 2/Task 3 reference notebooks and the requirements PDF (56 items) |
 | `notebooks/TRACK_DNA_Academic_Appendix.ipynb` | per-fold CV, mean ± SD, train–validation gaps, out-of-fold error analysis, full GridSearchCV tables, exploratory LR/SVM (development data only) |
 | `docs/DATA_DICTIONARY.md` | columns, units, roles |
+| `docs/DEPLOYMENT.md` | how to deploy the app (Streamlit Community Cloud; why not Vercel) |
 | `docs/CHATGPT_HANDOVER.md` | self-contained project report to continue the work with ChatGPT (Part 2), incl. deployment notes |
 | `docs/ASSET_CREDITS.md` | sources, creators and licences of the circuit photos and maps |
 | `docs/EXPERIMENT_LOG.md` | all experiments and decisions in order |
