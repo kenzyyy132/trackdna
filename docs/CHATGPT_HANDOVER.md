@@ -251,6 +251,8 @@ The app needs only the files in the repository: model, results, `data/processed`
 
 ## 8. The application (what each page shows)
 
+**On opening:** a race-start loading screen (five lights, lights out, the car launches; once per session).
+
 **Start:**
 - story and team (with an animated six-circuit lap replay);
 - Formula 1 primer;

@@ -17,9 +17,10 @@ import streamlit as st
 
 st.set_page_config(page_title="TRACK DNA · F1 Circuit Recognition", page_icon="🏁", layout="wide")
 
-from showcase.common import inject_css, load_model  # noqa: E402
+from showcase.common import inject_css, intro_overlay, load_model  # noqa: E402
 
 inject_css()
+intro_overlay()   # race-start loading screen, once per session
 try:
     ARTIFACT, _ = load_model()
 except FileNotFoundError as error:

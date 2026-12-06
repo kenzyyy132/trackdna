@@ -741,3 +741,91 @@ FEATURE_CHANGES = pd.DataFrame([
      "criterion; its mean season-CV accuracy (0.9888) is higher than N = 50 (0.9819) but lower than the "
      "combined set (0.9926) (Section 2.5 of the main notebook)"),
 ], columns=["Feature", "Change", "Reason"])
+
+
+# ============================================================================ intro: race-start loading screen
+INTRO_CAR = """
+<svg class="car" viewBox="0 0 330 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <g class="body">
+    <rect x="8" y="16" width="40" height="9" rx="2" fill="#E10600"/>
+    <rect x="8" y="27" width="40" height="5" rx="2" fill="#15161B"/>
+    <rect x="30" y="25" width="6" height="30" fill="#15161B"/>
+    <path d="M38 60 L60 44 L112 36 L132 28 L156 28 L168 40 L236 46 L296 56 L300 64 L60 68 Z" fill="#E10600"/>
+    <path d="M112 36 L132 28 L156 28 L168 40 L146 42 L126 40 Z" fill="#B00500"/>
+    <path d="M134 30 Q150 20 166 34" fill="none" stroke="#1C1D23" stroke-width="4" stroke-linecap="round"/>
+    <rect x="96" y="48" width="70" height="10" rx="5" fill="#15161B"/>
+    <text x="131" y="56.5" font-size="8" font-weight="900" font-style="italic" fill="#FFFFFF"
+          text-anchor="middle" font-family="Titillium Web, Segoe UI, sans-serif">TRACK/DNA</text>
+    <path d="M176 48 L290 58" stroke="#FFFFFF" stroke-width="2" opacity=".85"/>
+    <rect x="282" y="66" width="44" height="6" rx="2" fill="#15161B"/>
+    <rect x="300" y="60" width="26" height="5" rx="2" fill="#E10600"/>
+  </g>
+  <g class="wheel"><circle cx="72" cy="70" r="20" fill="#0B0B0E"/>
+    <circle cx="72" cy="70" r="11" fill="#2C2D35"/><circle cx="72" cy="70" r="20" fill="none" stroke="#FFB800" stroke-width="2" stroke-dasharray="10 9"/></g>
+  <g class="wheel"><circle cx="246" cy="72" r="17" fill="#0B0B0E"/>
+    <circle cx="246" cy="72" r="9" fill="#2C2D35"/><circle cx="246" cy="72" r="17" fill="none" stroke="#FFB800" stroke-width="2" stroke-dasharray="9 8"/></g>
+</svg>"""
+
+INTRO_CSS = """
+<style>
+.intro { position: fixed; inset: 0; z-index: 1000000; background: radial-gradient(900px 400px at 50% 30%, #1A0606, #08080B 70%);
+         display:flex; flex-direction:column; align-items:center; justify-content:center; overflow:hidden;
+         animation: introOut .6s ease-in 3.7s forwards; }
+.intro .brandmark { font-family:'Titillium Web','Segoe UI',sans-serif; font-size: clamp(2rem, 5vw, 3.6rem); font-weight:900;
+                    font-style:italic; color:#F5F5F7; letter-spacing:.05em; animation: fadeUp .6s ease-out both; }
+.intro .brandmark span { color:#E10600; }
+.intro .gantry { display:flex; gap: clamp(10px, 2vw, 22px); margin: 26px 0 14px 0; padding: 14px 22px; background:#111114;
+                 border:2px solid #24252C; border-radius: 10px; }
+.intro .gantry i { width: clamp(26px, 4vw, 46px); height: clamp(26px, 4vw, 46px); border-radius:50%; background:#2A0A08;
+                   border:3px solid #3A1414; display:block;
+                   animation: introOn .12s ease-in forwards, introOff .06s linear 2.6s forwards; }
+.intro .gantry i:nth-child(1) { animation-delay: .4s, 2.6s; } .intro .gantry i:nth-child(2) { animation-delay: .8s, 2.6s; }
+.intro .gantry i:nth-child(3) { animation-delay: 1.2s, 2.6s; } .intro .gantry i:nth-child(4) { animation-delay: 1.6s, 2.6s; }
+.intro .gantry i:nth-child(5) { animation-delay: 2.0s, 2.6s; }
+.intro .loadtxt { color:#9A9BA3; font-size:.8rem; letter-spacing:.3em; text-transform:uppercase; height: 1.2em; position:relative; }
+.intro .loadtxt b, .intro .loadtxt em { position:absolute; left:50%; transform:translateX(-50%); white-space:nowrap; font-style:normal; }
+.intro .loadtxt b { font-weight:400; animation: introHide .01s linear 2.6s forwards; }
+.intro .loadtxt em { color:#FFFFFF; font-weight:700; opacity:0; animation: introShow .2s ease-out 2.6s forwards; }
+.intro .bar { width: min(420px, 70vw); height: 4px; background:#24252C; border-radius: 4px; margin-top: 12px; overflow:hidden; }
+.intro .bar div { height:100%; width:0; background: linear-gradient(90deg, #B00500, #E10600, #FF6A5F);
+                  animation: introLoad 2.5s cubic-bezier(.4,.1,.3,1) .1s forwards; }
+.intro .grid { position:absolute; bottom: 18%; left:0; right:0; height: 120px; }
+.intro .grid::after { content:""; position:absolute; left:0; right:0; bottom: 6px; height: 3px;
+                      background: repeating-linear-gradient(90deg, #F5F5F7 0 22px, transparent 22px 44px); opacity:.25; }
+.intro .car { position:absolute; bottom: 10px; left: calc(50% - clamp(110px, 16vw, 170px)); width: clamp(220px, 32vw, 340px);
+              animation: introIdle .09s linear infinite, introLaunch 1.05s cubic-bezier(.55,0,.85,.25) 2.65s forwards; }
+.intro .car .wheel { transform-box: fill-box; transform-origin: center; animation: introSpin .35s linear infinite; }
+[data-testid="stElementContainer"]:has(.intro) { position:absolute; height:0; margin:0; }
+.intro .speedlines { position:absolute; bottom: 30px; left:0; right:0; height: 70px; opacity:0;
+                     background: repeating-linear-gradient(180deg, transparent 0 9px, rgba(225,6,0,.55) 9px 11px, transparent 11px 20px);
+                     -webkit-mask-image: linear-gradient(90deg, transparent, #000 30%, #000 70%, transparent);
+                     mask-image: linear-gradient(90deg, transparent, #000 30%, #000 70%, transparent);
+                     animation: introLines .9s ease-out 2.7s forwards; }
+@keyframes introOn { to { background:#E10600; border-color:#FF3B30; box-shadow: 0 0 18px 4px rgba(225,6,0,.75); } }
+@keyframes introOff { to { background:#2A0A08; border-color:#3A1414; box-shadow:none; } }
+@keyframes introLoad { to { width:100%; } }
+@keyframes introHide { to { opacity:0; } }
+@keyframes introShow { to { opacity:1; } }
+@keyframes introIdle { 0%,100% { transform: translate(0,0); } 50% { transform: translate(0.6px,-0.8px); } }
+@keyframes introLaunch { 0% { transform: translateX(0); } 100% { transform: translateX(120vw); } }
+@keyframes introSpin { to { transform: rotate(360deg); } }
+@keyframes introLines { 0% { opacity:0; transform: scaleX(.3); } 40% { opacity:1; } 100% { opacity:0; transform: scaleX(1.4); } }
+@keyframes introOut { to { opacity:0; visibility:hidden; pointer-events:none; } }
+@media (prefers-reduced-motion: reduce) { .intro { display:none !important; } }
+</style>
+"""
+
+
+def intro_overlay():
+    """Race-start loading screen: five lights, lights out, the car launches, the app appears (pure CSS/SVG, ~4 s).
+    Shown once per browser session (st.session_state)."""
+    if st.session_state.get("intro_shown"):
+        return
+    st.session_state["intro_shown"] = True
+    st.markdown(INTRO_CSS + '<div class="intro">'
+                '<div class="brandmark">TRACK<span>/</span>DNA</div>'
+                '<div class="gantry">' + "<i></i>" * 5 + '</div>'
+                '<div class="loadtxt"><b>Loading telemetry …</b><em>Lights out and away we go</em></div>'
+                '<div class="bar"><div></div></div>'
+                '<div class="grid"><div class="speedlines"></div>' + INTRO_CAR + '</div></div>',
+                unsafe_allow_html=True)

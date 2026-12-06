@@ -187,3 +187,14 @@ Newest entries at the bottom. Every entry records what was done, files touched, 
   - It un-ignores `data/raw/collection_log.csv`, which is metadata only and needed by the Dataset page.
   - Raw and cleaned telemetry stay local.
 - `pytest -q` → 53 passed. Browser check: all animations render, 0 exceptions. Model and evaluation files unchanged.
+
+## Checkpoint 13 — Race-start loading screen (2026-12-06)
+- New intro overlay (`showcase/common.py` → `intro_overlay()`, called in `app.py`), shown once per browser session for about 4 s. Pure CSS/SVG, no libraries.
+- Sequence:
+  - the TRACK/DNA wordmark appears;
+  - the five start lights come on one by one while a loading bar fills ("Loading telemetry …");
+  - lights out: "Lights out and away we go";
+  - the original TRACK/DNA car drawing launches off screen with speed lines;
+  - the overlay fades and leaves no layout gap.
+- Hidden for users with `prefers-reduced-motion`.
+- Browser check (Playwright, frames at 1.0 / 3.1 / 6.0 s): animation correct, the overlay is hidden afterwards, 0 exceptions. `pytest -q` → 53 passed.
