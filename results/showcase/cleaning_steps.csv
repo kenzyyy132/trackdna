@@ -1,0 +1,11 @@
+step,removed,remaining,rule
+Raw laps (32 sessions),0,9917,
+The timing system recorded a lap time,3013,6904,has_lap_time
+Not an out-lap from the pits or an in-lap into the pits,2380,4524,not_pit_lap
+FastF1 marks the lap timing as accurate (IsAccurate),2,4522,accurate_timing
+Lap time not deleted by race control (e.g. track limits),115,4407,not_deleted
+Track status was green for the whole lap (no yellow/SC/VSC/red),156,4251,green_flag
+Dry-weather slick tyres (soft/medium/hard),597,3654,slick_tyres
+No rainfall recorded during the lap,56,3598,no_rain
+Lap time within 107 % of the session's fastest clean lap (removes cool-down laps),1077,2521,push_lap
+Telemetry file missing for the lap,2,2519,telemetry_available

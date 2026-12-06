@@ -1,0 +1,7 @@
+{
+  "feature": "segment_30_mean_speed",
+  "threshold": 285.25,
+  "true": "Spa-Francorchamps",
+  "predicted": "Suzuka",
+  "fold": "fold 2: 2022\u21922023"
+}

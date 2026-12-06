@@ -1,0 +1,7 @@
+model,stage,train accuracy,CV accuracy,CV macro F1,2024 accuracy,2024 macro precision,2024 macro recall,2024 macro F1,fit seconds,predict ms/lap,complexity,best params
+Random Forest,Default,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.41889459999947576,0.11392215569168126,"100 trees, 1,228 nodes, mean depth 5.1",
+KNN,Tuned,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.07747519999975339,0.036031437124467935,stores 1231 laps x 273 features,"{'metric': 'euclidean', 'n_neighbors': 15, 'weights': 'uniform'}"
+Random Forest,Tuned,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.3290904000023147,0.06858263473376922,"100 trees, 1,228 nodes, mean depth 5.1","{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 100}"
+KNN,Default,1.0,0.9983261265671317,0.9982159276944038,1.0,1.0,1.0,1.0,0.049845100002130494,0.030703742513814757,stores 1231 laps x 273 features,
+Decision Tree,Default,1.0,0.9794117647058824,0.9693710277875489,0.9985029940119761,0.997716894977169,0.9978070175438596,0.9977468219532618,0.16768840000077034,0.01509775449154992,"depth 5, 6 leaves",
+Decision Tree,Tuned,1.0,0.992371705963939,0.9883442453755629,0.9940119760479041,0.9971751412429378,0.9903381642512077,0.993600374197389,0.1397595000016736,0.008384730540047621,"depth 3, 6 leaves","{'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2}"

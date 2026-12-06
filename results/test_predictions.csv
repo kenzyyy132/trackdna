@@ -1,0 +1,621 @@
+LapId,Season,Circuit,SessionName,Driver,Team,Predicted,Top score,Runner-up,Runner-up score,Margin,Correct
+2025_Bahrain_Qualifying_PIA_2,2025,Bahrain,Qualifying,PIA,McLaren,Bahrain,0.99,Suzuka,0.01,0.98,True
+2025_Bahrain_Qualifying_PIA_8,2025,Bahrain,Qualifying,PIA,McLaren,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_PIA_11,2025,Bahrain,Qualifying,PIA,McLaren,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_PIA_14,2025,Bahrain,Qualifying,PIA,McLaren,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_RUS_2,2025,Bahrain,Qualifying,RUS,Mercedes,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_RUS_5,2025,Bahrain,Qualifying,RUS,Mercedes,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_RUS_10,2025,Bahrain,Qualifying,RUS,Mercedes,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_RUS_13,2025,Bahrain,Qualifying,RUS,Mercedes,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_RUS_16,2025,Bahrain,Qualifying,RUS,Mercedes,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_RUS_19,2025,Bahrain,Qualifying,RUS,Mercedes,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_LEC_2,2025,Bahrain,Qualifying,LEC,Ferrari,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_LEC_6,2025,Bahrain,Qualifying,LEC,Ferrari,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_LEC_9,2025,Bahrain,Qualifying,LEC,Ferrari,Bahrain,0.99,Suzuka,0.01,0.98,True
+2025_Bahrain_Qualifying_LEC_12,2025,Bahrain,Qualifying,LEC,Ferrari,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_LEC_15,2025,Bahrain,Qualifying,LEC,Ferrari,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_ANT_2,2025,Bahrain,Qualifying,ANT,Mercedes,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_ANT_5,2025,Bahrain,Qualifying,ANT,Mercedes,Bahrain,0.98,Monza,0.02,0.96,True
+2025_Bahrain_Qualifying_ANT_10,2025,Bahrain,Qualifying,ANT,Mercedes,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_ANT_13,2025,Bahrain,Qualifying,ANT,Mercedes,Bahrain,0.99,Spa-Francorchamps,0.01,0.98,True
+2025_Bahrain_Qualifying_ANT_19,2025,Bahrain,Qualifying,ANT,Mercedes,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_GAS_2,2025,Bahrain,Qualifying,GAS,Alpine,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_GAS_5,2025,Bahrain,Qualifying,GAS,Alpine,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_GAS_9,2025,Bahrain,Qualifying,GAS,Alpine,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_GAS_12,2025,Bahrain,Qualifying,GAS,Alpine,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_GAS_15,2025,Bahrain,Qualifying,GAS,Alpine,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_GAS_18,2025,Bahrain,Qualifying,GAS,Alpine,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_NOR_2,2025,Bahrain,Qualifying,NOR,McLaren,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_NOR_8,2025,Bahrain,Qualifying,NOR,McLaren,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_NOR_11,2025,Bahrain,Qualifying,NOR,McLaren,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_NOR_14,2025,Bahrain,Qualifying,NOR,McLaren,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_NOR_17,2025,Bahrain,Qualifying,NOR,McLaren,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_VER_4,2025,Bahrain,Qualifying,VER,Red Bull Racing,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_VER_10,2025,Bahrain,Qualifying,VER,Red Bull Racing,Bahrain,0.99,Spa-Francorchamps,0.01,0.98,True
+2025_Bahrain_Qualifying_VER_13,2025,Bahrain,Qualifying,VER,Red Bull Racing,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_VER_16,2025,Bahrain,Qualifying,VER,Red Bull Racing,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_SAI_2,2025,Bahrain,Qualifying,SAI,Williams,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_SAI_5,2025,Bahrain,Qualifying,SAI,Williams,Bahrain,0.99,Silverstone,0.01,0.98,True
+2025_Bahrain_Qualifying_SAI_9,2025,Bahrain,Qualifying,SAI,Williams,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_SAI_12,2025,Bahrain,Qualifying,SAI,Williams,Bahrain,0.99,Suzuka,0.01,0.98,True
+2025_Bahrain_Qualifying_SAI_15,2025,Bahrain,Qualifying,SAI,Williams,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_SAI_18,2025,Bahrain,Qualifying,SAI,Williams,Bahrain,0.99,Suzuka,0.01,0.98,True
+2025_Bahrain_Qualifying_HAM_2,2025,Bahrain,Qualifying,HAM,Ferrari,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_HAM_5,2025,Bahrain,Qualifying,HAM,Ferrari,Bahrain,0.99,Spa-Francorchamps,0.01,0.98,True
+2025_Bahrain_Qualifying_HAM_11,2025,Bahrain,Qualifying,HAM,Ferrari,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_HAM_17,2025,Bahrain,Qualifying,HAM,Ferrari,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_TSU_5,2025,Bahrain,Qualifying,TSU,Red Bull Racing,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_TSU_10,2025,Bahrain,Qualifying,TSU,Red Bull Racing,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_TSU_13,2025,Bahrain,Qualifying,TSU,Red Bull Racing,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_TSU_16,2025,Bahrain,Qualifying,TSU,Red Bull Racing,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_DOO_2,2025,Bahrain,Qualifying,DOO,Alpine,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_DOO_5,2025,Bahrain,Qualifying,DOO,Alpine,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_DOO_9,2025,Bahrain,Qualifying,DOO,Alpine,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_DOO_12,2025,Bahrain,Qualifying,DOO,Alpine,Bahrain,0.99,Silverstone,0.01,0.98,True
+2025_Bahrain_Qualifying_HAD_2,2025,Bahrain,Qualifying,HAD,Racing Bulls,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_HAD_5,2025,Bahrain,Qualifying,HAD,Racing Bulls,Bahrain,0.99,Silverstone,0.01,0.98,True
+2025_Bahrain_Qualifying_HAD_11,2025,Bahrain,Qualifying,HAD,Racing Bulls,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_ALO_2,2025,Bahrain,Qualifying,ALO,Aston Martin,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_ALO_5,2025,Bahrain,Qualifying,ALO,Aston Martin,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_ALO_8,2025,Bahrain,Qualifying,ALO,Aston Martin,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_ALO_14,2025,Bahrain,Qualifying,ALO,Aston Martin,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_OCO_2,2025,Bahrain,Qualifying,OCO,Haas F1 Team,Bahrain,0.99,Monaco,0.01,0.98,True
+2025_Bahrain_Qualifying_OCO_5,2025,Bahrain,Qualifying,OCO,Haas F1 Team,Bahrain,0.99,Monaco,0.01,0.98,True
+2025_Bahrain_Qualifying_ALB_2,2025,Bahrain,Qualifying,ALB,Williams,Bahrain,0.99,Suzuka,0.01,0.98,True
+2025_Bahrain_Qualifying_ALB_5,2025,Bahrain,Qualifying,ALB,Williams,Bahrain,0.99,Spa-Francorchamps,0.01,0.98,True
+2025_Bahrain_Qualifying_HUL_2,2025,Bahrain,Qualifying,HUL,Kick Sauber,Bahrain,0.99,Spa-Francorchamps,0.01,0.98,True
+2025_Bahrain_Qualifying_HUL_5,2025,Bahrain,Qualifying,HUL,Kick Sauber,Bahrain,0.98,Spa-Francorchamps,0.01,0.97,True
+2025_Bahrain_Qualifying_HUL_13,2025,Bahrain,Qualifying,HUL,Kick Sauber,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_HUL_16,2025,Bahrain,Qualifying,HUL,Kick Sauber,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_LAW_2,2025,Bahrain,Qualifying,LAW,Racing Bulls,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_LAW_5,2025,Bahrain,Qualifying,LAW,Racing Bulls,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_BOR_2,2025,Bahrain,Qualifying,BOR,Kick Sauber,Bahrain,0.98,Monaco,0.02,0.96,True
+2025_Bahrain_Qualifying_BOR_5,2025,Bahrain,Qualifying,BOR,Kick Sauber,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_STR_5,2025,Bahrain,Qualifying,STR,Aston Martin,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_STR_8,2025,Bahrain,Qualifying,STR,Aston Martin,Bahrain,1.0,Monaco,0.0,1.0,True
+2025_Bahrain_Qualifying_BEA_2,2025,Bahrain,Qualifying,BEA,Haas F1 Team,Bahrain,0.98,Monaco,0.01,0.97,True
+2025_Bahrain_Qualifying_BEA_5,2025,Bahrain,Qualifying,BEA,Haas F1 Team,Bahrain,0.99,Silverstone,0.01,0.98,True
+2025_Monaco_Qualifying_NOR_2,2025,Monaco,Qualifying,NOR,McLaren,Monaco,0.99,Spa-Francorchamps,0.01,0.98,True
+2025_Monaco_Qualifying_NOR_4,2025,Monaco,Qualifying,NOR,McLaren,Monaco,0.95,Bahrain,0.02,0.9299999999999999,True
+2025_Monaco_Qualifying_NOR_6,2025,Monaco,Qualifying,NOR,McLaren,Monaco,0.98,Spa-Francorchamps,0.01,0.97,True
+2025_Monaco_Qualifying_NOR_10,2025,Monaco,Qualifying,NOR,McLaren,Monaco,0.99,Spa-Francorchamps,0.01,0.98,True
+2025_Monaco_Qualifying_NOR_13,2025,Monaco,Qualifying,NOR,McLaren,Monaco,0.98,Spa-Francorchamps,0.01,0.97,True
+2025_Monaco_Qualifying_NOR_16,2025,Monaco,Qualifying,NOR,McLaren,Monaco,0.98,Spa-Francorchamps,0.01,0.97,True
+2025_Monaco_Qualifying_NOR_18,2025,Monaco,Qualifying,NOR,McLaren,Monaco,0.99,Spa-Francorchamps,0.01,0.98,True
+2025_Monaco_Qualifying_NOR_21,2025,Monaco,Qualifying,NOR,McLaren,Monaco,0.98,Silverstone,0.01,0.97,True
+2025_Monaco_Qualifying_NOR_24,2025,Monaco,Qualifying,NOR,McLaren,Monaco,0.98,Spa-Francorchamps,0.01,0.97,True
+2025_Monaco_Qualifying_NOR_26,2025,Monaco,Qualifying,NOR,McLaren,Monaco,0.96,Spa-Francorchamps,0.02,0.94,True
+2025_Monaco_Qualifying_LEC_2,2025,Monaco,Qualifying,LEC,Ferrari,Monaco,0.99,Monza,0.01,0.98,True
+2025_Monaco_Qualifying_LEC_4,2025,Monaco,Qualifying,LEC,Ferrari,Monaco,0.99,Monza,0.01,0.98,True
+2025_Monaco_Qualifying_LEC_6,2025,Monaco,Qualifying,LEC,Ferrari,Monaco,0.97,Monza,0.01,0.96,True
+2025_Monaco_Qualifying_LEC_9,2025,Monaco,Qualifying,LEC,Ferrari,Monaco,0.97,Monza,0.01,0.96,True
+2025_Monaco_Qualifying_LEC_14,2025,Monaco,Qualifying,LEC,Ferrari,Monaco,0.94,Spa-Francorchamps,0.02,0.9199999999999999,True
+2025_Monaco_Qualifying_LEC_17,2025,Monaco,Qualifying,LEC,Ferrari,Monaco,0.97,Spa-Francorchamps,0.02,0.95,True
+2025_Monaco_Qualifying_LEC_20,2025,Monaco,Qualifying,LEC,Ferrari,Monaco,0.96,Spa-Francorchamps,0.02,0.94,True
+2025_Monaco_Qualifying_LEC_23,2025,Monaco,Qualifying,LEC,Ferrari,Monaco,0.98,Spa-Francorchamps,0.02,0.96,True
+2025_Monaco_Qualifying_LEC_26,2025,Monaco,Qualifying,LEC,Ferrari,Monaco,0.96,Spa-Francorchamps,0.02,0.94,True
+2025_Monaco_Qualifying_PIA_2,2025,Monaco,Qualifying,PIA,McLaren,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_PIA_4,2025,Monaco,Qualifying,PIA,McLaren,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_PIA_6,2025,Monaco,Qualifying,PIA,McLaren,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_PIA_9,2025,Monaco,Qualifying,PIA,McLaren,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_PIA_15,2025,Monaco,Qualifying,PIA,McLaren,Monaco,0.99,Suzuka,0.01,0.98,True
+2025_Monaco_Qualifying_PIA_18,2025,Monaco,Qualifying,PIA,McLaren,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_PIA_20,2025,Monaco,Qualifying,PIA,McLaren,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_PIA_23,2025,Monaco,Qualifying,PIA,McLaren,Monaco,0.99,Silverstone,0.01,0.98,True
+2025_Monaco_Qualifying_PIA_26,2025,Monaco,Qualifying,PIA,McLaren,Monaco,0.98,Silverstone,0.01,0.97,True
+2025_Monaco_Qualifying_PIA_28,2025,Monaco,Qualifying,PIA,McLaren,Monaco,0.99,Suzuka,0.01,0.98,True
+2025_Monaco_Qualifying_HAM_2,2025,Monaco,Qualifying,HAM,Ferrari,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_HAM_4,2025,Monaco,Qualifying,HAM,Ferrari,Monaco,0.99,Monza,0.01,0.98,True
+2025_Monaco_Qualifying_HAM_6,2025,Monaco,Qualifying,HAM,Ferrari,Monaco,0.99,Monza,0.01,0.98,True
+2025_Monaco_Qualifying_HAM_11,2025,Monaco,Qualifying,HAM,Ferrari,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_HAM_14,2025,Monaco,Qualifying,HAM,Ferrari,Monaco,0.94,Spa-Francorchamps,0.02,0.9199999999999999,True
+2025_Monaco_Qualifying_HAM_17,2025,Monaco,Qualifying,HAM,Ferrari,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_HAM_19,2025,Monaco,Qualifying,HAM,Ferrari,Monaco,0.98,Monza,0.01,0.97,True
+2025_Monaco_Qualifying_HAM_21,2025,Monaco,Qualifying,HAM,Ferrari,Monaco,0.99,Suzuka,0.01,0.98,True
+2025_Monaco_Qualifying_HAM_24,2025,Monaco,Qualifying,HAM,Ferrari,Monaco,0.99,Monza,0.01,0.98,True
+2025_Monaco_Qualifying_HAM_27,2025,Monaco,Qualifying,HAM,Ferrari,Monaco,0.96,Spa-Francorchamps,0.02,0.94,True
+2025_Monaco_Qualifying_VER_2,2025,Monaco,Qualifying,VER,Red Bull Racing,Monaco,0.99,Suzuka,0.01,0.98,True
+2025_Monaco_Qualifying_VER_4,2025,Monaco,Qualifying,VER,Red Bull Racing,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_VER_8,2025,Monaco,Qualifying,VER,Red Bull Racing,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_VER_11,2025,Monaco,Qualifying,VER,Red Bull Racing,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_VER_14,2025,Monaco,Qualifying,VER,Red Bull Racing,Monaco,0.98,Bahrain,0.01,0.97,True
+2025_Monaco_Qualifying_VER_17,2025,Monaco,Qualifying,VER,Red Bull Racing,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_VER_20,2025,Monaco,Qualifying,VER,Red Bull Racing,Monaco,0.99,Suzuka,0.01,0.98,True
+2025_Monaco_Qualifying_HAD_3,2025,Monaco,Qualifying,HAD,Racing Bulls,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_HAD_5,2025,Monaco,Qualifying,HAD,Racing Bulls,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_HAD_8,2025,Monaco,Qualifying,HAD,Racing Bulls,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_HAD_14,2025,Monaco,Qualifying,HAD,Racing Bulls,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_HAD_17,2025,Monaco,Qualifying,HAD,Racing Bulls,Monaco,0.98,Spa-Francorchamps,0.01,0.97,True
+2025_Monaco_Qualifying_HAD_20,2025,Monaco,Qualifying,HAD,Racing Bulls,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_HAD_26,2025,Monaco,Qualifying,HAD,Racing Bulls,Monaco,0.99,Suzuka,0.01,0.98,True
+2025_Monaco_Qualifying_ALO_3,2025,Monaco,Qualifying,ALO,Aston Martin,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_ALO_5,2025,Monaco,Qualifying,ALO,Aston Martin,Monaco,0.99,Monza,0.01,0.98,True
+2025_Monaco_Qualifying_ALO_11,2025,Monaco,Qualifying,ALO,Aston Martin,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_ALO_14,2025,Monaco,Qualifying,ALO,Aston Martin,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_ALO_19,2025,Monaco,Qualifying,ALO,Aston Martin,Monaco,0.99,Spa-Francorchamps,0.01,0.98,True
+2025_Monaco_Qualifying_ALO_21,2025,Monaco,Qualifying,ALO,Aston Martin,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_ALO_25,2025,Monaco,Qualifying,ALO,Aston Martin,Monaco,0.98,Monza,0.01,0.97,True
+2025_Monaco_Qualifying_ALO_29,2025,Monaco,Qualifying,ALO,Aston Martin,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_OCO_4,2025,Monaco,Qualifying,OCO,Haas F1 Team,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_OCO_6,2025,Monaco,Qualifying,OCO,Haas F1 Team,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_OCO_10,2025,Monaco,Qualifying,OCO,Haas F1 Team,Monaco,0.99,Spa-Francorchamps,0.01,0.98,True
+2025_Monaco_Qualifying_OCO_12,2025,Monaco,Qualifying,OCO,Haas F1 Team,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_OCO_15,2025,Monaco,Qualifying,OCO,Haas F1 Team,Monaco,0.99,Bahrain,0.01,0.98,True
+2025_Monaco_Qualifying_OCO_19,2025,Monaco,Qualifying,OCO,Haas F1 Team,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_OCO_23,2025,Monaco,Qualifying,OCO,Haas F1 Team,Monaco,0.99,Spa-Francorchamps,0.01,0.98,True
+2025_Monaco_Qualifying_OCO_27,2025,Monaco,Qualifying,OCO,Haas F1 Team,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_OCO_31,2025,Monaco,Qualifying,OCO,Haas F1 Team,Monaco,0.99,Spa-Francorchamps,0.01,0.98,True
+2025_Monaco_Qualifying_LAW_3,2025,Monaco,Qualifying,LAW,Racing Bulls,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_LAW_5,2025,Monaco,Qualifying,LAW,Racing Bulls,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_LAW_8,2025,Monaco,Qualifying,LAW,Racing Bulls,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_LAW_10,2025,Monaco,Qualifying,LAW,Racing Bulls,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_LAW_13,2025,Monaco,Qualifying,LAW,Racing Bulls,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_LAW_16,2025,Monaco,Qualifying,LAW,Racing Bulls,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_LAW_19,2025,Monaco,Qualifying,LAW,Racing Bulls,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_LAW_22,2025,Monaco,Qualifying,LAW,Racing Bulls,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_LAW_25,2025,Monaco,Qualifying,LAW,Racing Bulls,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_ALB_3,2025,Monaco,Qualifying,ALB,Williams,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_ALB_5,2025,Monaco,Qualifying,ALB,Williams,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_ALB_7,2025,Monaco,Qualifying,ALB,Williams,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_ALB_11,2025,Monaco,Qualifying,ALB,Williams,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_ALB_16,2025,Monaco,Qualifying,ALB,Williams,Monaco,0.99,Suzuka,0.01,0.98,True
+2025_Monaco_Qualifying_ALB_20,2025,Monaco,Qualifying,ALB,Williams,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_ALB_24,2025,Monaco,Qualifying,ALB,Williams,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_ALB_29,2025,Monaco,Qualifying,ALB,Williams,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_ALB_33,2025,Monaco,Qualifying,ALB,Williams,Monaco,0.99,Suzuka,0.01,0.98,True
+2025_Monaco_Qualifying_SAI_3,2025,Monaco,Qualifying,SAI,Williams,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_SAI_5,2025,Monaco,Qualifying,SAI,Williams,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_SAI_7,2025,Monaco,Qualifying,SAI,Williams,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_SAI_11,2025,Monaco,Qualifying,SAI,Williams,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_SAI_16,2025,Monaco,Qualifying,SAI,Williams,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_SAI_20,2025,Monaco,Qualifying,SAI,Williams,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_SAI_24,2025,Monaco,Qualifying,SAI,Williams,Monaco,0.96,Bahrain,0.02,0.94,True
+2025_Monaco_Qualifying_TSU_3,2025,Monaco,Qualifying,TSU,Red Bull Racing,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_TSU_5,2025,Monaco,Qualifying,TSU,Red Bull Racing,Monaco,0.99,Suzuka,0.01,0.98,True
+2025_Monaco_Qualifying_TSU_8,2025,Monaco,Qualifying,TSU,Red Bull Racing,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_TSU_10,2025,Monaco,Qualifying,TSU,Red Bull Racing,Monaco,0.99,Suzuka,0.01,0.98,True
+2025_Monaco_Qualifying_TSU_16,2025,Monaco,Qualifying,TSU,Red Bull Racing,Monaco,0.99,Suzuka,0.01,0.98,True
+2025_Monaco_Qualifying_TSU_19,2025,Monaco,Qualifying,TSU,Red Bull Racing,Monaco,0.99,Bahrain,0.01,0.98,True
+2025_Monaco_Qualifying_HUL_2,2025,Monaco,Qualifying,HUL,Kick Sauber,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_HUL_4,2025,Monaco,Qualifying,HUL,Kick Sauber,Monaco,0.97,Monza,0.01,0.96,True
+2025_Monaco_Qualifying_HUL_6,2025,Monaco,Qualifying,HUL,Kick Sauber,Monaco,0.99,Monza,0.01,0.98,True
+2025_Monaco_Qualifying_HUL_9,2025,Monaco,Qualifying,HUL,Kick Sauber,Monaco,0.95,Spa-Francorchamps,0.02,0.9299999999999999,True
+2025_Monaco_Qualifying_HUL_12,2025,Monaco,Qualifying,HUL,Kick Sauber,Monaco,0.99,Monza,0.01,0.98,True
+2025_Monaco_Qualifying_HUL_16,2025,Monaco,Qualifying,HUL,Kick Sauber,Monaco,0.96,Monza,0.01,0.95,True
+2025_Monaco_Qualifying_HUL_19,2025,Monaco,Qualifying,HUL,Kick Sauber,Monaco,0.96,Monza,0.01,0.95,True
+2025_Monaco_Qualifying_HUL_22,2025,Monaco,Qualifying,HUL,Kick Sauber,Monaco,0.99,Suzuka,0.01,0.98,True
+2025_Monaco_Qualifying_RUS_3,2025,Monaco,Qualifying,RUS,Mercedes,Monaco,0.99,Suzuka,0.01,0.98,True
+2025_Monaco_Qualifying_RUS_6,2025,Monaco,Qualifying,RUS,Mercedes,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_ANT_2,2025,Monaco,Qualifying,ANT,Mercedes,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_ANT_5,2025,Monaco,Qualifying,ANT,Mercedes,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_ANT_8,2025,Monaco,Qualifying,ANT,Mercedes,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_BOR_2,2025,Monaco,Qualifying,BOR,Kick Sauber,Monaco,0.97,Monza,0.01,0.96,True
+2025_Monaco_Qualifying_BOR_6,2025,Monaco,Qualifying,BOR,Kick Sauber,Monaco,0.97,Monza,0.01,0.96,True
+2025_Monaco_Qualifying_BOR_9,2025,Monaco,Qualifying,BOR,Kick Sauber,Monaco,0.97,Monza,0.01,0.96,True
+2025_Monaco_Qualifying_BOR_12,2025,Monaco,Qualifying,BOR,Kick Sauber,Monaco,0.99,Monza,0.01,0.98,True
+2025_Monaco_Qualifying_BEA_2,2025,Monaco,Qualifying,BEA,Haas F1 Team,Monaco,0.99,Monza,0.01,0.98,True
+2025_Monaco_Qualifying_BEA_4,2025,Monaco,Qualifying,BEA,Haas F1 Team,Monaco,0.99,Monza,0.01,0.98,True
+2025_Monaco_Qualifying_BEA_6,2025,Monaco,Qualifying,BEA,Haas F1 Team,Monaco,0.97,Spa-Francorchamps,0.02,0.95,True
+2025_Monaco_Qualifying_BEA_12,2025,Monaco,Qualifying,BEA,Haas F1 Team,Monaco,0.99,Monza,0.01,0.98,True
+2025_Monaco_Qualifying_GAS_4,2025,Monaco,Qualifying,GAS,Alpine,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_GAS_8,2025,Monaco,Qualifying,GAS,Alpine,Monaco,0.99,Suzuka,0.01,0.98,True
+2025_Monaco_Qualifying_GAS_10,2025,Monaco,Qualifying,GAS,Alpine,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_STR_3,2025,Monaco,Qualifying,STR,Aston Martin,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_STR_6,2025,Monaco,Qualifying,STR,Aston Martin,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_STR_9,2025,Monaco,Qualifying,STR,Aston Martin,Monaco,0.99,Suzuka,0.01,0.98,True
+2025_Monaco_Qualifying_COL_4,2025,Monaco,Qualifying,COL,Alpine,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_COL_6,2025,Monaco,Qualifying,COL,Alpine,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_COL_9,2025,Monaco,Qualifying,COL,Alpine,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monaco_Qualifying_COL_11,2025,Monaco,Qualifying,COL,Alpine,Monaco,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_VER_2,2025,Monza,Qualifying,VER,Red Bull Racing,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_VER_5,2025,Monza,Qualifying,VER,Red Bull Racing,Monza,0.95,Monaco,0.05,0.8999999999999999,True
+2025_Monza_Qualifying_VER_8,2025,Monza,Qualifying,VER,Red Bull Racing,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_VER_11,2025,Monza,Qualifying,VER,Red Bull Racing,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_VER_14,2025,Monza,Qualifying,VER,Red Bull Racing,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_VER_17,2025,Monza,Qualifying,VER,Red Bull Racing,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_NOR_2,2025,Monza,Qualifying,NOR,McLaren,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_NOR_6,2025,Monza,Qualifying,NOR,McLaren,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_NOR_11,2025,Monza,Qualifying,NOR,McLaren,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_NOR_14,2025,Monza,Qualifying,NOR,McLaren,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_NOR_17,2025,Monza,Qualifying,NOR,McLaren,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_NOR_20,2025,Monza,Qualifying,NOR,McLaren,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_PIA_2,2025,Monza,Qualifying,PIA,McLaren,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_PIA_6,2025,Monza,Qualifying,PIA,McLaren,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_PIA_9,2025,Monza,Qualifying,PIA,McLaren,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_PIA_12,2025,Monza,Qualifying,PIA,McLaren,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_PIA_15,2025,Monza,Qualifying,PIA,McLaren,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_PIA_18,2025,Monza,Qualifying,PIA,McLaren,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_LEC_2,2025,Monza,Qualifying,LEC,Ferrari,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_LEC_5,2025,Monza,Qualifying,LEC,Ferrari,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_LEC_10,2025,Monza,Qualifying,LEC,Ferrari,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_LEC_13,2025,Monza,Qualifying,LEC,Ferrari,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_LEC_16,2025,Monza,Qualifying,LEC,Ferrari,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_LEC_19,2025,Monza,Qualifying,LEC,Ferrari,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_HAM_2,2025,Monza,Qualifying,HAM,Ferrari,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_HAM_5,2025,Monza,Qualifying,HAM,Ferrari,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_HAM_10,2025,Monza,Qualifying,HAM,Ferrari,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_HAM_13,2025,Monza,Qualifying,HAM,Ferrari,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_HAM_16,2025,Monza,Qualifying,HAM,Ferrari,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_HAM_19,2025,Monza,Qualifying,HAM,Ferrari,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_RUS_2,2025,Monza,Qualifying,RUS,Mercedes,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_RUS_5,2025,Monza,Qualifying,RUS,Mercedes,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_RUS_8,2025,Monza,Qualifying,RUS,Mercedes,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_RUS_11,2025,Monza,Qualifying,RUS,Mercedes,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_RUS_14,2025,Monza,Qualifying,RUS,Mercedes,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_RUS_17,2025,Monza,Qualifying,RUS,Mercedes,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_ANT_3,2025,Monza,Qualifying,ANT,Mercedes,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_ANT_6,2025,Monza,Qualifying,ANT,Mercedes,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_ANT_9,2025,Monza,Qualifying,ANT,Mercedes,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_ANT_12,2025,Monza,Qualifying,ANT,Mercedes,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_ANT_15,2025,Monza,Qualifying,ANT,Mercedes,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_ANT_18,2025,Monza,Qualifying,ANT,Mercedes,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_ANT_21,2025,Monza,Qualifying,ANT,Mercedes,Monza,0.99,Bahrain,0.01,0.98,True
+2025_Monza_Qualifying_BOR_2,2025,Monza,Qualifying,BOR,Kick Sauber,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_BOR_5,2025,Monza,Qualifying,BOR,Kick Sauber,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_BOR_8,2025,Monza,Qualifying,BOR,Kick Sauber,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_BOR_11,2025,Monza,Qualifying,BOR,Kick Sauber,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_BOR_14,2025,Monza,Qualifying,BOR,Kick Sauber,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_BOR_17,2025,Monza,Qualifying,BOR,Kick Sauber,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_BOR_20,2025,Monza,Qualifying,BOR,Kick Sauber,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_ALO_2,2025,Monza,Qualifying,ALO,Aston Martin,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_ALO_5,2025,Monza,Qualifying,ALO,Aston Martin,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_ALO_10,2025,Monza,Qualifying,ALO,Aston Martin,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_ALO_13,2025,Monza,Qualifying,ALO,Aston Martin,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_ALO_16,2025,Monza,Qualifying,ALO,Aston Martin,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_ALO_19,2025,Monza,Qualifying,ALO,Aston Martin,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_TSU_2,2025,Monza,Qualifying,TSU,Red Bull Racing,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_TSU_5,2025,Monza,Qualifying,TSU,Red Bull Racing,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_TSU_8,2025,Monza,Qualifying,TSU,Red Bull Racing,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_TSU_11,2025,Monza,Qualifying,TSU,Red Bull Racing,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_TSU_14,2025,Monza,Qualifying,TSU,Red Bull Racing,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_TSU_17,2025,Monza,Qualifying,TSU,Red Bull Racing,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_BEA_2,2025,Monza,Qualifying,BEA,Haas F1 Team,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_BEA_5,2025,Monza,Qualifying,BEA,Haas F1 Team,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_BEA_8,2025,Monza,Qualifying,BEA,Haas F1 Team,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_BEA_11,2025,Monza,Qualifying,BEA,Haas F1 Team,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_BEA_14,2025,Monza,Qualifying,BEA,Haas F1 Team,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_HUL_2,2025,Monza,Qualifying,HUL,Kick Sauber,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_HUL_5,2025,Monza,Qualifying,HUL,Kick Sauber,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_HUL_8,2025,Monza,Qualifying,HUL,Kick Sauber,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_HUL_11,2025,Monza,Qualifying,HUL,Kick Sauber,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_HUL_14,2025,Monza,Qualifying,HUL,Kick Sauber,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_SAI_5,2025,Monza,Qualifying,SAI,Williams,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_SAI_9,2025,Monza,Qualifying,SAI,Williams,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_SAI_12,2025,Monza,Qualifying,SAI,Williams,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_SAI_15,2025,Monza,Qualifying,SAI,Williams,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_SAI_18,2025,Monza,Qualifying,SAI,Williams,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_ALB_3,2025,Monza,Qualifying,ALB,Williams,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_ALB_6,2025,Monza,Qualifying,ALB,Williams,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_ALB_9,2025,Monza,Qualifying,ALB,Williams,Monza,0.99,Suzuka,0.01,0.98,True
+2025_Monza_Qualifying_ALB_12,2025,Monza,Qualifying,ALB,Williams,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_ALB_15,2025,Monza,Qualifying,ALB,Williams,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_OCO_2,2025,Monza,Qualifying,OCO,Haas F1 Team,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_OCO_5,2025,Monza,Qualifying,OCO,Haas F1 Team,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_OCO_8,2025,Monza,Qualifying,OCO,Haas F1 Team,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_OCO_11,2025,Monza,Qualifying,OCO,Haas F1 Team,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_OCO_14,2025,Monza,Qualifying,OCO,Haas F1 Team,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_HAD_2,2025,Monza,Qualifying,HAD,Racing Bulls,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_HAD_5,2025,Monza,Qualifying,HAD,Racing Bulls,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_STR_2,2025,Monza,Qualifying,STR,Aston Martin,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_STR_5,2025,Monza,Qualifying,STR,Aston Martin,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_STR_8,2025,Monza,Qualifying,STR,Aston Martin,Monza,0.99,Silverstone,0.01,0.98,True
+2025_Monza_Qualifying_COL_2,2025,Monza,Qualifying,COL,Alpine,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_COL_5,2025,Monza,Qualifying,COL,Alpine,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_COL_8,2025,Monza,Qualifying,COL,Alpine,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_GAS_2,2025,Monza,Qualifying,GAS,Alpine,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_GAS_5,2025,Monza,Qualifying,GAS,Alpine,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_GAS_8,2025,Monza,Qualifying,GAS,Alpine,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Monza_Qualifying_LAW_2,2025,Monza,Qualifying,LAW,Racing Bulls,Monza,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_VER_2,2025,Silverstone,Qualifying,VER,Red Bull Racing,Silverstone,0.99,Suzuka,0.01,0.98,True
+2025_Silverstone_Qualifying_VER_5,2025,Silverstone,Qualifying,VER,Red Bull Racing,Silverstone,0.99,Suzuka,0.01,0.98,True
+2025_Silverstone_Qualifying_VER_8,2025,Silverstone,Qualifying,VER,Red Bull Racing,Silverstone,0.97,Suzuka,0.02,0.95,True
+2025_Silverstone_Qualifying_VER_11,2025,Silverstone,Qualifying,VER,Red Bull Racing,Silverstone,0.97,Suzuka,0.02,0.95,True
+2025_Silverstone_Qualifying_VER_14,2025,Silverstone,Qualifying,VER,Red Bull Racing,Silverstone,0.96,Suzuka,0.02,0.94,True
+2025_Silverstone_Qualifying_VER_17,2025,Silverstone,Qualifying,VER,Red Bull Racing,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_PIA_2,2025,Silverstone,Qualifying,PIA,McLaren,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_PIA_8,2025,Silverstone,Qualifying,PIA,McLaren,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_PIA_11,2025,Silverstone,Qualifying,PIA,McLaren,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_PIA_14,2025,Silverstone,Qualifying,PIA,McLaren,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_PIA_17,2025,Silverstone,Qualifying,PIA,McLaren,Silverstone,0.97,Suzuka,0.02,0.95,True
+2025_Silverstone_Qualifying_PIA_20,2025,Silverstone,Qualifying,PIA,McLaren,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_NOR_2,2025,Silverstone,Qualifying,NOR,McLaren,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_NOR_7,2025,Silverstone,Qualifying,NOR,McLaren,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_NOR_10,2025,Silverstone,Qualifying,NOR,McLaren,Silverstone,0.99,Suzuka,0.01,0.98,True
+2025_Silverstone_Qualifying_NOR_13,2025,Silverstone,Qualifying,NOR,McLaren,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_NOR_16,2025,Silverstone,Qualifying,NOR,McLaren,Silverstone,0.97,Suzuka,0.02,0.95,True
+2025_Silverstone_Qualifying_NOR_19,2025,Silverstone,Qualifying,NOR,McLaren,Silverstone,0.97,Suzuka,0.02,0.95,True
+2025_Silverstone_Qualifying_RUS_2,2025,Silverstone,Qualifying,RUS,Mercedes,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_RUS_6,2025,Silverstone,Qualifying,RUS,Mercedes,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_RUS_9,2025,Silverstone,Qualifying,RUS,Mercedes,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_RUS_15,2025,Silverstone,Qualifying,RUS,Mercedes,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_RUS_18,2025,Silverstone,Qualifying,RUS,Mercedes,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_HAM_2,2025,Silverstone,Qualifying,HAM,Ferrari,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_HAM_6,2025,Silverstone,Qualifying,HAM,Ferrari,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_HAM_9,2025,Silverstone,Qualifying,HAM,Ferrari,Silverstone,0.99,Monza,0.01,0.98,True
+2025_Silverstone_Qualifying_HAM_12,2025,Silverstone,Qualifying,HAM,Ferrari,Silverstone,0.99,Suzuka,0.01,0.98,True
+2025_Silverstone_Qualifying_HAM_15,2025,Silverstone,Qualifying,HAM,Ferrari,Silverstone,0.96,Monza,0.02,0.94,True
+2025_Silverstone_Qualifying_HAM_18,2025,Silverstone,Qualifying,HAM,Ferrari,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_LEC_2,2025,Silverstone,Qualifying,LEC,Ferrari,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_LEC_8,2025,Silverstone,Qualifying,LEC,Ferrari,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_LEC_11,2025,Silverstone,Qualifying,LEC,Ferrari,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_LEC_14,2025,Silverstone,Qualifying,LEC,Ferrari,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_LEC_17,2025,Silverstone,Qualifying,LEC,Ferrari,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_LEC_20,2025,Silverstone,Qualifying,LEC,Ferrari,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_ANT_2,2025,Silverstone,Qualifying,ANT,Mercedes,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_ANT_5,2025,Silverstone,Qualifying,ANT,Mercedes,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_ANT_8,2025,Silverstone,Qualifying,ANT,Mercedes,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_ANT_11,2025,Silverstone,Qualifying,ANT,Mercedes,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_ANT_14,2025,Silverstone,Qualifying,ANT,Mercedes,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_ANT_17,2025,Silverstone,Qualifying,ANT,Mercedes,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_BEA_2,2025,Silverstone,Qualifying,BEA,Haas F1 Team,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_BEA_5,2025,Silverstone,Qualifying,BEA,Haas F1 Team,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_BEA_8,2025,Silverstone,Qualifying,BEA,Haas F1 Team,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_BEA_11,2025,Silverstone,Qualifying,BEA,Haas F1 Team,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_BEA_14,2025,Silverstone,Qualifying,BEA,Haas F1 Team,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_BEA_17,2025,Silverstone,Qualifying,BEA,Haas F1 Team,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_ALO_2,2025,Silverstone,Qualifying,ALO,Aston Martin,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_ALO_5,2025,Silverstone,Qualifying,ALO,Aston Martin,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_ALO_8,2025,Silverstone,Qualifying,ALO,Aston Martin,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_ALO_11,2025,Silverstone,Qualifying,ALO,Aston Martin,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_ALO_14,2025,Silverstone,Qualifying,ALO,Aston Martin,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_GAS_2,2025,Silverstone,Qualifying,GAS,Alpine,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_GAS_5,2025,Silverstone,Qualifying,GAS,Alpine,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_GAS_8,2025,Silverstone,Qualifying,GAS,Alpine,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_GAS_11,2025,Silverstone,Qualifying,GAS,Alpine,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_GAS_14,2025,Silverstone,Qualifying,GAS,Alpine,Silverstone,0.99,Suzuka,0.01,0.98,True
+2025_Silverstone_Qualifying_GAS_17,2025,Silverstone,Qualifying,GAS,Alpine,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_GAS_20,2025,Silverstone,Qualifying,GAS,Alpine,Silverstone,0.99,Suzuka,0.01,0.98,True
+2025_Silverstone_Qualifying_SAI_2,2025,Silverstone,Qualifying,SAI,Williams,Silverstone,0.99,Suzuka,0.01,0.98,True
+2025_Silverstone_Qualifying_SAI_5,2025,Silverstone,Qualifying,SAI,Williams,Silverstone,0.99,Suzuka,0.01,0.98,True
+2025_Silverstone_Qualifying_SAI_8,2025,Silverstone,Qualifying,SAI,Williams,Silverstone,0.99,Suzuka,0.01,0.98,True
+2025_Silverstone_Qualifying_SAI_11,2025,Silverstone,Qualifying,SAI,Williams,Silverstone,0.99,Suzuka,0.01,0.98,True
+2025_Silverstone_Qualifying_TSU_3,2025,Silverstone,Qualifying,TSU,Red Bull Racing,Silverstone,0.99,Suzuka,0.01,0.98,True
+2025_Silverstone_Qualifying_TSU_6,2025,Silverstone,Qualifying,TSU,Red Bull Racing,Silverstone,0.99,Suzuka,0.01,0.98,True
+2025_Silverstone_Qualifying_TSU_9,2025,Silverstone,Qualifying,TSU,Red Bull Racing,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_TSU_12,2025,Silverstone,Qualifying,TSU,Red Bull Racing,Silverstone,0.98,Monza,0.01,0.97,True
+2025_Silverstone_Qualifying_HAD_2,2025,Silverstone,Qualifying,HAD,Racing Bulls,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_HAD_5,2025,Silverstone,Qualifying,HAD,Racing Bulls,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_HAD_8,2025,Silverstone,Qualifying,HAD,Racing Bulls,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_HAD_11,2025,Silverstone,Qualifying,HAD,Racing Bulls,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_ALB_2,2025,Silverstone,Qualifying,ALB,Williams,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_ALB_6,2025,Silverstone,Qualifying,ALB,Williams,Silverstone,0.99,Suzuka,0.01,0.98,True
+2025_Silverstone_Qualifying_ALB_9,2025,Silverstone,Qualifying,ALB,Williams,Silverstone,0.98,Spa-Francorchamps,0.01,0.97,True
+2025_Silverstone_Qualifying_ALB_12,2025,Silverstone,Qualifying,ALB,Williams,Silverstone,0.99,Suzuka,0.01,0.98,True
+2025_Silverstone_Qualifying_OCO_2,2025,Silverstone,Qualifying,OCO,Haas F1 Team,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_OCO_5,2025,Silverstone,Qualifying,OCO,Haas F1 Team,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_OCO_8,2025,Silverstone,Qualifying,OCO,Haas F1 Team,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_OCO_11,2025,Silverstone,Qualifying,OCO,Haas F1 Team,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_LAW_2,2025,Silverstone,Qualifying,LAW,Racing Bulls,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_LAW_5,2025,Silverstone,Qualifying,LAW,Racing Bulls,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_BOR_2,2025,Silverstone,Qualifying,BOR,Kick Sauber,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_BOR_8,2025,Silverstone,Qualifying,BOR,Kick Sauber,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_STR_2,2025,Silverstone,Qualifying,STR,Aston Martin,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_STR_8,2025,Silverstone,Qualifying,STR,Aston Martin,Silverstone,0.99,Monza,0.01,0.98,True
+2025_Silverstone_Qualifying_HUL_2,2025,Silverstone,Qualifying,HUL,Kick Sauber,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_HUL_8,2025,Silverstone,Qualifying,HUL,Kick Sauber,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Silverstone_Qualifying_COL_2,2025,Silverstone,Qualifying,COL,Alpine,Silverstone,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_NOR_2,2025,Spa-Francorchamps,Qualifying,NOR,McLaren,Spa-Francorchamps,0.94,Silverstone,0.06,0.8799999999999999,True
+2025_Spa-Francorchamps_Qualifying_NOR_5,2025,Spa-Francorchamps,Qualifying,NOR,McLaren,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_NOR_10,2025,Spa-Francorchamps,Qualifying,NOR,McLaren,Spa-Francorchamps,0.97,Silverstone,0.03,0.94,True
+2025_Spa-Francorchamps_Qualifying_NOR_13,2025,Spa-Francorchamps,Qualifying,NOR,McLaren,Spa-Francorchamps,0.97,Silverstone,0.03,0.94,True
+2025_Spa-Francorchamps_Qualifying_NOR_16,2025,Spa-Francorchamps,Qualifying,NOR,McLaren,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_NOR_19,2025,Spa-Francorchamps,Qualifying,NOR,McLaren,Spa-Francorchamps,0.98,Silverstone,0.02,0.96,True
+2025_Spa-Francorchamps_Qualifying_PIA_2,2025,Spa-Francorchamps,Qualifying,PIA,McLaren,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_PIA_5,2025,Spa-Francorchamps,Qualifying,PIA,McLaren,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_PIA_8,2025,Spa-Francorchamps,Qualifying,PIA,McLaren,Spa-Francorchamps,0.98,Silverstone,0.02,0.96,True
+2025_Spa-Francorchamps_Qualifying_PIA_11,2025,Spa-Francorchamps,Qualifying,PIA,McLaren,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_PIA_14,2025,Spa-Francorchamps,Qualifying,PIA,McLaren,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_PIA_17,2025,Spa-Francorchamps,Qualifying,PIA,McLaren,Spa-Francorchamps,0.98,Silverstone,0.02,0.96,True
+2025_Spa-Francorchamps_Qualifying_PIA_20,2025,Spa-Francorchamps,Qualifying,PIA,McLaren,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_LEC_4,2025,Spa-Francorchamps,Qualifying,LEC,Ferrari,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_LEC_9,2025,Spa-Francorchamps,Qualifying,LEC,Ferrari,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_LEC_14,2025,Spa-Francorchamps,Qualifying,LEC,Ferrari,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_LEC_17,2025,Spa-Francorchamps,Qualifying,LEC,Ferrari,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_VER_2,2025,Spa-Francorchamps,Qualifying,VER,Red Bull Racing,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_VER_5,2025,Spa-Francorchamps,Qualifying,VER,Red Bull Racing,Spa-Francorchamps,0.93,Silverstone,0.07,0.8600000000000001,True
+2025_Spa-Francorchamps_Qualifying_VER_8,2025,Spa-Francorchamps,Qualifying,VER,Red Bull Racing,Spa-Francorchamps,0.93,Silverstone,0.07,0.8600000000000001,True
+2025_Spa-Francorchamps_Qualifying_VER_11,2025,Spa-Francorchamps,Qualifying,VER,Red Bull Racing,Spa-Francorchamps,0.93,Silverstone,0.07,0.8600000000000001,True
+2025_Spa-Francorchamps_Qualifying_VER_14,2025,Spa-Francorchamps,Qualifying,VER,Red Bull Racing,Spa-Francorchamps,0.92,Silverstone,0.08,0.8400000000000001,True
+2025_Spa-Francorchamps_Qualifying_ALB_4,2025,Spa-Francorchamps,Qualifying,ALB,Williams,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_ALB_7,2025,Spa-Francorchamps,Qualifying,ALB,Williams,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_ALB_10,2025,Spa-Francorchamps,Qualifying,ALB,Williams,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_ALB_13,2025,Spa-Francorchamps,Qualifying,ALB,Williams,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_ALB_16,2025,Spa-Francorchamps,Qualifying,ALB,Williams,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_ALB_19,2025,Spa-Francorchamps,Qualifying,ALB,Williams,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_RUS_2,2025,Spa-Francorchamps,Qualifying,RUS,Mercedes,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_RUS_5,2025,Spa-Francorchamps,Qualifying,RUS,Mercedes,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_RUS_8,2025,Spa-Francorchamps,Qualifying,RUS,Mercedes,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_RUS_11,2025,Spa-Francorchamps,Qualifying,RUS,Mercedes,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_RUS_14,2025,Spa-Francorchamps,Qualifying,RUS,Mercedes,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_RUS_17,2025,Spa-Francorchamps,Qualifying,RUS,Mercedes,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_TSU_2,2025,Spa-Francorchamps,Qualifying,TSU,Red Bull Racing,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_TSU_5,2025,Spa-Francorchamps,Qualifying,TSU,Red Bull Racing,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_TSU_8,2025,Spa-Francorchamps,Qualifying,TSU,Red Bull Racing,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_TSU_13,2025,Spa-Francorchamps,Qualifying,TSU,Red Bull Racing,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_TSU_16,2025,Spa-Francorchamps,Qualifying,TSU,Red Bull Racing,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_HAD_3,2025,Spa-Francorchamps,Qualifying,HAD,Racing Bulls,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_HAD_6,2025,Spa-Francorchamps,Qualifying,HAD,Racing Bulls,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_HAD_9,2025,Spa-Francorchamps,Qualifying,HAD,Racing Bulls,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_HAD_12,2025,Spa-Francorchamps,Qualifying,HAD,Racing Bulls,Spa-Francorchamps,0.97,Silverstone,0.03,0.94,True
+2025_Spa-Francorchamps_Qualifying_HAD_15,2025,Spa-Francorchamps,Qualifying,HAD,Racing Bulls,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_HAD_18,2025,Spa-Francorchamps,Qualifying,HAD,Racing Bulls,Spa-Francorchamps,0.96,Silverstone,0.04,0.9199999999999999,True
+2025_Spa-Francorchamps_Qualifying_LAW_4,2025,Spa-Francorchamps,Qualifying,LAW,Racing Bulls,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_LAW_7,2025,Spa-Francorchamps,Qualifying,LAW,Racing Bulls,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_LAW_10,2025,Spa-Francorchamps,Qualifying,LAW,Racing Bulls,Spa-Francorchamps,0.98,Silverstone,0.02,0.96,True
+2025_Spa-Francorchamps_Qualifying_LAW_13,2025,Spa-Francorchamps,Qualifying,LAW,Racing Bulls,Spa-Francorchamps,0.93,Silverstone,0.07,0.8600000000000001,True
+2025_Spa-Francorchamps_Qualifying_LAW_16,2025,Spa-Francorchamps,Qualifying,LAW,Racing Bulls,Spa-Francorchamps,0.97,Silverstone,0.03,0.94,True
+2025_Spa-Francorchamps_Qualifying_LAW_19,2025,Spa-Francorchamps,Qualifying,LAW,Racing Bulls,Spa-Francorchamps,0.93,Silverstone,0.07,0.8600000000000001,True
+2025_Spa-Francorchamps_Qualifying_BOR_2,2025,Spa-Francorchamps,Qualifying,BOR,Kick Sauber,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_BOR_5,2025,Spa-Francorchamps,Qualifying,BOR,Kick Sauber,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_BOR_8,2025,Spa-Francorchamps,Qualifying,BOR,Kick Sauber,Spa-Francorchamps,0.97,Silverstone,0.03,0.94,True
+2025_Spa-Francorchamps_Qualifying_BOR_11,2025,Spa-Francorchamps,Qualifying,BOR,Kick Sauber,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_BOR_17,2025,Spa-Francorchamps,Qualifying,BOR,Kick Sauber,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_OCO_4,2025,Spa-Francorchamps,Qualifying,OCO,Haas F1 Team,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_OCO_7,2025,Spa-Francorchamps,Qualifying,OCO,Haas F1 Team,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_OCO_10,2025,Spa-Francorchamps,Qualifying,OCO,Haas F1 Team,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_OCO_13,2025,Spa-Francorchamps,Qualifying,OCO,Haas F1 Team,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_BEA_4,2025,Spa-Francorchamps,Qualifying,BEA,Haas F1 Team,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_BEA_7,2025,Spa-Francorchamps,Qualifying,BEA,Haas F1 Team,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_BEA_12,2025,Spa-Francorchamps,Qualifying,BEA,Haas F1 Team,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_GAS_4,2025,Spa-Francorchamps,Qualifying,GAS,Alpine,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_GAS_7,2025,Spa-Francorchamps,Qualifying,GAS,Alpine,Spa-Francorchamps,0.93,Silverstone,0.07,0.8600000000000001,True
+2025_Spa-Francorchamps_Qualifying_GAS_10,2025,Spa-Francorchamps,Qualifying,GAS,Alpine,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_GAS_13,2025,Spa-Francorchamps,Qualifying,GAS,Alpine,Spa-Francorchamps,0.97,Silverstone,0.03,0.94,True
+2025_Spa-Francorchamps_Qualifying_HUL_4,2025,Spa-Francorchamps,Qualifying,HUL,Kick Sauber,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_HUL_7,2025,Spa-Francorchamps,Qualifying,HUL,Kick Sauber,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_HUL_10,2025,Spa-Francorchamps,Qualifying,HUL,Kick Sauber,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_HUL_13,2025,Spa-Francorchamps,Qualifying,HUL,Kick Sauber,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_SAI_4,2025,Spa-Francorchamps,Qualifying,SAI,Williams,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_SAI_9,2025,Spa-Francorchamps,Qualifying,SAI,Williams,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_SAI_12,2025,Spa-Francorchamps,Qualifying,SAI,Williams,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_HAM_4,2025,Spa-Francorchamps,Qualifying,HAM,Ferrari,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_COL_4,2025,Spa-Francorchamps,Qualifying,COL,Alpine,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_COL_7,2025,Spa-Francorchamps,Qualifying,COL,Alpine,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_ANT_2,2025,Spa-Francorchamps,Qualifying,ANT,Mercedes,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_Qualifying_ANT_5,2025,Spa-Francorchamps,Qualifying,ANT,Mercedes,Spa-Francorchamps,0.98,Silverstone,0.02,0.96,True
+2025_Spa-Francorchamps_Qualifying_ALO_4,2025,Spa-Francorchamps,Qualifying,ALO,Aston Martin,Spa-Francorchamps,0.98,Silverstone,0.02,0.96,True
+2025_Spa-Francorchamps_Qualifying_ALO_7,2025,Spa-Francorchamps,Qualifying,ALO,Aston Martin,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_STR_4,2025,Spa-Francorchamps,Qualifying,STR,Aston Martin,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_Qualifying_STR_7,2025,Spa-Francorchamps,Qualifying,STR,Aston Martin,Spa-Francorchamps,0.99,Monza,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_PIA_2,2025,Spa-Francorchamps,Sprint Qualifying,PIA,McLaren,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_PIA_7,2025,Spa-Francorchamps,Sprint Qualifying,PIA,McLaren,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_PIA_10,2025,Spa-Francorchamps,Sprint Qualifying,PIA,McLaren,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_VER_2,2025,Spa-Francorchamps,Sprint Qualifying,VER,Red Bull Racing,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_VER_5,2025,Spa-Francorchamps,Sprint Qualifying,VER,Red Bull Racing,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_VER_8,2025,Spa-Francorchamps,Sprint Qualifying,VER,Red Bull Racing,Spa-Francorchamps,0.97,Silverstone,0.03,0.94,True
+2025_Spa-Francorchamps_SprintQualifying_NOR_2,2025,Spa-Francorchamps,Sprint Qualifying,NOR,McLaren,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_NOR_5,2025,Spa-Francorchamps,Sprint Qualifying,NOR,McLaren,Spa-Francorchamps,0.98,Silverstone,0.02,0.96,True
+2025_Spa-Francorchamps_SprintQualifying_NOR_8,2025,Spa-Francorchamps,Sprint Qualifying,NOR,McLaren,Spa-Francorchamps,0.96,Silverstone,0.04,0.9199999999999999,True
+2025_Spa-Francorchamps_SprintQualifying_NOR_11,2025,Spa-Francorchamps,Sprint Qualifying,NOR,McLaren,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_RUS_2,2025,Spa-Francorchamps,Sprint Qualifying,RUS,Mercedes,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_RUS_7,2025,Spa-Francorchamps,Sprint Qualifying,RUS,Mercedes,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_LEC_2,2025,Spa-Francorchamps,Sprint Qualifying,LEC,Ferrari,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_LEC_5,2025,Spa-Francorchamps,Sprint Qualifying,LEC,Ferrari,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_LEC_8,2025,Spa-Francorchamps,Sprint Qualifying,LEC,Ferrari,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_LEC_11,2025,Spa-Francorchamps,Sprint Qualifying,LEC,Ferrari,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_ANT_5,2025,Spa-Francorchamps,Sprint Qualifying,ANT,Mercedes,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_HAM_2,2025,Spa-Francorchamps,Sprint Qualifying,HAM,Ferrari,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_STR_2,2025,Spa-Francorchamps,Sprint Qualifying,STR,Aston Martin,Spa-Francorchamps,0.98,Silverstone,0.02,0.96,True
+2025_Spa-Francorchamps_SprintQualifying_STR_4,2025,Spa-Francorchamps,Sprint Qualifying,STR,Aston Martin,Spa-Francorchamps,0.99,Monaco,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_STR_7,2025,Spa-Francorchamps,Sprint Qualifying,STR,Aston Martin,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_ALO_2,2025,Spa-Francorchamps,Sprint Qualifying,ALO,Aston Martin,Spa-Francorchamps,0.93,Silverstone,0.07,0.8600000000000001,True
+2025_Spa-Francorchamps_SprintQualifying_ALO_6,2025,Spa-Francorchamps,Sprint Qualifying,ALO,Aston Martin,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_HAD_2,2025,Spa-Francorchamps,Sprint Qualifying,HAD,Racing Bulls,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_HAD_7,2025,Spa-Francorchamps,Sprint Qualifying,HAD,Racing Bulls,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_HAD_10,2025,Spa-Francorchamps,Sprint Qualifying,HAD,Racing Bulls,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_SAI_2,2025,Spa-Francorchamps,Sprint Qualifying,SAI,Williams,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_SAI_7,2025,Spa-Francorchamps,Sprint Qualifying,SAI,Williams,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_SAI_10,2025,Spa-Francorchamps,Sprint Qualifying,SAI,Williams,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_ALB_2,2025,Spa-Francorchamps,Sprint Qualifying,ALB,Williams,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_BOR_2,2025,Spa-Francorchamps,Sprint Qualifying,BOR,Kick Sauber,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_BOR_8,2025,Spa-Francorchamps,Sprint Qualifying,BOR,Kick Sauber,Spa-Francorchamps,0.97,Silverstone,0.03,0.94,True
+2025_Spa-Francorchamps_SprintQualifying_BOR_11,2025,Spa-Francorchamps,Sprint Qualifying,BOR,Kick Sauber,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_HUL_2,2025,Spa-Francorchamps,Sprint Qualifying,HUL,Kick Sauber,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_LAW_2,2025,Spa-Francorchamps,Sprint Qualifying,LAW,Racing Bulls,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_LAW_8,2025,Spa-Francorchamps,Sprint Qualifying,LAW,Racing Bulls,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_OCO_2,2025,Spa-Francorchamps,Sprint Qualifying,OCO,Haas F1 Team,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_OCO_8,2025,Spa-Francorchamps,Sprint Qualifying,OCO,Haas F1 Team,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_OCO_11,2025,Spa-Francorchamps,Sprint Qualifying,OCO,Haas F1 Team,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_GAS_2,2025,Spa-Francorchamps,Sprint Qualifying,GAS,Alpine,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_GAS_8,2025,Spa-Francorchamps,Sprint Qualifying,GAS,Alpine,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_GAS_11,2025,Spa-Francorchamps,Sprint Qualifying,GAS,Alpine,Spa-Francorchamps,0.97,Silverstone,0.03,0.94,True
+2025_Spa-Francorchamps_SprintQualifying_TSU_2,2025,Spa-Francorchamps,Sprint Qualifying,TSU,Red Bull Racing,Spa-Francorchamps,0.99,Silverstone,0.01,0.98,True
+2025_Spa-Francorchamps_SprintQualifying_TSU_8,2025,Spa-Francorchamps,Sprint Qualifying,TSU,Red Bull Racing,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_COL_2,2025,Spa-Francorchamps,Sprint Qualifying,COL,Alpine,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_COL_5,2025,Spa-Francorchamps,Sprint Qualifying,COL,Alpine,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_BEA_8,2025,Spa-Francorchamps,Sprint Qualifying,BEA,Haas F1 Team,Spa-Francorchamps,1.0,Bahrain,0.0,1.0,True
+2025_Spa-Francorchamps_SprintQualifying_BEA_11,2025,Spa-Francorchamps,Sprint Qualifying,BEA,Haas F1 Team,Spa-Francorchamps,0.98,Silverstone,0.02,0.96,True
+2025_Suzuka_Qualifying_VER_2,2025,Suzuka,Qualifying,VER,Red Bull Racing,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_VER_5,2025,Suzuka,Qualifying,VER,Red Bull Racing,Suzuka,0.97,Monza,0.02,0.95,True
+2025_Suzuka_Qualifying_VER_8,2025,Suzuka,Qualifying,VER,Red Bull Racing,Suzuka,0.96,Bahrain,0.03,0.9299999999999999,True
+2025_Suzuka_Qualifying_VER_13,2025,Suzuka,Qualifying,VER,Red Bull Racing,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_VER_16,2025,Suzuka,Qualifying,VER,Red Bull Racing,Suzuka,0.99,Silverstone,0.01,0.98,True
+2025_Suzuka_Qualifying_NOR_2,2025,Suzuka,Qualifying,NOR,McLaren,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_NOR_5,2025,Suzuka,Qualifying,NOR,McLaren,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_NOR_8,2025,Suzuka,Qualifying,NOR,McLaren,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_NOR_11,2025,Suzuka,Qualifying,NOR,McLaren,Suzuka,0.97,Bahrain,0.03,0.94,True
+2025_Suzuka_Qualifying_NOR_14,2025,Suzuka,Qualifying,NOR,McLaren,Suzuka,0.98,Bahrain,0.01,0.97,True
+2025_Suzuka_Qualifying_PIA_2,2025,Suzuka,Qualifying,PIA,McLaren,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_PIA_5,2025,Suzuka,Qualifying,PIA,McLaren,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_PIA_8,2025,Suzuka,Qualifying,PIA,McLaren,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_PIA_11,2025,Suzuka,Qualifying,PIA,McLaren,Suzuka,0.99,Silverstone,0.01,0.98,True
+2025_Suzuka_Qualifying_PIA_14,2025,Suzuka,Qualifying,PIA,McLaren,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_PIA_17,2025,Suzuka,Qualifying,PIA,McLaren,Suzuka,0.98,Silverstone,0.02,0.96,True
+2025_Suzuka_Qualifying_LEC_2,2025,Suzuka,Qualifying,LEC,Ferrari,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_LEC_5,2025,Suzuka,Qualifying,LEC,Ferrari,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_LEC_8,2025,Suzuka,Qualifying,LEC,Ferrari,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_LEC_11,2025,Suzuka,Qualifying,LEC,Ferrari,Suzuka,0.99,Bahrain,0.01,0.98,True
+2025_Suzuka_Qualifying_LEC_14,2025,Suzuka,Qualifying,LEC,Ferrari,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_LEC_17,2025,Suzuka,Qualifying,LEC,Ferrari,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_LEC_20,2025,Suzuka,Qualifying,LEC,Ferrari,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_RUS_2,2025,Suzuka,Qualifying,RUS,Mercedes,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_RUS_5,2025,Suzuka,Qualifying,RUS,Mercedes,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_RUS_8,2025,Suzuka,Qualifying,RUS,Mercedes,Suzuka,0.93,Bahrain,0.03,0.9,True
+2025_Suzuka_Qualifying_RUS_13,2025,Suzuka,Qualifying,RUS,Mercedes,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_RUS_16,2025,Suzuka,Qualifying,RUS,Mercedes,Suzuka,0.99,Silverstone,0.01,0.98,True
+2025_Suzuka_Qualifying_ANT_2,2025,Suzuka,Qualifying,ANT,Mercedes,Suzuka,0.99,Bahrain,0.01,0.98,True
+2025_Suzuka_Qualifying_ANT_5,2025,Suzuka,Qualifying,ANT,Mercedes,Suzuka,0.99,Bahrain,0.01,0.98,True
+2025_Suzuka_Qualifying_ANT_8,2025,Suzuka,Qualifying,ANT,Mercedes,Suzuka,0.95,Bahrain,0.05,0.8999999999999999,True
+2025_Suzuka_Qualifying_ANT_11,2025,Suzuka,Qualifying,ANT,Mercedes,Suzuka,0.99,Bahrain,0.01,0.98,True
+2025_Suzuka_Qualifying_ANT_14,2025,Suzuka,Qualifying,ANT,Mercedes,Suzuka,0.97,Bahrain,0.03,0.94,True
+2025_Suzuka_Qualifying_ANT_17,2025,Suzuka,Qualifying,ANT,Mercedes,Suzuka,0.99,Bahrain,0.01,0.98,True
+2025_Suzuka_Qualifying_HAD_2,2025,Suzuka,Qualifying,HAD,Racing Bulls,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_HAD_5,2025,Suzuka,Qualifying,HAD,Racing Bulls,Suzuka,0.98,Bahrain,0.01,0.97,True
+2025_Suzuka_Qualifying_HAD_8,2025,Suzuka,Qualifying,HAD,Racing Bulls,Suzuka,0.98,Bahrain,0.01,0.97,True
+2025_Suzuka_Qualifying_HAD_11,2025,Suzuka,Qualifying,HAD,Racing Bulls,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_HAD_14,2025,Suzuka,Qualifying,HAD,Racing Bulls,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_HAD_17,2025,Suzuka,Qualifying,HAD,Racing Bulls,Suzuka,0.99,Monza,0.01,0.98,True
+2025_Suzuka_Qualifying_HAM_2,2025,Suzuka,Qualifying,HAM,Ferrari,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_HAM_5,2025,Suzuka,Qualifying,HAM,Ferrari,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_HAM_8,2025,Suzuka,Qualifying,HAM,Ferrari,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_HAM_11,2025,Suzuka,Qualifying,HAM,Ferrari,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_HAM_14,2025,Suzuka,Qualifying,HAM,Ferrari,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_HAM_19,2025,Suzuka,Qualifying,HAM,Ferrari,Suzuka,0.98,Bahrain,0.01,0.97,True
+2025_Suzuka_Qualifying_HAM_22,2025,Suzuka,Qualifying,HAM,Ferrari,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_ALB_2,2025,Suzuka,Qualifying,ALB,Williams,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_ALB_5,2025,Suzuka,Qualifying,ALB,Williams,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_ALB_8,2025,Suzuka,Qualifying,ALB,Williams,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_ALB_13,2025,Suzuka,Qualifying,ALB,Williams,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_ALB_16,2025,Suzuka,Qualifying,ALB,Williams,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_ALB_19,2025,Suzuka,Qualifying,ALB,Williams,Suzuka,0.95,Bahrain,0.03,0.9199999999999999,True
+2025_Suzuka_Qualifying_BEA_2,2025,Suzuka,Qualifying,BEA,Haas F1 Team,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_BEA_5,2025,Suzuka,Qualifying,BEA,Haas F1 Team,Suzuka,0.99,Monza,0.01,0.98,True
+2025_Suzuka_Qualifying_BEA_8,2025,Suzuka,Qualifying,BEA,Haas F1 Team,Suzuka,0.99,Monaco,0.01,0.98,True
+2025_Suzuka_Qualifying_BEA_11,2025,Suzuka,Qualifying,BEA,Haas F1 Team,Suzuka,0.99,Bahrain,0.01,0.98,True
+2025_Suzuka_Qualifying_BEA_14,2025,Suzuka,Qualifying,BEA,Haas F1 Team,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_BEA_17,2025,Suzuka,Qualifying,BEA,Haas F1 Team,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_BEA_20,2025,Suzuka,Qualifying,BEA,Haas F1 Team,Suzuka,0.99,Monza,0.01,0.98,True
+2025_Suzuka_Qualifying_GAS_2,2025,Suzuka,Qualifying,GAS,Alpine,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_GAS_5,2025,Suzuka,Qualifying,GAS,Alpine,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_GAS_8,2025,Suzuka,Qualifying,GAS,Alpine,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_GAS_11,2025,Suzuka,Qualifying,GAS,Alpine,Suzuka,0.98,Bahrain,0.02,0.96,True
+2025_Suzuka_Qualifying_SAI_2,2025,Suzuka,Qualifying,SAI,Williams,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_SAI_5,2025,Suzuka,Qualifying,SAI,Williams,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_SAI_8,2025,Suzuka,Qualifying,SAI,Williams,Suzuka,0.98,Bahrain,0.02,0.96,True
+2025_Suzuka_Qualifying_SAI_11,2025,Suzuka,Qualifying,SAI,Williams,Suzuka,0.98,Bahrain,0.02,0.96,True
+2025_Suzuka_Qualifying_SAI_14,2025,Suzuka,Qualifying,SAI,Williams,Suzuka,0.98,Bahrain,0.02,0.96,True
+2025_Suzuka_Qualifying_ALO_2,2025,Suzuka,Qualifying,ALO,Aston Martin,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_ALO_5,2025,Suzuka,Qualifying,ALO,Aston Martin,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_ALO_8,2025,Suzuka,Qualifying,ALO,Aston Martin,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_ALO_11,2025,Suzuka,Qualifying,ALO,Aston Martin,Suzuka,0.97,Bahrain,0.02,0.95,True
+2025_Suzuka_Qualifying_LAW_2,2025,Suzuka,Qualifying,LAW,Racing Bulls,Suzuka,0.9,Silverstone,0.08,0.8200000000000001,True
+2025_Suzuka_Qualifying_LAW_5,2025,Suzuka,Qualifying,LAW,Racing Bulls,Suzuka,0.94,Silverstone,0.04,0.8999999999999999,True
+2025_Suzuka_Qualifying_LAW_8,2025,Suzuka,Qualifying,LAW,Racing Bulls,Suzuka,0.94,Silverstone,0.04,0.8999999999999999,True
+2025_Suzuka_Qualifying_LAW_11,2025,Suzuka,Qualifying,LAW,Racing Bulls,Suzuka,0.97,Monza,0.03,0.94,True
+2025_Suzuka_Qualifying_TSU_2,2025,Suzuka,Qualifying,TSU,Red Bull Racing,Suzuka,0.99,Silverstone,0.01,0.98,True
+2025_Suzuka_Qualifying_TSU_5,2025,Suzuka,Qualifying,TSU,Red Bull Racing,Suzuka,0.98,Bahrain,0.01,0.97,True
+2025_Suzuka_Qualifying_TSU_8,2025,Suzuka,Qualifying,TSU,Red Bull Racing,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_TSU_11,2025,Suzuka,Qualifying,TSU,Red Bull Racing,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_HUL_2,2025,Suzuka,Qualifying,HUL,Kick Sauber,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_HUL_5,2025,Suzuka,Qualifying,HUL,Kick Sauber,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_HUL_8,2025,Suzuka,Qualifying,HUL,Kick Sauber,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_BOR_2,2025,Suzuka,Qualifying,BOR,Kick Sauber,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_BOR_5,2025,Suzuka,Qualifying,BOR,Kick Sauber,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_BOR_8,2025,Suzuka,Qualifying,BOR,Kick Sauber,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_OCO_2,2025,Suzuka,Qualifying,OCO,Haas F1 Team,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_OCO_5,2025,Suzuka,Qualifying,OCO,Haas F1 Team,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_OCO_8,2025,Suzuka,Qualifying,OCO,Haas F1 Team,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_DOO_2,2025,Suzuka,Qualifying,DOO,Alpine,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_DOO_5,2025,Suzuka,Qualifying,DOO,Alpine,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_DOO_8,2025,Suzuka,Qualifying,DOO,Alpine,Suzuka,1.0,Bahrain,0.0,1.0,True
+2025_Suzuka_Qualifying_STR_2,2025,Suzuka,Qualifying,STR,Aston Martin,Suzuka,1.0,Bahrain,0.0,1.0,True

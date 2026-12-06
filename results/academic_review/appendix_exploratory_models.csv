@@ -1,0 +1,7 @@
+model,role,fold 1 F1,fold 2 F1,CV macro F1 (mean ± SD),train accuracy,2024 accuracy,2024 macro F1,2024 errors
+KNN,required,0.9987011093136906,0.997730746075117,0.9982 ± 0.0005,1.0,1.0,1.0,0
+Decision Tree,required,1.0,0.9387420555750977,0.9694 ± 0.0306,1.0,0.9985029940119761,0.9977468219532618,1
+Random Forest,required,1.0,1.0,1.0000 ± 0.0000,1.0,1.0,1.0,0
+Logistic Regression,exploratory,1.0,1.0,1.0000 ± 0.0000,1.0,1.0,1.0,0
+SVM (RBF),exploratory,0.9910889877583261,0.9914528415546848,0.9913 ± 0.0002,1.0,0.9940119760479041,0.9926068724563285,4
+SVM (linear),exploratory,1.0,1.0,1.0000 ± 0.0000,1.0,1.0,1.0,0

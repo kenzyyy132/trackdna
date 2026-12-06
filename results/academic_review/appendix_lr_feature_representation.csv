@@ -1,0 +1,10 @@
+features,model,CV macro F1 (mean ± SD),CV macro F1,2024 macro F1,2024 errors
+Statistical (23),Logistic Regression,0.9896 ± 0.0053,0.9895835071153061,0.9909565671438242,6
+Statistical (23),Random Forest,0.9923 ± 0.0063,0.9922819146665203,0.9881076834375575,8
+Statistical (23),Decision Tree,0.9262 ± 0.0340,0.9262334857032202,0.9163236771572553,42
+Segments N=50 (250),Logistic Regression,1.0000 ± 0.0000,1.0,1.0,0
+Segments N=50 (250),Random Forest,1.0000 ± 0.0000,1.0,1.0,0
+Segments N=50 (250),Decision Tree,0.9386 ± 0.0236,0.9385813597063895,0.9977468219532618,1
+Combined (273),Logistic Regression,1.0000 ± 0.0000,1.0,1.0,0
+Combined (273),Random Forest,1.0000 ± 0.0000,1.0,1.0,0
+Combined (273),Decision Tree,0.9694 ± 0.0306,0.9693710277875489,0.9977468219532618,1

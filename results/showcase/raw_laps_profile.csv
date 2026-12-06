@@ -1,0 +1,30 @@
+column,dtype,non-null,missing,missing %,unique,example
+Season,int64,7832,0,0.0,3,2022
+Circuit,str,7832,0,0.0,6,Bahrain
+EventName,str,7832,0,0.0,6,Bahrain Grand Prix
+SessionName,str,7832,0,0.0,5,Qualifying
+Driver,str,7832,0,0.0,26,LEC
+DriverNumber,int64,7832,0,0.0,27,16
+Team,str,7832,0,0.0,12,Ferrari
+LapNumber,int64,7832,0,0.0,30,1
+LapTime_s,float64,5519,2313,29.53,5271,91.471
+LapStart_s,float64,7832,0,0.0,7824,1285.144
+LapEnd_s,float64,7832,0,0.0,7827,1404.977
+Compound,str,7832,0,0.0,6,SOFT
+TyreLife,int64,7832,0,0.0,24,1
+FreshTyre,bool,7832,0,0.0,2,True
+Stint,int64,7832,0,0.0,8,1
+TrackStatus,int64,7832,0,0.0,7,1
+IsAccurate,bool,7832,0,0.0,2,False
+Deleted,bool,7832,0,0.0,2,False
+DeletedReason,object,91,7741,98.84,58,TRACK LIMITS AT TURN 5
+IsPersonalBest,object,7831,1,0.01,2,False
+QualifyingPart,str,5896,1936,24.72,6,Q1
+Rainfall,bool,7832,0,0.0,2,False
+TrackTemp,float64,7832,0,0.0,206,26.0
+AirTemp,float64,7832,0,0.0,130,19.5
+PitOutLap,bool,7832,0,0.0,2,True
+PitInLap,bool,7832,0,0.0,2,False
+SourceURL,str,7832,0,0.0,25,https://raw.githubusercontent.com/TracingInsights/2022/main/
+LapId,str,7832,0,0.0,7832,2022_Bahrain_Qualifying_LEC_1
+SessionId,str,7832,0,0.0,25,2022_Bahrain_Qualifying

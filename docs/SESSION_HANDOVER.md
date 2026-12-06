@@ -1,0 +1,50 @@
+# TRACK DNA — Session Handover
+
+> Read this first if you are a new session with no chat history. Then read the LAST checkpoint in `docs/PROJECT_PROGRESS.md` and `docs/EXPERIMENT_LOG.md`.
+
+## Project in one paragraph
+Two CS students' final ML project: classify which of 6 F1 circuits (Bahrain, Monaco, Monza, Silverstone, Spa-Francorchamps, Suzuka) a complete lap came from, using only car telemetry (Speed, RPM, Throttle, Brake, nGear, Distance). Models: KNN, Decision Tree, Random Forest only. Season-aware evaluation: 2022–2023 train, 2024 development validation, 2025 untouched final test (used once). SHAP explainability. Streamlit GUI (`app.py`). Rules: no leakage, no fabricated results, test used once, student-level code, notebook is the main deliverable, update docs after every step.
+
+## Environment
+- Windows 11, project root `D:\track dna`, Python 3.13 venv `.venv` -> always `.venv\Scripts\python.exe`.
+- Data source: TracingInsights GitHub archive (FastF1 data) because the official F1 live-timing API now needs an F1 account (HTTP 401). See PROJECT_PROGRESS checkpoint 2.
+
+## Key files
+| File | Purpose |
+|---|---|
+| `src/collect_data.py` | downloads raw data -> `data/raw/` (done; resume-safe) |
+| `src/features.py` | validate_lap, resample_lap, statistical/segment features (shared by notebook + app) |
+| `src/dataset.py` | load raw files, eligibility rules, build feature table |
+| `src/predict.py` | predict_lap, SHAP explain_lap (used by app + notebook) |
+| `src/feasibility_experiment.py` | feasibility study (dev data only) |
+| `notebooks/_cells.py` + `_build_notebook.py` | notebook source/generator -> `notebooks/TRACK_DNA.ipynb` |
+| `notebooks/_appendix_cells.py` + `_build_appendix.py` | source/generator -> `notebooks/TRACK_DNA_Academic_Appendix.ipynb` (companion notebook, development data 2022–2024 only) |
+| `app.py` | Streamlit entry point (navigation + header); needs `models/track_dna_model.joblib` + `results/*` created by the notebook |
+| `showcase/` | the 20 app pages `p_*.py` + `common.py` (styling, loaders, helpers, feature catalogue, official circuit facts) |
+| `src/build_showcase_data.py` | creates `results/showcase/` (dev-only samples/profiles/EDA, verified cleaning counts) — run after the notebook |
+| `assets/circuits/`, `docs/ASSET_CREDITS.md` | licensed circuit photos/maps and their credits |
+| `assets/team/team.json` | team names/IDs/course — empty values show placeholders; put illustrations next to it |
+| `tests/` | pytest (53 tests, incl. every app page and the appendix/app/CSV wording check) |
+| `docs/FINAL_AUDIT.md` | final audit: evidence, incident timeline, fixes, limitations, verdict |
+| `docs/ACADEMIC_REVIEW.md` + `src/academic_review_cv.py` | comparison with Task 2/3 techniques (56 items: 52 Correct, 4 N/A); per-fold CV and grid evidence (dev data only) in `results/academic_review/`; §9 = appendix summary |
+
+## Commands
+- Build notebook: `cd notebooks; ..\.venv\Scripts\python.exe _build_notebook.py`
+- Execute: `..\.venv\Scripts\python.exe -m jupyter nbconvert --to notebook --execute TRACK_DNA.ipynb --inplace --ExecutePreprocessor.timeout=3600` (~10 min)
+- Showcase tables: `.venv\Scripts\python.exe src\build_showcase_data.py` (~20 s, dev data only)
+- App: `.venv\Scripts\python.exe -m streamlit run app.py`
+- Tests: `.venv\Scripts\python.exe -m pytest -q`
+- Appendix: `cd notebooks; ..\.venv\Scripts\python.exe _build_appendix.py; ..\.venv\Scripts\python.exe -m jupyter nbconvert --to notebook --execute TRACK_DNA_Academic_Appendix.ipynb --inplace --ExecutePreprocessor.timeout=1800` (~2.5 min, no test data)
+- Text-only change in the MAIN notebook (no re-execution): copy `TRACK_DNA.ipynb` to `notebooks/_executed_backup.ipynb`, run `_build_notebook.py` with env `COPY_OUTPUTS_FROM=_executed_backup.ipynb`, delete the backup, and verify that the code cells are identical.
+
+## Current state / exact next step
+**Complete and audited** (Checkpoint 7, `docs/FINAL_AUDIT.md`), academic appendix added (Checkpoint 9), the GUI turned into a 20-page **academic showcase** (Checkpoint 10), and the last appendix/app inconsistency resolved (Checkpoint 11: the N = 20 row of Appendix §2 now matches `results/feature_set_comparison.csv`; wording only, appendix not re-executed). The model and all evaluation files are unchanged (SHA-256 checked); 53 tests pass; all pages were checked in a browser. No known inconsistency between notebooks, docs and app remains. Checkpoint 12: team details filled in, CSS/SVG/Plotly animations added, `docs/CHATGPT_HANDOVER.md` written for the teammate (Part 2), and the project pushed to the private GitHub repo `kenzyyy132/trackdna` (branch `main`). Vercel cannot host Streamlit; use Streamlit Community Cloud (see the handover §10).
+Remaining work belongs to the team:
+- optional: add the course name in `assets/team/team.json`;
+- record the demo (script in FINAL_REPORT Appendix B).
+
+Rules that still apply:
+- If anything changes in `_cells.py`, rebuild and re-execute the notebook, re-run `src/build_showcase_data.py`, then pytest.
+- A wording-only change inside an executed appendix code cell: patch `_appendix_cells.py`, the cell source and its stored output with the same replacement (see Checkpoint 11), and keep CRLF/indent-1 JSON so nothing else changes.
+- Do not re-tune or re-select after seeing the 2025 test results.
+- Do not deploy publicly or push without the team's permission: the data is restricted.

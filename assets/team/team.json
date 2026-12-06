@@ -1,0 +1,21 @@
+{
+  "_note": "Edit this file to change the team details shown in the app. Leave a value empty to hide it.",
+  "project_title": "TRACK DNA — An Explainable Machine Learning System for Formula 1 Circuit Recognition from Car Telemetry",
+  "members": [
+    {
+      "name": "Kenzy Amir Mahmoud",
+      "student_id": "692400300",
+      "group": "F1",
+      "role": ""
+    },
+    {
+      "name": "Mohammad Mostafa Shalaby",
+      "student_id": "692400135",
+      "group": "F1",
+      "role": ""
+    }
+  ],
+  "course": "",
+  "instructor": "Noha Yehia",
+  "teaching_assistant": "Doha Khaled"
+}

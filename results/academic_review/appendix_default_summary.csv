@@ -1,0 +1,4 @@
+model,CV accuracy (mean ± SD),CV macro F1 (mean ± SD),CV macro precision (mean ± SD),CV macro recall (mean ± SD),train accuracy (mean of folds),mean gap (accuracy),largest fold gap
+KNN,0.9983 ± 0.0003,0.9982 ± 0.0005,0.9979 ± 0.0001,0.9986 ± 0.0009,1.0,0.0017,0.002
+Decision Tree,0.9794 ± 0.0206,0.9694 ± 0.0306,0.9789 ± 0.0211,0.9676 ± 0.0324,1.0,0.0206,0.0412
+Random Forest,1.0000 ± 0.0000,1.0000 ± 0.0000,1.0000 ± 0.0000,1.0000 ± 0.0000,1.0,0.0,0.0

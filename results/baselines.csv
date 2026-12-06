@@ -1,0 +1,5 @@
+model,test accuracy,test macro F1
+Most frequent class (Dummy),0.14193548387096774,0.04143126177024482
+Stratified random guess (Dummy),0.19193548387096773,0.1891662819010581
+"Decision Tree depth 3, statistical features",0.6887096774193548,0.5557527332681756
+TRACK DNA: Random Forest (Default),1.0,1.0

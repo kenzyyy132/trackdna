@@ -1,0 +1,7 @@
+Circuit,KNN,Decision Tree,Random Forest
+Bahrain,0.9936305732484076,0.9967845659163987,1.0
+Monaco,1.0,1.0,1.0
+Monza,1.0,0.9917808219178083,1.0
+Silverstone,0.9973190348525469,1.0,1.0
+Spa-Francorchamps,1.0,0.9130434782608695,1.0
+Suzuka,1.0,0.94375,1.0

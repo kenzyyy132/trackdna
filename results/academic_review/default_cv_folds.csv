@@ -1,0 +1,11 @@
+model,fold,train accuracy,validation accuracy,validation macro F1,fit seconds
+KNN,fold 1: train [np.int64(2023)] -> validate [np.int64(2022)],1.0,0.9986130374479889,0.9987011093136906,0.060631752014160156
+KNN,fold 2: train [np.int64(2022)] -> validate [np.int64(2023)],1.0,0.9980392156862745,0.997730746075117,0.07606816291809082
+Decision Tree,fold 1: train [np.int64(2023)] -> validate [np.int64(2022)],1.0,1.0,1.0,0.20315098762512207
+Decision Tree,fold 2: train [np.int64(2022)] -> validate [np.int64(2023)],1.0,0.9588235294117647,0.9387420555750977,0.12344908714294434
+Random Forest,fold 1: train [np.int64(2023)] -> validate [np.int64(2022)],1.0,1.0,1.0,0.3702428340911865
+Random Forest,fold 2: train [np.int64(2022)] -> validate [np.int64(2023)],1.0,1.0,1.0,0.34197115898132324
+Logistic Regression,fold 1: train [np.int64(2023)] -> validate [np.int64(2022)],1.0,1.0,1.0,0.6747465133666992
+Logistic Regression,fold 2: train [np.int64(2022)] -> validate [np.int64(2023)],1.0,1.0,1.0,0.06837129592895508
+SVM (RBF),fold 1: train [np.int64(2023)] -> validate [np.int64(2022)],1.0,0.9902912621359223,0.9910889877583261,0.08592033386230469
+SVM (RBF),fold 2: train [np.int64(2022)] -> validate [np.int64(2023)],1.0,0.9921568627450981,0.9914528415546848,0.0919349193572998

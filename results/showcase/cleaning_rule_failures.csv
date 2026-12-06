@@ -1,0 +1,9 @@
+rule,description,laps failing (independently)
+has_lap_time,The timing system recorded a lap time,3013
+not_pit_lap,Not an out-lap from the pits or an in-lap into the pits,5188
+accurate_timing,FastF1 marks the lap timing as accurate (IsAccurate),5395
+not_deleted,Lap time not deleted by race control (e.g. track limits),129
+green_flag,Track status was green for the whole lap (no yellow/SC/VSC/red),702
+slick_tyres,Dry-weather slick tyres (soft/medium/hard),1345
+no_rain,No rainfall recorded during the lap,681
+push_lap,Lap time within 107 % of the session's fastest clean lap (removes cool-down laps),7240

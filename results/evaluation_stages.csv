@@ -1,0 +1,6 @@
+,accuracy,macro F1
+"Training (2022-24, refit model)",1.0,1.0
+"Season CV (2022-23, 2 folds)",1.0,1.0
+Development validation (2024),1.0,1.0
+"Season CV (2022-24, 3 folds)",1.0,1.0
+"FINAL TEST (2025, once)",1.0,1.0

@@ -1,0 +1,74 @@
+{
+  "raw_laps_all_seasons": {
+    "rows": 9917,
+    "columns": 29,
+    "sessions": 32
+  },
+  "raw_laps_dev": {
+    "rows": 7832,
+    "columns": 29,
+    "duplicated rows": 0,
+    "duplicated LapId": 0,
+    "sessions": 25,
+    "drivers": 26,
+    "teams": 12
+  },
+  "raw_telemetry_dev": {
+    "rows": 4400555,
+    "columns": 11,
+    "laps": 5517,
+    "median samples per lap": 798.0,
+    "duplicated (LapId, Time)": 0,
+    "throttle > 100 samples": 572
+  },
+  "clean_laps_dev": {
+    "rows": 1899,
+    "columns": 30
+  },
+  "clean_laps_all_seasons": {
+    "rows": 2519,
+    "columns": 30,
+    "sessions": 28,
+    "drivers": 31,
+    "teams": 13
+  },
+  "processed": {
+    "rows": 2519,
+    "columns": 281,
+    "duplicated LapId": 0,
+    "sessions in more than one partition": 0,
+    "partition seasons": {
+      "train": [
+        2022,
+        2023
+      ],
+      "validation": [
+        2024
+      ],
+      "test": [
+        2025
+      ]
+    },
+    "partition sessions": {
+      "train": 14,
+      "validation": 7,
+      "test": 7
+    },
+    "partition drivers": {
+      "train": 25,
+      "validation": 21,
+      "test": 21
+    },
+    "partition laps": {
+      "train": 1231,
+      "validation": 668,
+      "test": 620
+    }
+  },
+  "processed_dev": {
+    "rows": 1899,
+    "columns": 281,
+    "duplicated feature rows": 0,
+    "missing values": 0
+  }
+}

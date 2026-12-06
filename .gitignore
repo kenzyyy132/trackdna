@@ -1,0 +1,25 @@
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+cache/
+
+# Raw / cleaned telemetry is derived from the F1 live-timing API via FastF1.
+# It is kept locally and re-created with src/collect_data.py (not redistributed).
+data/raw/*
+data/cleaned/*
+!data/raw/.gitkeep
+# collection log = metadata only (session ids, lap counts); shown in the app
+!data/raw/collection_log.csv
+!data/cleaned/.gitkeep
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Course material and other people's work (kept locally, not part of our repository)
+References/

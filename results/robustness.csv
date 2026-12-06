@@ -1,0 +1,7 @@
+check,laps,accuracy,note
+Full 2025 test set (reference),620,1.0,
+"Unseen drivers ['ANT', 'BEA', 'BOR', 'DOO', 'HAD']",123,1.0,
+Every 2nd sample only (~4 Hz),620,1.0,
+Gaussian sensor noise,620,1.0,
+Wet-weather laps (intermediate/wet tyres or rain),431,1.0,
+Half lap (incomplete input),1,,"rejected: The lap covers 2,689 m. A complete F1 lap covers 3,000-7,500 m - the lap looks incomplete or wrong."

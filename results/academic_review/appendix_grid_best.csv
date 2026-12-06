@@ -1,0 +1,4 @@
+model,candidates,best params (refit choice),best mean CV F1,candidates tied at best,default mean CV F1,default rank,worst candidate F1
+KNN,24,"{'metric': 'euclidean', 'n_neighbors': 15, 'weights': 'uniform'}",1.0000 ± 0.0000,14,0.9982 ± 0.0005,17,0.9968
+Decision Tree,32,"{'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2}",0.9883 ± 0.0117,16,0.9694 ± 0.0306,17,0.9694
+Random Forest,32,"{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 100}",1.0000 ± 0.0000,32,1.0000 ± 0.0000,1,1.0

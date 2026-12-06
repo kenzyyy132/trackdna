@@ -1,0 +1,37 @@
+{
+  "selected_model": "Random Forest",
+  "stage": "Default",
+  "params": {},
+  "feature_set": "Combined: stats + N=50 (273)",
+  "n_features": 273,
+  "test_metrics": {
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "roc_auc_ovr_macro": 1.0,
+    "test_laps": 620,
+    "errors": 0
+  },
+  "validation_metrics": {
+    "cv_accuracy": 1.0,
+    "cv_macro_f1": 1.0,
+    "val_2024_accuracy": 1.0,
+    "val_2024_macro_f1": 1.0
+  },
+  "cv3_2022_2024": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "dataset": {
+    "clean_laps": 2519,
+    "train_laps": 1231,
+    "validation_laps": 668,
+    "test_laps": 620,
+    "drivers": 31,
+    "teams": 13,
+    "sessions": 28,
+    "raw_laps": 9917,
+    "telemetry_rows_raw": 5450678
+  }
+}

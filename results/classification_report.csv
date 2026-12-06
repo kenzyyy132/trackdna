@@ -1,0 +1,10 @@
+,precision,recall,f1-score,support
+Bahrain,1.0,1.0,1.0,76.0
+Monaco,1.0,1.0,1.0,132.0
+Monza,1.0,1.0,1.0,99.0
+Silverstone,1.0,1.0,1.0,88.0
+Spa-Francorchamps,1.0,1.0,1.0,131.0
+Suzuka,1.0,1.0,1.0,94.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,620.0
+weighted avg,1.0,1.0,1.0,620.0

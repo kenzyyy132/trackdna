@@ -1,0 +1,25 @@
+file,Circuit,Season,Session,Driver,Team,LapId
+lap_01.csv,Monza,2025,Qualifying,HAM,Ferrari,2025_Monza_Qualifying_HAM_10
+lap_02.csv,Spa-Francorchamps,2025,Qualifying,VER,Red Bull Racing,2025_Spa-Francorchamps_Qualifying_VER_2
+lap_03.csv,Bahrain,2025,Qualifying,RUS,Mercedes,2025_Bahrain_Qualifying_RUS_2
+lap_04.csv,Spa-Francorchamps,2025,Qualifying,HAD,Racing Bulls,2025_Spa-Francorchamps_Qualifying_HAD_15
+lap_05.csv,Monza,2025,Qualifying,BEA,Haas F1 Team,2025_Monza_Qualifying_BEA_2
+lap_06.csv,Monza,2025,Qualifying,BOR,Kick Sauber,2025_Monza_Qualifying_BOR_11
+lap_07.csv,Silverstone,2025,Qualifying,BEA,Haas F1 Team,2025_Silverstone_Qualifying_BEA_5
+lap_08.csv,Bahrain,2025,Qualifying,SAI,Williams,2025_Bahrain_Qualifying_SAI_2
+lap_09.csv,Suzuka,2025,Qualifying,RUS,Mercedes,2025_Suzuka_Qualifying_RUS_13
+lap_10.csv,Monaco,2025,Qualifying,NOR,McLaren,2025_Monaco_Qualifying_NOR_26
+lap_11.csv,Bahrain,2025,Qualifying,LEC,Ferrari,2025_Bahrain_Qualifying_LEC_2
+lap_12.csv,Silverstone,2025,Qualifying,VER,Red Bull Racing,2025_Silverstone_Qualifying_VER_14
+lap_13.csv,Silverstone,2025,Qualifying,NOR,McLaren,2025_Silverstone_Qualifying_NOR_10
+lap_14.csv,Bahrain,2025,Qualifying,PIA,McLaren,2025_Bahrain_Qualifying_PIA_2
+lap_15.csv,Monaco,2025,Qualifying,LEC,Ferrari,2025_Monaco_Qualifying_LEC_17
+lap_16.csv,Suzuka,2025,Qualifying,DOO,Alpine,2025_Suzuka_Qualifying_DOO_5
+lap_17.csv,Spa-Francorchamps,2025,Qualifying,SAI,Williams,2025_Spa-Francorchamps_Qualifying_SAI_12
+lap_18.csv,Suzuka,2025,Qualifying,BEA,Haas F1 Team,2025_Suzuka_Qualifying_BEA_2
+lap_19.csv,Suzuka,2025,Qualifying,ANT,Mercedes,2025_Suzuka_Qualifying_ANT_17
+lap_20.csv,Monaco,2025,Qualifying,LAW,Racing Bulls,2025_Monaco_Qualifying_LAW_25
+lap_21.csv,Monza,2025,Qualifying,LAW,Racing Bulls,2025_Monza_Qualifying_LAW_2
+lap_22.csv,Silverstone,2025,Qualifying,OCO,Haas F1 Team,2025_Silverstone_Qualifying_OCO_5
+lap_23.csv,Spa-Francorchamps,2025,Sprint Qualifying,VER,Red Bull Racing,2025_Spa-Francorchamps_SprintQualifying_VER_2
+lap_24.csv,Monaco,2025,Qualifying,BOR,Kick Sauber,2025_Monaco_Qualifying_BOR_6

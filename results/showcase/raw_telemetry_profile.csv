@@ -1,0 +1,12 @@
+column,dtype,non-null,missing,missing %,unique,example
+Driver,str,4400555,0,0.0,26,LEC
+LapNumber,int64,4400555,0,0.0,29,2
+Time,float64,4400555,0,0.0,147379,0.0
+Distance,float64,4400555,0,0.0,4372847,0.16952098578378294
+Speed,float64,4400555,0,0.0,1111351,290.0333312
+RPM,float64,4400555,0,0.0,2023008,11639.041568
+Throttle,float64,4400555,0,0.0,514477,100.0
+Brake,int64,4400555,0,0.0,2,0
+nGear,int64,4400555,0,0.0,9,7
+DRS,int64,4400555,0,0.0,2,1
+LapId,str,4400555,0,0.0,5517,2022_Bahrain_Qualifying_LEC_2

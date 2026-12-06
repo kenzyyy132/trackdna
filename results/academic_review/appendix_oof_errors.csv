@@ -1,0 +1,24 @@
+LapId,Season,SessionName,Driver,Team,Circuit,model,predicted
+2022_Silverstone_Practice3_STR_7,2022,Practice 3,STR,Aston Martin,Silverstone,KNN,Bahrain
+2023_Silverstone_Qualifying_ZHO_5,2023,Qualifying,ZHO,Alfa Romeo,Silverstone,KNN,Bahrain
+2023_Bahrain_Qualifying_RUS_14,2023,Qualifying,RUS,Mercedes,Bahrain,Decision Tree,Monza
+2023_Monza_Qualifying_SAI_2,2023,Qualifying,SAI,Ferrari,Monza,Decision Tree,Spa-Francorchamps
+2023_Spa-Francorchamps_Qualifying_VER_15,2023,Qualifying,VER,Red Bull Racing,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_Qualifying_PER_15,2023,Qualifying,PER,Red Bull Racing,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_Qualifying_HAM_16,2023,Qualifying,HAM,Mercedes,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_Qualifying_SAI_16,2023,Qualifying,SAI,Ferrari,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_Qualifying_NOR_14,2023,Qualifying,NOR,McLaren,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_Qualifying_RUS_19,2023,Qualifying,RUS,Mercedes,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_Qualifying_RUS_20,2023,Qualifying,RUS,Mercedes,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_Qualifying_RUS_23,2023,Qualifying,RUS,Mercedes,Spa-Francorchamps,Decision Tree,Monza
+2023_Spa-Francorchamps_Qualifying_ALO_15,2023,Qualifying,ALO,Aston Martin,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_Qualifying_STR_18,2023,Qualifying,STR,Aston Martin,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_Qualifying_TSU_14,2023,Qualifying,TSU,AlphaTauri,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_SprintShootout_SAI_11,2023,Sprint Shootout,SAI,Ferrari,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_SprintShootout_PIA_11,2023,Sprint Shootout,PIA,McLaren,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_SprintShootout_NOR_13,2023,Sprint Shootout,NOR,McLaren,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_SprintShootout_LEC_11,2023,Sprint Shootout,LEC,Ferrari,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_SprintShootout_PER_12,2023,Sprint Shootout,PER,Red Bull Racing,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_SprintShootout_RUS_11,2023,Sprint Shootout,RUS,Mercedes,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_SprintShootout_GAS_13,2023,Sprint Shootout,GAS,Alpine,Spa-Francorchamps,Decision Tree,Suzuka
+2023_Spa-Francorchamps_SprintShootout_OCO_13,2023,Sprint Shootout,OCO,Alpine,Spa-Francorchamps,Decision Tree,Suzuka

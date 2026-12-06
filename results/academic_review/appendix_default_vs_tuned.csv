@@ -1,0 +1,7 @@
+model,stage,parameters,train accuracy,CV accuracy (mean ± SD),CV macro F1 (mean ± SD),CV macro F1,2024 accuracy,2024 macro F1,2024 errors,fit seconds,complexity
+KNN,Default,defaults,1.0,0.9983 ± 0.0003,0.9982 ± 0.0005,0.9982159276944038,1.0,1.0,0,0.046150099999067606,stores 1231 laps
+KNN,Tuned,"{'metric': 'euclidean', 'n_neighbors': 15, 'weights': 'uniform'}",1.0,1.0000 ± 0.0000,1.0000 ± 0.0000,1.0,1.0,1.0,0,0.05213670000011916,stores 1231 laps
+Decision Tree,Default,defaults,1.0,0.9794 ± 0.0206,0.9694 ± 0.0306,0.9693710277875489,0.9985029940119761,0.9977468219532618,1,0.11602959999800078,"depth 5, 6 leaves"
+Decision Tree,Tuned,"{'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2}",1.0,0.9924 ± 0.0076,0.9883 ± 0.0117,0.9883442453755629,0.9940119760479041,0.993600374197389,4,0.21751210000002175,"depth 3, 6 leaves"
+Random Forest,Default,defaults,1.0,1.0000 ± 0.0000,1.0000 ± 0.0000,1.0,1.0,1.0,0,0.35070790000099805,"100 trees, 1,228 nodes"
+Random Forest,Tuned,"{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 100}",1.0,1.0000 ± 0.0000,1.0000 ± 0.0000,1.0,1.0,1.0,0,0.3093479999988631,"100 trees, 1,228 nodes"
