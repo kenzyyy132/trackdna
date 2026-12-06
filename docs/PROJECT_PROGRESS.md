@@ -213,3 +213,14 @@ Newest entries at the bottom. Every entry records what was done, files touched, 
   - Hugging Face Spaces as the alternative;
   - why Vercel cannot run Streamlit.
 - The deploy itself needs the repo owner's GitHub login at share.streamlit.io, so it cannot be done from the command line. It is left for the team, following the guide.
+
+## Checkpoint 16 — GitHub repository made public (2026-12-06, team decision)
+- The team asked to make `kenzyyy132/trackdna` **public**, after a clarifying question that pointed out the derived F1 data in the repo.
+- **What is published:**
+  - code, notebooks (with outputs), docs, the model and `results/`;
+  - `data/processed/lap_features.csv.gz` (derived per-lap features of 2,519 laps);
+  - `data/samples/` (24 real 2025 laps);
+  - `data/raw/collection_log.csv` (metadata).
+- **Not published:** `data/raw` and `data/cleaned` telemetry (git-ignored) and `References/` (course material).
+- **Secret scan of all tracked files:** no tokens, passwords, e-mail addresses or personal paths.
+- **Wording updated:** README, CHATGPT_HANDOVER (rule 6, deployment), DEPLOYMENT (public app by default), the app's Dataset Explorer and Limitations pages, and a dated note in FINAL_AUDIT §8. The non-commercial academic-use and F1-copyright notes stay everywhere. The executed main notebook is unchanged; its text speaks only of the raw dataset.

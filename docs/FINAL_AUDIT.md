@@ -182,7 +182,7 @@ Failures per rule counted independently (a lap can fail several rules): no time 
 **Provenance and use restrictions:**
 - Source: official F1 timing data, processed by FastF1 and downloaded from the TracingInsights GitHub archive (NB 1.2), with a collection log per session.
 - The F1 data belong to Formula One World Championship Ltd. Use is non-commercial and academic.
-- `data/raw` and `data/cleaned` are git-ignored. The submission folder does contain derived F1 data: `data/processed/` (features plus driver codes), `data/samples/` (24 real laps) and `assets/circuit_outlines.csv` (position data). These are fine for a private submission to the instructor but **must not be published publicly** (no public repository or deployment).
+- `data/raw` and `data/cleaned` are git-ignored. The submission folder does contain derived F1 data: `data/processed/` (features plus driver codes), `data/samples/` (24 real laps) and `assets/circuit_outlines.csv` (position data). These are fine for a private submission to the instructor but **must not be published publicly** (no public repository or deployment). *Update 2026-12-06: the team decided to make the GitHub repository public. Raw and cleaned telemetry remain excluded; the derived files above are published for non-commercial academic use with the F1 copyright note.*
 
 ---
 

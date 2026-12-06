@@ -33,7 +33,7 @@ st.markdown(f"""
 | Drivers / teams (clean data) | {D['drivers']} drivers · {D['teams']} team names (10 teams; some renamed between seasons) |
 | Raw laps / clean laps | {D['raw_laps']:,} → {D['clean_laps']:,} |
 | Raw telemetry rows | {D['telemetry_rows_raw']:,} (all seasons) |
-| Licence / use | F1 data © Formula One World Championship Ltd. FastF1 and TracingInsights are unofficial. Used for non-commercial academic research; the dataset is **not redistributed** (raw data is git-ignored and recreated by the script). |
+| Licence / use | F1 data © Formula One World Championship Ltd. FastF1 and TracingInsights are unofficial. Used for non-commercial academic research. The raw and cleaned telemetry are **not redistributed** (git-ignored, recreated by the script); the public repository contains only derived per-lap features, 24 sample laps and results. |
 """)
 callout("Restricted data: this application shows only small development samples and summaries, plus 24 real 2025 "
         "sample laps for the demo. The full raw dataset is not published.")

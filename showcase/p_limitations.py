@@ -31,7 +31,7 @@ with c1:
 8. **Uncalibrated scores.** Scores are tree-vote shares, not probabilities.
 9. **Coarse telemetry.** ≈ 4 Hz car data, on/off brake, distance integrated from speed.
 10. **Very different circuits.** The six layouts are distinctive; neighbouring or similar layouts would be harder.
-11. **Data redistribution.** F1 data © Formula One World Championship Ltd; the dataset cannot be published, only
+11. **Data redistribution.** F1 data © Formula One World Championship Ltd; only derived features, 24 sample laps and results are shared, and the raw telemetry is
     re-created with the collection script.
 """)
 with c2:

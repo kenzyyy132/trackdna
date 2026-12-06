@@ -7,7 +7,7 @@
 > - where everything lives in the repository;
 > - the rules that must not be broken.
 >
-> Repository: `https://github.com/kenzyyy132/trackdna` (private). Every number below comes from saved, executed project outputs.
+> Repository: `https://github.com/kenzyyy132/trackdna` (public since 2026-12-06). Every number below comes from saved, executed project outputs.
 
 ---
 
@@ -46,7 +46,7 @@
 | Seasons / sessions | 2022–2025; Qualifying of 6 events per season, plus the 2023 Spa Sprint Shootout and the 2025 Spa Sprint Qualifying. Practice FP1–FP3 were added only for the 2022 British GP and 2024 Belgian GP, whose qualifying was wet (a fallback rule fixed in advance). |
 | Downloaded | 32 sessions, **9,917 raw laps**, 5,450,678 telemetry rows |
 | Clean dataset | **2,519 laps**, 31 drivers, 13 team names (10 teams), 28 sessions with eligible laps |
-| Licence | F1 data © Formula One World Championship Ltd. Non-commercial academic use. The raw/cleaned data is **not redistributed** (git-ignored; re-created by `src/collect_data.py`). |
+| Licence | F1 data © Formula One World Championship Ltd. Non-commercial academic use. The raw/cleaned telemetry is **not redistributed** (git-ignored; re-created by `src/collect_data.py`). The public repo contains derived features, 24 sample laps and results. |
 
 **Cleaning:** 8 metadata-only eligibility rules plus a telemetry check. Laps remaining after each rule:
 
@@ -306,7 +306,7 @@ The app needs only the files in the repository: model, results, `data/processed`
    - heuristic incomplete-lap detection;
    - uncalibrated scores.
 5. Do not claim that TRACK DNA is used by Formula 1 teams.
-6. The F1-derived data must not be published openly.
+6. Never add the raw or cleaned telemetry (`data/raw`, `data/cleaned`) to the public repository, and keep the F1 copyright / non-commercial note.
 
 ---
 
@@ -316,11 +316,11 @@ The app needs only the files in the repository: model, results, `data/processed`
 
 | Option | Notes |
 |---|---|
-| **Streamlit Community Cloud** (recommended) | share.streamlit.io → "New app" → repo `kenzyyy132/trackdna`, branch `main`, main file `app.py`; choose Python 3.13 under Advanced settings (or the closest available version). Private repos are supported; the app can be restricted to invited viewers. |
+| **Streamlit Community Cloud** (recommended) | share.streamlit.io → "New app" → repo `kenzyyy132/trackdna`, branch `main`, main file `app.py`; choose Python 3.13 under Advanced settings (or the closest available version). The repo is public, so the default deploy flow works directly. |
 | Hugging Face Spaces (Streamlit SDK), Render, Railway | other hosts that run a Python web server |
 | Vercel | only usable for a separate static landing page that links to the Streamlit app |
 
-Before making any deployment **public**, the team should decide about the data terms. The app shows real F1-derived sample laps, so a private or invite-only app is the safer choice.
+The team decided on 2026-12-06 to make the repository public. Keep the non-commercial academic-use note visible in the app (it is on the Dataset Explorer and Conclusion pages).
 
 ---
 

@@ -13,8 +13,8 @@ The app is a **Streamlit** app (`app.py`). It needs a host that keeps a Python s
 
 ## Option A — Streamlit Community Cloud (recommended, free)
 
-1. Open **https://share.streamlit.io** and click **Continue with GitHub**. Sign in as `kenzyyy132`, the owner of the repo. When asked, allow access to **private** repositories.
-2. Click **Create app** → **Deploy a public app from GitHub** (the label says "public", but apps from a private repo stay private; see step 5). Fill in:
+1. Open **https://share.streamlit.io** and click **Continue with GitHub**. Sign in as `kenzyyy132`, the owner of the repo. When asked, authorise access to your repositories.
+2. Click **Create app** → **Deploy a public app from GitHub**. Fill in:
 
    | Field | Value |
    |---|---|
@@ -27,9 +27,8 @@ The app is a **Streamlit** app (`app.py`). It needs a host that keeps a Python s
 4. Click **Deploy**.
    - The first build installs `requirements.txt` and takes a few minutes.
    - After that, every `git push` to `main` redeploys the app automatically.
-5. **Who can see it.** An app deployed from a private repository is private.
-   - Open the app's **Share** button and invite viewers by e-mail: the teammate, the instructor and the TA.
-   - Making it fully public is a team decision. The app shows real F1-derived sample laps (F1 data © Formula One World Championship Ltd; non-commercial academic use), so invite-only is the safer choice.
+5. **Who can see it.** The repository is public (team decision, 2026-12-06), so the app is public by default.
+   - The app keeps the non-commercial academic-use note for the F1 data (© Formula One World Championship Ltd). Access can still be limited under **Settings → Sharing** if needed.
 
 **If the build fails:**
 - Open **Manage app → Logs**.
@@ -37,7 +36,7 @@ The app is a **Streamlit** app (`app.py`). It needs a host that keeps a Python s
 
 ## Option B — Hugging Face Spaces (free alternative)
 
-1. Create a Space with the **Streamlit** SDK, set to **Private**.
+1. Create a Space with the **Streamlit** SDK.
 2. Push this repository to the Space's git remote.
 
 The Space needs the same `requirements.txt`. Hugging Face uses its own Python version; set it in the Space README header if needed.
