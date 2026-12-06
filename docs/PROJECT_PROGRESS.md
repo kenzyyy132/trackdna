@@ -198,3 +198,10 @@ Newest entries at the bottom. Every entry records what was done, files touched, 
   - the overlay fades and leaves no layout gap.
 - Hidden for users with `prefers-reduced-motion`.
 - Browser check (Playwright, frames at 1.0 / 3.1 / 6.0 s): animation correct, the overlay is hidden afterwards, 0 exceptions. `pytest -q` → 53 passed.
+
+## Checkpoint 14 — 3D car showroom (2026-12-06)
+- **Home page:** new section "The machine behind the telemetry — 3D showroom". It embeds the Sketchfab model "2026 Ferrari SF-26" by Dave Love SketchFab (CC BY 4.0, checked via the Sketchfab API) with Sketchfab's official viewer (auto-spin, dark theme).
+  - The model is streamed and not stored in the repo.
+  - Credit and licence appear under the viewer, on the Conclusion page and in `docs/ASSET_CREDITS.md`.
+  - Beside it, a short explanation of the five telemetry signals.
+- **Fix:** long KPI values (e.g. "Random Forest") now wrap in a smaller font instead of being cut off.

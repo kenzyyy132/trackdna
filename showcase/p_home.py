@@ -1,7 +1,7 @@
 """Our story + academic journey (landing page)."""
 import streamlit as st
 
-from showcase.common import (callout, goto, kpis, lap_grid, load_results, load_showcase, model, section,
+from showcase.common import (callout, car_showroom, goto, kpis, lap_grid, load_results, load_showcase, model, section,
                              start_lights, team_info)
 
 ARTIFACT, _ = model()
@@ -49,6 +49,24 @@ with cols[-1]:
                                                     ("Teaching assistant", "teaching_assistant")] if T.get(key)]
     st.markdown('<div class="member" style="text-align:left">' + "<br>".join(f"<b>{a}</b> · {b}" for a, b in staff)
                 + "</div>", unsafe_allow_html=True)
+
+section("The machine behind the telemetry — 3D showroom")
+v1, v2 = st.columns([1.7, 1], gap="large")
+with v1:
+    car_showroom()
+with v2:
+    st.markdown("""
+<div class="story">
+Every number in TRACK DNA starts on a car like this one. Sensors on the car measure, several times per second:
+<ul>
+<li><b>Speed</b> — how fast the car is moving (km/h)</li>
+<li><b>RPM</b> — how fast the engine turns</li>
+<li><b>Throttle</b> — how far the accelerator pedal is pressed (%)</li>
+<li><b>Brake</b> — whether the brake pedal is pressed (on/off)</li>
+<li><b>Gear</b> — which of the 8 gears is engaged</li>
+</ul>
+Recorded along one full lap, these five signals are all the model ever sees. Drag to rotate the car, scroll to zoom.
+</div>""", unsafe_allow_html=True)
 
 section("The project at a glance")
 kpis([("Circuits", "6", "supervised classes"),

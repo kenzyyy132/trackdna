@@ -49,3 +49,12 @@ The track outlines drawn in the Plotly charts (`assets/circuit_outlines.csv`) co
 `assets/team/` is reserved for the team's own cartoon illustrations (`member_1.png`, `member_2.png`, `together.png`). The team's details are set in `assets/team/team.json`.
 
 The application shows editable placeholders until these files exist. No personal details are invented.
+
+## 3D model (home page showroom)
+
+- **Model:** "2026 Ferrari SF-26" by **Dave Love SketchFab** (Sketchfab user Tyler_Dave), https://sketchfab.com/3d-models/2026-ferrari-sf-26-e5ca6cecdc42449283f4bed27360f2a7
+- **Licence:** Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ (read from the Sketchfab API on 2026-12-06).
+- **How it is used:**
+  - Embedded unmodified with Sketchfab's official viewer (`https://sketchfab.com/models/e5ca6cecdc42449283f4bed27360f2a7/embed`), streamed from Sketchfab. The model file is **not** stored in this repository.
+  - The creator, the source and the licence are credited directly under the viewer.
+- **Note:** this is a fan-made model. Team names and liveries belong to their owners. TRACK DNA is not affiliated with Formula 1, the FIA or any team. The model is decoration only and is not used by the classifier.

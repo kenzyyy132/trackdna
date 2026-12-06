@@ -1,7 +1,7 @@
 """Conclusion, references, image credits and team."""
 import streamlit as st
 
-from showcase.common import (CIRCUIT_INFO, CIRCUITS, F1_URL, LAYOUT_FILES, LAYOUT_LICENSE, PHOTO_FILES, callout,
+from showcase.common import (CAR_3D, CIRCUIT_INFO, CIRCUITS, F1_URL, LAYOUT_FILES, LAYOUT_LICENSE, PHOTO_FILES, callout,
                              load_results, model, page_title, section, team_info)
 
 ARTIFACT, _ = model()
@@ -81,6 +81,8 @@ for c in CIRCUITS:
                 f"{CIRCUIT_INFO[c]['photo_date']} | [Commons file](https://commons.wikimedia.org/wiki/File:"
                 f"{LAYOUT_FILES[c]}) · [{lic}]({url}) |")
 st.markdown("\n".join(rows))
+st.markdown(f'3D model (home page): [{CAR_3D["title"]}]({CAR_3D["page"]}) by [{CAR_3D["author"]}]({CAR_3D["author_url"]}) · '
+            f'[{CAR_3D["license"]}]({CAR_3D["license_url"]}) · embedded with the Sketchfab viewer, not modified.')
 st.caption("Photos are stored as downscaled copies (1280 px) and shown cropped by CSS; layout maps are unmodified SVG "
            "files. Full attribution: docs/ASSET_CREDITS.md. Track outlines in the charts are drawn from FastF1 position "
            "data of one 2024 lap per circuit.")

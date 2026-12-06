@@ -255,6 +255,7 @@ The app needs only the files in the repository: model, results, `data/processed`
 
 **Start:**
 - story and team (with an animated six-circuit lap replay);
+- 3D showroom: an embedded Sketchfab model, "2026 Ferrari SF-26" by Dave Love SketchFab, CC BY 4.0, credited under the viewer;
 - Formula 1 primer;
 - problem definition.
 

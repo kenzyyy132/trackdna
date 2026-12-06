@@ -185,7 +185,8 @@ def chart(fig, **kwargs):
 
 
 def kpi(label, value, sub=""):
-    st.markdown(f'<div class="kpi"><div class="label">{label}</div><div class="value">{value}</div>'
+    long = ' style="white-space:normal;font-size:clamp(1rem,1.3vw,1.3rem)"' if len(str(value)) > 9 else ""
+    st.markdown(f'<div class="kpi"><div class="label">{label}</div><div class="value"{long}>{value}</div>'
                 f'<div class="sub">{sub}</div></div>', unsafe_allow_html=True)
 
 
@@ -829,3 +830,25 @@ def intro_overlay():
                 '<div class="bar"><div></div></div>'
                 '<div class="grid"><div class="speedlines"></div>' + INTRO_CAR + '</div></div>',
                 unsafe_allow_html=True)
+
+
+# ============================================================================ 3D car showroom (Sketchfab embed)
+CAR_3D = dict(
+    uid="e5ca6cecdc42449283f4bed27360f2a7", title="2026 Ferrari SF-26", author="Dave Love SketchFab (Tyler_Dave)",
+    page="https://sketchfab.com/3d-models/2026-ferrari-sf-26-e5ca6cecdc42449283f4bed27360f2a7",
+    author_url="https://sketchfab.com/Tyler_Dave", license="CC BY 4.0",
+    license_url="https://creativecommons.org/licenses/by/4.0/")
+
+
+def car_showroom(height=480):
+    """Interactive 3D model via Sketchfab's own embed player (streamed from Sketchfab, not copied into the repo).
+    Licence CC BY 4.0 -> the creator is credited under the viewer. Display only."""
+    import streamlit.components.v1 as components
+    url = (f"https://sketchfab.com/models/{CAR_3D['uid']}/embed?autostart=1&autospin=0.25&ui_theme=dark"
+           "&ui_hint=2&dnt=1")
+    components.iframe(url, height=height)
+    st.markdown(f'<span class="note">3D model: <a href="{CAR_3D["page"]}">"{CAR_3D["title"]}"</a> by '
+                f'<a href="{CAR_3D["author_url"]}">{CAR_3D["author"]}</a>, licensed '
+                f'<a href="{CAR_3D["license_url"]}">{CAR_3D["license"]}</a>, embedded unmodified with the Sketchfab '
+                'viewer. Fan-made model; team names and liveries belong to their owners — TRACK DNA is not '
+                'affiliated with Formula 1 or any team.</span>', unsafe_allow_html=True)
