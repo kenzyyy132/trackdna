@@ -35,16 +35,21 @@ section("Baselines and all candidates")
 b1, b2 = st.columns([1, 1.25], gap="large")
 with b1:
     st.markdown("**Simple baselines on the same 620 test laps**")
-    st.dataframe(R["baselines"].style.format({"test accuracy": "{:.4f}", "test macro F1": "{:.4f}"}), width="stretch",
+    # Display names only: the saved CSV keeps the notebook's original names. "Dummy" there is scikit-learn's
+    # DummyClassifier (a rule-based baseline), not dummy data - renamed so it cannot be misread.
+    bl = R["baselines"].replace({"model": {
+        "Most frequent class (Dummy)": "Majority-class baseline",
+        "Stratified random guess (Dummy)": "Random-guess baseline (class proportions)"}})
+    st.dataframe(bl.style.format({"test accuracy": "{:.4f}", "test macro F1": "{:.4f}"}), width="stretch",
                  hide_index=True)
-    bl = R["baselines"]
     fig = go.Figure(go.Bar(x=bl.iloc[:, 0], y=bl["test accuracy"], marker_color=[GREY, GREY, "#FFB800", RED],
                            text=[f"{v:.3f}" for v in bl["test accuracy"]], textposition="outside"))
     plot_style(fig, height=320, title="Test accuracy: baselines vs locked model", yaxis=dict(range=[0, 1.15],
                                                                                               title="accuracy"))
     chart(fig)
-    st.caption("Majority class = always predict the most frequent training circuit; a depth-3 tree on the 23 "
-               "statistics shows what simple whole-lap statistics achieve.")
+    st.caption("All four rows are evaluated on the same 620 real 2025 test laps (results/baselines.csv). The "
+               "majority-class and random-guess baselines are scikit-learn DummyClassifier rules (they ignore the telemetry); a depth-3 "
+               "tree on the 23 statistics shows what simple whole-lap statistics achieve.")
 with b2:
     st.markdown("**Development candidates (selection evidence, before the test)**")
     show = R["comparison"][["model", "stage", "CV accuracy", "CV macro F1", "2024 accuracy", "2024 macro precision",

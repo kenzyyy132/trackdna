@@ -26,7 +26,7 @@ with c1:
    is optimistic (Final Evaluation page).
 6. **Limited robustness evidence.** Noise, half the sampling rate, unseen drivers and wet laps were checked
    descriptively; other car generations or regulations were not.
-7. **Incomplete-lap detection is heuristic.** About 33 % of simulated part-laps that pass the length check are
+7. **Incomplete-lap detection is heuristic.** About 33 % of part-laps cut from real 2022–2024 laps (6,489 cuts) that pass the length check are
    detected; a part-lap that starts and ends on similar straights can pass.
 8. **Uncalibrated scores.** Scores are tree-vote shares, not probabilities.
 9. **Coarse telemetry.** ≈ 4 Hz car data, on/off brake, distance integrated from speed.

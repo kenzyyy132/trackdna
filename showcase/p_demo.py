@@ -72,6 +72,10 @@ with race:
                     "A lap from a circuit other than the six supported ones is always assigned to one of the six.")
                 st.download_button("Download a template (real sample lap)", (SAMPLES / "lap_01.csv").read_bytes(),
                                    "track_dna_template.csv", "text/csv")
+            upload_key = None if upload is None else ("upload", upload.file_id)
+            if st.session_state.get("rc_choice") != upload_key:     # new/removed file → hide the previous result
+                st.session_state.update(rc_choice=upload_key)
+                st.session_state.pop("rc", None)
             if upload is not None:
                 try:
                     telemetry = read_uploaded_csv(upload)
@@ -202,5 +206,7 @@ with blind:
                         unsafe_allow_html=True)
             st.markdown(f'<div class="lapcard" style="max-width:300px">{lap_svg(truth, 260)}<div class="s">{truth} · '
                         f'lap replay</div></div>', unsafe_allow_html=True)
-st.caption("The 24 sample laps are real 2025 test laps (data/samples/), already part of the reported test evaluation. "
+st.caption("The 24 sample laps are recorded Formula 1 laps from the 2025 season (data/samples/), already part of the "
+           "reported test evaluation. Each one was compared value by value with the original TracingInsights archive "
+           "file and matched (src/verify_provenance.py → results/provenance/published_telemetry_provenance.csv). "
            "The demo only re-runs the locked model on them; nothing is retrained or re-evaluated.")

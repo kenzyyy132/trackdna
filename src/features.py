@@ -14,7 +14,8 @@ Pipeline for one lap
                             This removes irregular sampling and absolute circuit length.
 3. statistical_features() -> 23 whole-lap summary numbers (mean speed, full-throttle %, ...),
                             computed on the resampled profile, so percentages are shares of
-                            lap DISTANCE and do not depend on the telemetry sampling rate.
+                            lap DISTANCE and depend much less on the telemetry sampling rate
+                            (not completely: see tests/test_features.py).
 4. segment_features()     -> the "Circuit DNA": the lap is cut into N equal parts and each part
                             is described by mean speed, RPM, throttle, gear and braking %.
 5. extract_features()    -> combines 3 and/or 4 into one row with a fixed column order.
@@ -187,6 +188,13 @@ def statistical_features(profile):
     return features
 
 
+# Order of the keys written by statistical_features() (used by feature_names()).
+STATISTICAL_FEATURE_NAMES = (["speed_mean", "speed_max", "speed_min", "speed_median", "speed_std", "speed_range",
+                              "rpm_mean", "rpm_std", "throttle_mean", "full_throttle_pct", "braking_pct",
+                              "gear_changes", "gear_mean", "high_speed_pct", "low_speed_pct"]
+                             + [f"gear_{g}_pct" for g in range(1, 9)])
+
+
 def segment_features(profile, n_segments):
     """Circuit DNA: split the resampled lap into n_segments equal parts and average each signal.
 
@@ -222,10 +230,18 @@ def extract_features(telemetry, config=None):
 
 
 def feature_names(config=None):
-    """Column order produced by extract_features for a given configuration."""
+    """Column order produced by extract_features for a given configuration.
+
+    Built from the same names that statistical_features() and segment_features() write, without
+    processing any telemetry. tests/test_features.py checks that this order equals the columns that
+    extract_features() returns for a real lap.
+    """
     config = {**DEFAULT_CONFIG, **(config or {})}
-    n = 4000
-    dummy = pd.DataFrame({
-        "Distance": np.linspace(0, 5000, n), "Speed": np.full(n, 200.0), "RPM": np.full(n, 11000.0),
-        "Throttle": np.full(n, 80.0), "Brake": np.zeros(n), "nGear": np.full(n, 6.0)})
-    return list(extract_features(dummy, config).columns)
+    names = []
+    if config["feature_set"] in ("statistical", "combined"):
+        names += STATISTICAL_FEATURE_NAMES
+    if config["feature_set"] in ("segments", "combined"):
+        per_segment = ["mean_speed", "mean_rpm", "mean_throttle", "braking_pct", "mean_gear"]
+        names += sorted(f"segment_{i:02d}_{name}" for i in range(1, config["n_segments"] + 1)
+                        for name in per_segment)
+    return names

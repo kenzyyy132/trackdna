@@ -342,3 +342,6 @@ The word "probability" is used only in negations.
 7. Model selection was a tie at the validation ceiling, settled by a predefined rule.
 8. The data are unofficial (TracingInsights archive of F1 timing data) and coarse (≈ 4–8 Hz, on/off brake). Derived data in the submission must not be published publicly.
 9. The 2025 test cell was executed once by accident. It was not observed and influenced nothing (Section 3).
+
+## 15. Addendum 2026-12-07 — real-data audit
+A repository-wide and live-app search for dummy, synthetic or fabricated data found no artificial data in training, validation, testing, evaluation or the app's results. Three issues were fixed: synthetic unit-test fixtures (replaced by real laps), the label "(Dummy)" for scikit-learn baselines on the live Final Evaluation page (relabelled), and "simulated part-laps" (reworded: they are cut from real laps). The live demo no longer shows a previous lap's prediction after the input changes. All 36 published telemetry items match the original TracingInsights archive. On real laps, resampling reduces but does not remove sampling-rate dependence. The earlier sections are unchanged. Full record: `docs/REAL_DATA_AUDIT.md`.

@@ -224,3 +224,18 @@ Newest entries at the bottom. Every entry records what was done, files touched, 
 - **Not published:** `data/raw` and `data/cleaned` telemetry (git-ignored) and `References/` (course material).
 - **Secret scan of all tracked files:** no tokens, passwords, e-mail addresses or personal paths.
 - **Wording updated:** README, CHATGPT_HANDOVER (rule 6, deployment), DEPLOYMENT (public app by default), the app's Dataset Explorer and Limitations pages, and a dated note in FINAL_AUDIT §8. The non-commercial academic-use and F1-copyright notes stay everywhere. The executed main notebook is unchanged; its text speaks only of the raw dataset.
+
+## Checkpoint 17 — Real-data audit and production correction (2026-12-07) — Priority 1 done
+- **Instruction set of 2026-12-07** (Priorities 1–9: real-data audit → publish → provenance → leakage → accuracy check → requirements → QA → docs → final publish). It supersedes earlier rules on push/deploy approval: the team has authorised commits, pushes and redeploys of the existing repo/app. URLs must not change, history must not be rewritten.
+- **Report:** `docs/REAL_DATA_AUDIT.md` (all occurrences, classification, actions, evidence).
+- **Found and fixed:**
+  - synthetic sine-wave unit-test lap → 2 real laps in `tests/fixtures/` (+ README with source URLs); invalid-input tests use in-memory corrupted copies;
+  - `features.feature_names()` no longer builds a constant "dummy" frame; output verified identical (23/100/250/273 and the saved model);
+  - live Final Evaluation showed "Most frequent class (Dummy)" → relabelled "Majority-class baseline" / "Random-guess baseline" plus a caption (CSV unchanged);
+  - "simulated part-laps" → "part-laps cut from real 2022–2024 laps" (Limitations page, FINAL_REPORT);
+  - Live Demo stale-result bug: switching sample ↔ upload or uploading another CSV now clears the old prediction.
+- **Real-data finding:** on real laps, resampling reduces but does not remove sampling-rate dependence (at every 3rd reading, single segments move by up to 20 km/h at Spa). The test and the docstring were corrected; the notebook's half-rate accuracy result is unaffected.
+- **New provenance check:** `src/verify_provenance.py` → `results/provenance/published_telemetry_provenance.csv`. 24/24 demo laps, 6/6 example laps and 6/6 outlines match the original TracingInsights archive and the local raw data.
+- **Tests:** `pytest -q` → 55 passed. Local browser: 20/20 pages, 10/10 demo interaction checks, 0 exceptions.
+- **Unchanged:** model, `results/` evaluation files, both notebooks, `data/`.
+- **Next exact action:** commit + push (Priority 2), wait for Streamlit Cloud to redeploy, re-scrape the live app, record the hash in REAL_DATA_AUDIT §9. Then Priority 3: full provenance manifest of all 2,519 laps plus feature re-extraction compared with `data/processed/lap_features.csv.gz`.
