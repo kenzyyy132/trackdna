@@ -260,3 +260,12 @@ Newest entries at the bottom. Every entry records what was done, files touched, 
   - "invalid combinations" check: new `src/check_invalid_combinations.py` → `results/quality/` (development data only; 0 physically impossible combinations).
 - `pytest -q` → 59 passed. Local browser: Requirements and XAI pages render, 0 errors.
 - **Next exact action:** commit/push, then Priority 7 (page-by-page check of every hardcoded number against the saved CSVs, plus mobile layout) and Priority 8 (STUDY_NOTES, DISCUSSION_QUESTIONS, FINAL_REPORT consistency with REAL_DATA_AUDIT / FINAL_AUDIT §16).
+
+## Checkpoint 20 — Priority 7: application QA (2026-12-07)
+- **Hardcoded numbers:** every numeric literal in the text of the 20 pages (612 occurrences) was matched against an evidence corpus (all `results/` CSV/JSON, executed notebook outputs and markdown, FINAL_AUDIT, DATASET_PROVENANCE). Only 2 were unmatched, both legitimate: the 7,500 m validation constant and the "13,000+ RPM" domain text. Caveat: small integers can match by coincidence; key decimals and counts were also spot-checked by hand (CV means, feature-set table, 21 drivers / 140 driver-sessions).
+- **Invalid uploads** (local browser): binary file, empty file, missing RPM, half lap and out-of-range speed each show a friendly error; no crash; 0 page exceptions.
+- **Unsupported circuit:** a real 2024 Austrian GP qualifying lap (VER lap 17, from the archive, used only for this test and not stored in the repo) → "Silverstone", score 0.46 (the lowest top score on the 620 test laps is 0.90). Added as a factual note to the demo's upload result and to Limitations item 1. No threshold or detector was added (that would be a new, untested method).
+- **State bugs:** fixed earlier (Checkpoint 17); re-verified live 10/10.
+- **Mobile:** 390 px viewport, home/demo/evaluation/requirements: no horizontal overflow, readable.
+- `pytest -q` → 59 passed.
+- **Next exact action:** commit/push; Priority 8 docs (STUDY_NOTES, DISCUSSION_QUESTIONS, FINAL_REPORT/README consistency); Priority 9 final fresh-clone test + live re-verification.

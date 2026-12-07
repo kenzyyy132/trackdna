@@ -152,8 +152,11 @@ with race:
                            '<span class="bad">✖ does not match the prediction</span>') + "</div>",
                         unsafe_allow_html=True)
         else:
-            st.markdown('<div class="panel">Uploaded lap — no recorded circuit to compare with.</div>',
-                        unsafe_allow_html=True)
+            st.markdown('<div class="panel">Uploaded lap — no recorded circuit to compare with. The model always '
+                        'answers with one of its six circuits, even for a lap from another circuit: a real 2024 '
+                        'Austrian GP qualifying lap is classified as Silverstone with score 0.46 (the lowest top '
+                        'score on the 620 real 2025 test laps was 0.90). A low score can be a hint, but it is not a '
+                        'tested detector of unsupported circuits.</div>', unsafe_allow_html=True)
 
 with blind:
     st.markdown("A real 2025 lap with its identity hidden. Study the trace, make your guess, let TRACK DNA identify it "

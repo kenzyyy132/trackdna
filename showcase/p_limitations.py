@@ -17,7 +17,7 @@ with c1:
     section("Limitations")
     st.markdown("""
 1. **Six circuits only.** A lap from any other circuit is always assigned to one of the six — the model cannot say
-   "unknown".
+   "unknown". Example (checked 2026-12-07): a real 2024 Austrian GP qualifying lap → "Silverstone", score 0.46.
 2. **Mostly qualifying laps.** Race laps (traffic, fuel and tyre management) and most practice laps are not
    represented.
 3. **Few independent sessions.** 28 sessions with eligible laps; the 2025 test has 7 sessions on 6 weekends.
