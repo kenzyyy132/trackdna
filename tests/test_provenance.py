@@ -53,3 +53,18 @@ def test_requirements_checklist_has_a_real_status_for_every_row():
     total, *counts = map(int, summary.groups())
     assert total == len(statuses)
     assert counts == [statuses.count(s) for s in ("PASS", "PARTIAL", "FAIL", "NOT APPLICABLE", "UNVERIFIED")]
+
+
+def test_frozen_model_manifest_still_matches():
+    """Freeze record of 2026-12-07: model, schema, code, rules and original 2025 results must stay unchanged."""
+    import hashlib
+    import joblib
+    frozen = json.loads((ROOT / "results" / "frozen" / "frozen_model_manifest.json").read_text(encoding="utf-8"))
+    sha = lambda p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest()  # noqa: E731
+    assert sha("models/track_dna_model.joblib") == frozen["model_file_sha256"]
+    artifact = joblib.load(ROOT / "models" / "track_dna_model.joblib")
+    assert hashlib.sha256("\n".join(artifact["feature_names"]).encode()).hexdigest() == frozen["feature_names_sha256"]
+    crlf, lf = bytes([13, 10]), bytes([10])
+    text_sha = lambda p: hashlib.sha256((ROOT / p).read_bytes().replace(crlf, lf)).hexdigest()  # noqa: E731
+    for path, digest in {**frozen["code_sha256"], **frozen["original_2025_results_sha256"]}.items():
+        assert text_sha(path) == digest, f"{path} changed after the freeze"

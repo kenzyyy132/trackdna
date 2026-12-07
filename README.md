@@ -14,7 +14,7 @@ TRACK DNA identifies **which of six Formula 1 circuits** a complete lap was driv
 | Explainability | SHAP TreeExplainer — global and local |
 | App | Streamlit dashboard: Race Control, Blind Circuit Challenge, Circuit Lab, Model Performance, Explainable AI, About |
 
-> Academic project. Not an official Formula 1 product. F1 data © Formula One World Championship Ltd (via FastF1 / TracingInsights, unofficial); used for non-commercial academic research only. The public repository contains derived data only: per-lap features (`data/processed/`), 24 sample laps (`data/samples/`) and results. The raw and cleaned telemetry are not redistributed; `src/collect_data.py` re-creates them.
+> Academic project. Not an official Formula 1 product. Non-commercial academic coursework. F1 data © Formula One World Championship Ltd, obtained via FastF1 / TracingInsights (unofficial). The TracingInsights archive is MIT/Apache-2.0-licensed and names academic work as an encouraged use, but it does not own the data. Formula 1's own Guidelines state that its timing data is protected by copyright and database rights, that it may not be used for text and data mining or with AI technology without an express licence, and that limited educational use excludes public postings. We have **no licence from Formula 1**. The full raw dataset is not redistributed, but this public repository and app do contain recorded telemetry (24 demo laps, 6 example laps, 2 test laps, 6 track outlines) and derived features of 2,519 laps. Details and sources: `docs/DATASET_PROVENANCE.md` §6 (checked 2026-12-07). `src/collect_data.py` re-creates the raw data.
 
 ---
 

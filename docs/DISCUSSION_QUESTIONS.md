@@ -139,5 +139,8 @@ We checked it: no shared sessions or duplicate laps between development and test
 **41. Which course requirements are not fully met?**
 Our checklist (71 rows) has 64 PASS, 2 PARTIAL and 1 UNVERIFIED; the other 4 rows do not apply. The PARTIAL items are: the test was evaluated more than once (Q39), and input validation cannot detect an unknown circuit (Q38). The UNVERIFIED item is the short demo video, which we must record ourselves.
 
-**42. Are you allowed to publish this data?**
-F1 data is © Formula One World Championship Ltd, and FastF1 and TracingInsights are unofficial. We found no open licence, so we do not redistribute the raw or cleaned telemetry (git-ignored, re-created with our script). The public repository holds derived features, 24 demo laps, a few example laps and metadata, for non-commercial academic use. If the rights holder objected, we would remove the published laps.
+**42. Are you allowed to use and publish this data?**
+Not clearly, and we say so. The TracingInsights archive is MIT/Apache-2.0-licensed and says academic use is welcome, but it states that it does not own the data. Formula 1, the rights holder, says its timing data is protected by copyright and database rights, reserves text and data mining and use with AI technology without an express licence, and excludes public postings from educational use. We have no F1 licence, yet our public repository and app contain a few recorded laps and derived features. We documented this with sources (`docs/DATASET_PROVENANCE.md` §6) and left the decision to our instructor and the rights holder (brandprotection@f1.com). For the same reason we did not download 2026 data for an external test.
+
+**43. Why did you not test on the 2026 season?**
+2026 qualifying data for all six circuits exists in the archive, and we prepared and froze a protocol for it. We did not download it because Formula 1's terms reserve data mining and AI use, and our own rule was to run it only if its use was permitted. So generalisation to the 2026 cars (new chassis, active aerodynamics, about 50/50 combustion/electric power) is untested and remains a limitation (`docs/EXTERNAL_VALIDATION_2026.md`).

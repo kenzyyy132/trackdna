@@ -34,7 +34,7 @@ The data are official Formula 1 timing and car telemetry, processed by the open-
 - 26 qualifying-type sessions: 24 Qualifying, the 2023 Spa Sprint Shootout and the 2025 Spa Sprint Qualifying.
 - 6 practice sessions, added by the coverage fallback (Section 3).
 
-Licence: the F1 data © Formula One World Championship Ltd; FastF1/TracingInsights are unofficial. They are used for non-commercial academic research. The raw data are not redistributed.
+Licence and terms (checked 2026-12-07): F1 data © Formula One World Championship Ltd, obtained via FastF1 / TracingInsights (unofficial). The TracingInsights archive is MIT/Apache-2.0-licensed and names academic work as an encouraged use, but it does not own the data. Formula 1's own Guidelines state that its timing data is protected by copyright and database rights, that it may not be used for text and data mining or with AI technology without an express licence, and that limited educational use excludes public postings. We have **no licence from Formula 1**. The full raw dataset is not redistributed, but this public repository and app do contain recorded telemetry (24 demo laps, 6 example laps, 2 test laps, 6 track outlines) and derived features of 2,519 laps. Details and sources: `docs/DATASET_PROVENANCE.md` §6 (checked 2026-12-07).
 
 ### 2.2 Data understanding
 - **Lap table:** 9,917 laps × 29 columns (metadata: driver, team, compound, track status, accuracy flag, deletion, rainfall, pit flags, lap time…). Used only for cleaning, grouping and provenance, never as features.
@@ -267,7 +267,7 @@ We used SHAP `TreeExplainer`, which is exact for tree ensembles. The additivity 
 5. **The data source is unofficial** (an archive of FastF1-processed timing data), and the signals are coarse: ≈ 4–8 Hz and on/off brake.
 6. **Scores are vote shares,** not probabilities.
 7. **Validation with only two season folds.** Each CV estimate is the mean of two scores. Many tuning candidates tie at 1.000, so the validation data cannot rank the best models; the choice was made by a tie-break rule fixed in advance (Academic Appendix §8).
-8. **Ethics.** Driver codes are public sports data and are used only for cleaning and robustness analysis, never as features. No personal data beyond public race results are processed. The raw data are not redistributed.
+8. **Ethics.** Driver codes are public sports data and are used only for cleaning and robustness analysis, never as features. No personal data beyond public race results are processed. Data rights are an open issue: Formula 1's Guidelines reserve text and data mining and AI use and exclude public postings from educational use, and we hold no F1 licence (`docs/DATASET_PROVENANCE.md` §6).
 
 ## 14. Conclusion
 

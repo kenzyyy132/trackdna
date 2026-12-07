@@ -11,7 +11,7 @@
 |---|---|---|---|---|---|
 | State the real-world problem, intended users and why ML is useful | PASS | README, FINAL_REPORT §1, app *Scientific Problem* | NB §1.1 | problem/users/why-ML text | — |
 | Define objectives, expected output and measurable success criteria | PASS | FINAL_REPORT §1 | NB §1.1 | target ≥ 97 % accuracy and macro F1 on an unseen season | — |
-| Describe the dataset source, collection method, license and limitations | PASS | `src/collect_data.py`, `docs/DATASET_PROVENANCE.md`, DATA_DICTIONARY | NB §1.2 | collection log (32 sessions); licence section states that no open-data licence was found | licence is "academic non-commercial use", not an explicit open licence (stated honestly) |
+| Describe the dataset source, collection method, license and limitations | PASS | `src/collect_data.py`, `docs/DATASET_PROVENANCE.md`, DATA_DICTIONARY | NB §1.2 | collection log (32 sessions); `docs/DATASET_PROVENANCE.md` §6 quotes the authoritative terms (2026-12-07) | the archive is MIT/Apache-2.0, but Formula 1 reserves text and data mining and AI use and excludes public postings; we hold no F1 licence (disclosed; decision left to team and instructor) |
 | Load the data, inspect random records and report shape and data types | PASS | `src/dataset.py` | NB §1.3 | `.sample()` tables; lap table 9,917 × 29; telemetry 5,450,678 rows; dtypes | — |
 | Review column names, statistics and unique-value counts | PASS | — | NB §1.3 | `describe()`, `nunique()`, column role table | — |
 | Identify the task type: classification, regression or clustering | PASS | — | NB §1.1 | supervised multiclass classification (6 classes) | — |

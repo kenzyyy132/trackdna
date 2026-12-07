@@ -47,6 +47,7 @@ Two CS students' final ML project: classify which of 6 F1 circuits (Bahrain, Mon
 - requirements checklist with real statuses: 64 PASS, 2 PARTIAL, 4 N/A, 1 UNVERIFIED (demo video);
 - QA (Checkpoint 20); fresh clone passes 59 tests; live app verified.
 New scripts: `src/verify_provenance.py`, `src/build_provenance_manifest.py`, `src/reproduce_evaluation.py`, `src/check_invalid_combinations.py`. How to re-run: `docs/REPRODUCIBILITY.md`.
+**Checkpoint 23 (2026-12-07):** data terms verified (no F1 licence; F1 reserves data-mining/AI use and public postings, see DATASET_PROVENANCE §6). 2026 external test NOT run by team decision (protocol in `docs/EXTERNAL_VALIDATION_2026.md`). Model frozen (`results/frozen/`, enforced by a test); never run the 2026 protocol without written permission.
 Remaining work belongs to the team:
 - optional: add the course name in `assets/team/team.json`;
 - record the demo (script in FINAL_REPORT Appendix B).

@@ -31,8 +31,9 @@ with c1:
 8. **Uncalibrated scores.** Scores are tree-vote shares, not probabilities.
 9. **Coarse telemetry.** ≈ 4 Hz car data, on/off brake, distance integrated from speed.
 10. **Very different circuits.** The six layouts are distinctive; neighbouring or similar layouts would be harder.
-11. **Data redistribution.** F1 data © Formula One World Championship Ltd; only derived features, 24 sample laps and results are shared, and the raw telemetry is
-    re-created with the collection script.
+11. **Data rights.** Formula 1's Guidelines reserve text and data mining and AI use of its timing data and exclude public
+    postings from educational use; we have no F1 licence. The archive we used is MIT/Apache-2.0-licensed but does not own the data.
+    This app and repository publish 24 + 6 + 2 recorded laps, 6 outlines and derived features (docs/DATASET_PROVENANCE.md §6).
 """)
 with c2:
     section("What the 100 % does and does not show")
@@ -40,7 +41,7 @@ with c2:
 | It **does** show | It does **not** show |
 |---|---|
 | the locked model recognised every lap of a complete, unseen season (2025) | that the model is never wrong |
-| on six circuits, 21 drivers, 140 driver-sessions | that it works for other circuits, wet races or race laps |
+| on six circuits, 21 drivers, 140 driver-sessions | that it works for other circuits, wet races, race laps or the 2026-regulation cars (not tested: docs/EXTERNAL_VALIDATION_2026.md) |
 | with a model chosen without the test data | that the accuracy on 7 sessions is a precise population estimate |
 | consistent with season CV and 2024 validation | that the scores are calibrated probabilities |
 """)

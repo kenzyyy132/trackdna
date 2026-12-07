@@ -65,7 +65,21 @@ Rules are metadata-only and were fixed before any model was trained (`src/datase
 - **Session-type shift:** the 2024 Spa validation laps and the 2022 Silverstone training laps are practice laps; all test laps are qualifying-type laps.
 - **Scope:** 6 circuits, 2022–2025 cars, dry laps only in the clean data.
 
-## 6. Licensing and redistribution
-- The data is © Formula One World Championship Limited. FastF1 and TracingInsights are unofficial. **Publicly accessible does not mean licensed for unrestricted redistribution**, and we found no explicit open-data licence for the telemetry.
-- What we do: raw and cleaned telemetry stay **out of git** (`.gitignore`) and are re-created with `src/collect_data.py`. The public repository contains derived per-lap features, 24 demo laps, 6 example laps, 6 outlines, 2 test-fixture laps (copies of 2 of the example laps) and metadata.
-- Purpose: non-commercial academic coursework. The team decided on 2026-12-06 to keep the repository public (FINAL_AUDIT §8). If the rights holder objects, the published laps can be removed and the demo can switch to user uploads only.
+## 6. Licensing and redistribution (authoritative terms checked 2026-12-07)
+This is a factual record, not legal advice. **Publicly accessible does not mean licensed.**
+
+| Source | What it says (short quotes) | URL |
+|---|---|---|
+| **Formula 1 — Guidelines** (rights holder) | Section 4, Timing Data: "Our Statistics, Results and Timing Data is protected by copyright and database rights." Substantial pieces "may not be reproduced or used commercially through scraping or any other means." Section 4, Artificial Intelligence: "The FORMULA 1 Rights cannot be used for text and data mining and in or with any artificial intelligence technology", including generative AI training, "without an express licence from the Formula 1 companies." Section 2: limited educational use "may be acceptable … where the use is justified, limited, and non-commercial", but "this does not include public postings such as YouTube, websites and social media" and "must be for a private, educational purpose only." Licensing contact: brandprotection@f1.com | https://www.formula1.com/en/information/guidelines.4EOKE9RRqevL4niTK9kWyt |
+| **Formula 1 — Legal Notices** | Content "including, but not limited to live timing data, historical race data" is protected by copyright and database rights. Students may "incorporate material from Formula1.com into educational projects, provided that the projects … are not reproduced and are not for commercial purposes." Permission requests: admin@formula1.com | https://www.formula1.com/en/information/legal-notices.7egvZU48hzrypubGBNcQKt |
+| **TracingInsights — data page / terms** | "Yes, you can use this data as you wish"; academic work is listed as an encouraged use; attribution is appreciated. Terms §7: "TracingInsights does not claim ownership of this data"; "Data is used under fair use." | https://tracinginsights.com/data, https://tracinginsights.com/terms |
+| **TracingInsights GitHub repositories** | licence files: 2022, 2023, 2024 = MIT; 2025, 2026 = Apache-2.0 (CITATION.cff asks for citation) | https://github.com/TracingInsights |
+| **FastF1** (library, MIT) | "unofficial and … not associated in any way with the Formula 1 companies"; the F1 marks belong to Formula One Licensing B.V. | https://github.com/theOehrly/Fast-F1 |
+
+**What this means for TRACK DNA (our reading, not a legal opinion):**
+- The archive's MIT/Apache licences cover what TracingInsights can license. TracingInsights says it does not own the data, so these licences cannot grant rights that Formula 1 reserves.
+- Formula 1, the rights holder, reserves text and data mining and use "in or with any artificial intelligence technology" without an express licence. Our project extracts features from timing data and trains a classifier on them. **We hold no licence from Formula 1.** Whether a statutory research or educational exception applies depends on jurisdiction and was not assessed.
+- Formula 1's educational allowance excludes public postings. **The public repository and the public app publish recorded telemetry:** 24 demo laps, 6 example laps, 2 test-fixture laps (copies of 2 example laps), 6 track outlines (x/y), derived features of 2,519 laps, and metadata. The full raw dataset (5.45 M rows) is git-ignored and not redistributed. Publication of the listed files is **not authorised by Formula 1**.
+- **Team decision (2026-12-07):** keep the published files unchanged and disclose these terms accurately; the team and the instructor will decide. Removing files later would not remove them from git history, and making the repository private would break the URL submitted to the university.
+- **Citation:** TracingInsights, "Public F1 telemetry data", https://github.com/TracingInsights (2022–2026 repositories).
+- **2026 data:** not downloaded or used, because permission could not be established (`docs/EXTERNAL_VALIDATION_2026.md`).

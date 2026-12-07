@@ -1,0 +1,94 @@
+{
+  "frozen_utc": "2026-12-07T18:31:54+00:00",
+  "git_commit": "0dcaf0c2db6ea1d6bdad6e5e646d55903ddeef49",
+  "model_file_sha256": "1e18d245802cb5af7bd008f2674e701fe7c52fccc81396adf3a1a64b8e4c88cc",
+  "model": "Random Forest (Default)",
+  "classes": [
+    "Bahrain",
+    "Monaco",
+    "Monza",
+    "Silverstone",
+    "Spa-Francorchamps",
+    "Suzuka"
+  ],
+  "feature_config": {
+    "feature_set": "combined",
+    "n_segments": 50
+  },
+  "n_features": 273,
+  "feature_names_sha256": "6f95877c3f6ac00126a8270766a9f3af403e08d22821a6930ccbab99c16b8637",
+  "pipeline_steps": [
+    "impute: SimpleImputer",
+    "model: RandomForestClassifier"
+  ],
+  "pipeline_params_sha256": "6b92555e5b64a219c37198dc17d4e443acec5e3bde797769c56970c7d11d6e50",
+  "code_sha256": {
+    "src/features.py": "f10ec864929adae558596298e082922df993c905a4c90b0ac496ec2b40227fac",
+    "src/predict.py": "8c33b1bcd12ce1031b8d6147ee4502306df92e26b6afe18c677c84306f7a4e52",
+    "src/dataset.py": "a90a44a67ceff140e42db94f2980870f174e6dce28c73e45d4c55a41c4722938"
+  },
+  "eligibility_rules": {
+    "has_lap_time": "The timing system recorded a lap time",
+    "not_pit_lap": "Not an out-lap from the pits or an in-lap into the pits",
+    "accurate_timing": "FastF1 marks the lap timing as accurate (IsAccurate)",
+    "not_deleted": "Lap time not deleted by race control (e.g. track limits)",
+    "green_flag": "Track status was green for the whole lap (no yellow/SC/VSC/red)",
+    "slick_tyres": "Dry-weather slick tyres (soft/medium/hard)",
+    "no_rain": "No rainfall recorded during the lap",
+    "push_lap": "Lap time within 107 % of the session's fastest clean lap (removes cool-down laps)"
+  },
+  "push_lap_limit": 1.07,
+  "slick_compounds": [
+    "SOFT",
+    "MEDIUM",
+    "HARD"
+  ],
+  "validation_constants": {
+    "VALID_RANGES": {
+      "Speed": [
+        0,
+        400
+      ],
+      "RPM": [
+        0,
+        16000
+      ],
+      "Throttle": [
+        0,
+        100
+      ],
+      "Brake": [
+        0,
+        1
+      ],
+      "nGear": [
+        0,
+        8
+      ]
+    },
+    "MIN_SAMPLES": 150,
+    "LAP_LENGTH_RANGE_M": [
+      3000,
+      7500
+    ],
+    "MAX_DISTANCE_GAP": 0.05
+  },
+  "evaluation_criteria": [
+    "accuracy",
+    "macro precision",
+    "macro recall",
+    "macro F1",
+    "one-vs-rest macro ROC-AUC",
+    "confusion matrix",
+    "per-class recall",
+    "per-session accuracy"
+  ],
+  "original_2025_results_sha256": {
+    "results/final_metrics.json": "b628d6b722d9248838074ed1ab18fb7ec1730d01501f0ee7074a9498d9b5a292",
+    "results/test_predictions.csv": "009392fba3dcd702c4f0abaf28e701c7de2a4f9be4a2a1b5c14d36f1112f83a5",
+    "results/confusion_matrix.csv": "c71f0523dab03f5067c0efec8690b99b8c3926a308733f022433b39ef1156073",
+    "results/classification_report.csv": "d4541761c2b0838ec48f3b6d5ac092020b7a0da6fe8bed5899df798ae0d6a65c",
+    "results/baselines.csv": "baca6e7945d7bc38268ee10b56076873a956fa38ce0734bfb3d65a2376ce4aff"
+  },
+  "hash_note": "text files hashed after converting CRLF to LF (checkout-independent); the model file is hashed raw"
+}

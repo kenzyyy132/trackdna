@@ -289,3 +289,14 @@ Newest entries at the bottom. Every entry records what was done, files touched, 
   - the **short demo video** is still to be recorded by the team (script: FINAL_REPORT Appendix B), the only UNVERIFIED requirement;
   - optional: a genuinely new external test (for example 2026 laps, new regulations) was not run.
 - **Unchanged throughout:** model (SHA-256 `1e18d245…`), all evaluation results, both notebooks, `data/processed`, `data/samples`.
+
+## Checkpoint 23 — Final scientific validation: data terms, freeze, 2026 decision (2026-12-07)
+- **Terms verified from the sources:** Formula 1 Guidelines and Legal Notices (rights holder), the TracingInsights data page, terms and repo licences, and the FastF1 notice. Result: we hold no F1 licence. F1 reserves text and data mining and AI use and excludes public postings from educational use. → `docs/DATASET_PROVENANCE.md` §6, FINAL_AUDIT §17.
+- **Team decisions (asked 2026-12-07):**
+  1. 2026 test: do not run; document it.
+  2. Published files: keep them; disclose the terms accurately.
+- **Freeze:** `results/frozen/frozen_model_manifest.json` (model SHA-256, schema, pipeline, code, rules, criteria, 2025 result files) + test `test_frozen_model_manifest_still_matches`.
+- **2026:** data exists for all six circuits (listing only); nothing downloaded; protocol and regulation hypotheses in `docs/EXTERNAL_VALIDATION_2026.md`. No replacement data.
+- **Claims corrected:** "no open licence" and "derived data only" (README, app Dataset Explorer and Limitations, FINAL_REPORT §2.1 and §13, DISCUSSION Q42, new Q43, checklist licence row). Limitations now says the 2026 cars are untested.
+- `pytest -q` → 60 passed. Original 2025 results unchanged (hash-checked).
+- **Open for the team:** ask the instructor and/or F1 (brandprotection@f1.com) about the data terms; record the demo video.
