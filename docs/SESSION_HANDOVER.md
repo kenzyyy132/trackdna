@@ -48,9 +48,12 @@ Two CS students' final ML project: classify which of 6 F1 circuits (Bahrain, Mon
 - QA (Checkpoint 20); fresh clone passes 59 tests; live app verified.
 New scripts: `src/verify_provenance.py`, `src/build_provenance_manifest.py`, `src/reproduce_evaluation.py`, `src/check_invalid_combinations.py`. How to re-run: `docs/REPRODUCIBILITY.md`.
 **Checkpoint 23 (2026-12-07):** data terms verified (no F1 licence; F1 reserves data-mining/AI use and public postings, see DATASET_PROVENANCE §6). 2026 external test NOT run by team decision (protocol in `docs/EXTERNAL_VALIDATION_2026.md`). Model frozen (`results/frozen/`, enforced by a test); never run the 2026 protocol without written permission.
+**Checkpoint 24 (2026-12-07):** new read-only **ML Notebook** page (`/ml-notebook`): every cell of both executed notebooks on one page in the requirements-PDF order, plus labelled artifacts and verification. Renderer `showcase/notebook_view.py`; page plan `showcase/ml_notebook.py`; Colab link setting `showcase/notebook_links.json` (null = pending). Development is **frozen** after this checkpoint.
 Remaining work belongs to the team:
-- optional: add the course name in `assets/team/team.json`;
-- record the demo (script in FINAL_REPORT Appendix B).
+- record the demo video (`docs/DEMO_RECORDING.md`), then set the checklist row to PASS;
+- the teammate adds the Colab link (`docs/COLAB_HANDOVER.md`);
+- ask the instructor about the data terms (DATASET_PROVENANCE §6);
+- optional: add the course name in `assets/team/team.json`.
 
 Rules that still apply:
 - If anything changes in `_cells.py`, rebuild and re-execute the notebook, re-run `src/build_showcase_data.py`, then pytest.

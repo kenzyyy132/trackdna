@@ -301,3 +301,32 @@ Newest entries at the bottom. Every entry records what was done, files touched, 
 - `pytest -q` → 60 passed. Original 2025 results unchanged (hash-checked).
 - **Open for the team:** ask the instructor and/or F1 (brandprotection@f1.com) about the data terms; record the demo video.
 - **Published and verified (Checkpoint 23):** commit `645402f` pushed (fast-forward). Fresh clone: provenance and freeze tests 5/5 pass, so the line-ending-independent hashes hold. Live app serves `645402f`: 20/20 pages, 0 page errors; the Dataset Explorer shows the new terms wording and Limitations lists the 2026 cars as untested. URLs unchanged.
+
+## Checkpoint 24 — ML Notebook page and submission closure (2026-12-07)
+- **New page "ML Notebook"** (`showcase/p_notebook.py`, sidebar group *Academic notebook*, URL path `/ml-notebook`). It shows the complete executed workflow on one scrolling page, in 19 groups that follow the requirements PDF (01–08).
+  - **Every cell of both executed notebooks appears exactly once**: 114 main and 77 appendix cells, with saved source, execution numbers and saved outputs (text, tables, all 33 figures). Four text cells are split in two at a heading so each half sits in its group; a test checks that the halves cover the whole cell.
+  - Groups 10–12 show each algorithm's rows from the saved result files; the shared training loops are shown once, in Group 13.
+  - The page also shows the real source of the functions the notebooks import (`src/features.py`, `src/dataset.py`, `src/predict.py`, `showcase/common.py`) and saved artifacts, each labelled with its file and the cell that wrote it.
+- **Renderer:** `showcase/notebook_view.py`. It reads the `.ipynb` JSON and never executes notebook code. HTML outputs pass through a whitelist sanitiser (no scripts, styles, links, event handlers). Long tables scroll; they are not collapsed. The page plan is in `showcase/ml_notebook.py`.
+- **Verification on page load:**
+  - model and 2025 result files are compared with the freeze record (SHA-256);
+  - 620/620 is shown only when `test_predictions.csv`, `final_metrics.json` and the reproduction agree;
+  - one real 2025 sample lap is predicted with the frozen model and compared with the saved notebook prediction.
+  - Nothing is trained.
+- **Page notes** (labelled as not part of the notebooks) correct superseded notebook text:
+  - data terms (DATASET_PROVENANCE §6);
+  - the test was evaluated more than once (read live from the checklist);
+  - resampling reduces, but does not remove, the sampling-rate dependence (REAL_DATA_AUDIT §4);
+  - closed set; 2026 not evaluated.
+- **Links:** Main notebook and Appendix → GitHub. Colab → `showcase/notebook_links.json`, `colab_url: null`, so the button shows "link pending" (no fake link).
+- **Handover docs:** `docs/COLAB_HANDOVER.md` (teammate: share the executed notebooks; do not re-run the main notebook) and `docs/DEMO_RECORDING.md` (≈ 3 min script, then flip the checklist row).
+- **Tests:** `tests/test_ml_notebook.py` (11), covering:
+  - coverage of every cell;
+  - outputs kept complete;
+  - sanitiser;
+  - page runs, shows the verified 620/620 and the matching live prediction;
+  - saved notebook outputs equal the result files (test metrics, class supports, baselines, best parameters, mean ± SD).
+  - Page-count test updated to 21. `pytest -q` → **72 passed**.
+- Browser check (local, Playwright): 19 groups, 33/33 figures, 192 code blocks, 0 exceptions, 0 error or warning boxes; checked at 1400 px and 400 px (mobile).
+- **Unchanged:** model, schema, partitions, selection rule, 2025 results, notebooks (hash-checked). No new algorithm, no 2026 experiment.
+- **Mandatory requirements still open:** only the short demo video (team task; instructions written). Team items: Colab link, data-terms question to the instructor.

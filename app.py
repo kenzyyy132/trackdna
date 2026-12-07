@@ -46,6 +46,9 @@ pages = {
         st.Page(P + "p_f1.py", title="Formula 1 in 5 Minutes", icon="🏎️", url_path="formula1"),
         st.Page(P + "p_problem.py", title="The Scientific Problem", icon="🎯", url_path="problem"),
     ],
+    "Academic notebook": [
+        st.Page(P + "p_notebook.py", title="ML Notebook", icon="📓", url_path="ml-notebook"),
+    ],
     "Data": [
         st.Page(P + "p_circuits.py", title="Circuit Encyclopedia", icon="🗺️", url_path="circuits"),
         st.Page(P + "p_dataset.py", title="Dataset Explorer", icon="🗄️", url_path="dataset"),

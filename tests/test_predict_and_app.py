@@ -120,7 +120,7 @@ def test_app_blind_challenge_flow():
 
 
 def test_showcase_has_all_pages():
-    assert len(PAGES) == 20
+    assert len(PAGES) == 21   # 20 showcase pages + the ML Notebook page (added 2026-12-07)
 
 
 @pytest.mark.parametrize("page", PAGES)

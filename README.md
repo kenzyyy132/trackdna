@@ -23,7 +23,8 @@ TRACK DNA identifies **which of six Formula 1 circuits** a complete lap was driv
 ```
 track dna/
 ├── app.py                      Streamlit entry point (navigation + brand header)
-├── showcase/                   the 20 application pages (p_*.py) + common.py (styling, loaders, helpers)
+├── showcase/                   the 21 application pages (p_*.py) + common.py (styling, loaders, helpers),
+│                               notebook_view.py / ml_notebook.py (read-only ML Notebook page), notebook_links.json
 ├── requirements.txt            exact package versions used
 ├── notebooks/
 │   ├── TRACK_DNA.ipynb         MAIN DELIVERABLE: full ML workflow with outputs
@@ -109,7 +110,7 @@ python src\build_showcase_data.py
 
 It writes `results/showcase/` (cleaning counts — checked against the documented 9,917 → 2,519 — column profiles, small development samples, VIF). No model is trained or evaluated.
 
-**Step 4 — tests:** `python -m pytest -q` (58 tests, on real recorded laps — no synthetic data: feature extraction, invalid inputs, lap-completeness check, saved model, SHAP additivity, the demo and blind-challenge flows, hidden labels before prediction, the 273-feature catalogue, and every one of the 20 app pages rendering without an exception).
+**Step 4 — tests:** `python -m pytest -q` (72 tests, on real recorded laps — no synthetic data: feature extraction, invalid inputs, lap-completeness check, saved model, SHAP additivity, the demo and blind-challenge flows, hidden labels before prediction, the 273-feature catalogue, every one of the 21 app pages rendering without an exception, and the ML Notebook page: every notebook cell shown exactly once, HTML outputs sanitised, notebook outputs equal to the saved result files).
 
 ## 4. Launch the app
 
@@ -119,7 +120,7 @@ python -m streamlit run app.py
 
 Then open http://localhost:8501. The app loads the saved model and uses the same `extract_features` function as the notebook.
 
-The application is an **academic showcase** with 20 pages in six groups (sidebar): *Start* (our story & academic journey, Formula 1 primer, problem definition) · *Data* (circuit encyclopedia, dataset explorer, data dictionary, cleaning, EDA lab) · *Features & preparation* (feature engineering lab with all 273 features, preprocessing & season split) · *Models & validation* (algorithms, cross-validation, all 88 GridSearchCV configurations, overfitting & errors) · *Results* (final evaluation, explainable AI, **Live Demo · Race Control** with the Blind Circuit Challenge) · *Integrity & wrap-up* (limitations, requirements & evidence, conclusion & references). Every number is read from saved files; every page names the notebook section behind it. Team names, IDs, course details and illustrations are set in `assets/team/team.json` and `assets/team/*.png`.
+The application is an **academic showcase** with 21 pages in seven groups (sidebar): *Start* (our story & academic journey, Formula 1 primer, problem definition) · *Academic notebook* (**ML Notebook**: the complete executed workflow of both notebooks on one scrolling page, Colab-style, read-only, in the order of the requirements PDF — https://machine-project.streamlit.app/ml-notebook) · *Data* (circuit encyclopedia, dataset explorer, data dictionary, cleaning, EDA lab) · *Features & preparation* (feature engineering lab with all 273 features, preprocessing & season split) · *Models & validation* (algorithms, cross-validation, all 88 GridSearchCV configurations, overfitting & errors) · *Results* (final evaluation, explainable AI, **Live Demo · Race Control** with the Blind Circuit Challenge) · *Integrity & wrap-up* (limitations, requirements & evidence, conclusion & references). Every number is read from saved files; every page names the notebook section behind it. Team names, IDs, course details and illustrations are set in `assets/team/team.json` and `assets/team/*.png`.
 
 **Uploading your own lap:** a CSV with one row per telemetry sample of one complete lap and the columns `Distance` (m), `Speed` (km/h), `RPM`, `Throttle` (0–100), `Brake` (0/1 or True/False), `nGear`. A FastF1 export works directly:
 

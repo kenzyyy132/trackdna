@@ -300,6 +300,8 @@ See `README.md`: create the virtual environment, run `src/collect_data.py` (plus
 
 ## Appendix B — Suggested demo script (≈ 3 minutes)
 
+Recording instructions, including the ML Notebook page: `docs/DEMO_RECORDING.md`.
+
 1. **Race Control:** pick a sample lap → *Identify circuit* → show the verdict, scores, evidence map and explanation sentences.
 2. Upload an invalid CSV (e.g. only two columns) → friendly error message.
 3. **Blind Circuit Challenge:** guess a hidden lap, then reveal the model's answer.

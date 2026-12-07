@@ -1,0 +1,6 @@
+{
+  "main_notebook_url": "https://github.com/kenzyyy132/trackdna/blob/main/notebooks/TRACK_DNA.ipynb",
+  "appendix_url": "https://github.com/kenzyyy132/trackdna/blob/main/notebooks/TRACK_DNA_Academic_Appendix.ipynb",
+  "colab_url": null,
+  "_how_to_set_colab": "Paste the teammate's shared Colab link as a string in colab_url (keep null until it exists). See docs/COLAB_HANDOVER.md."
+}
