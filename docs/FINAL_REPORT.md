@@ -236,6 +236,12 @@ We used SHAP `TreeExplainer`, which is exact for tree ensembles. The additivity 
 - Correlated neighbouring features share credit.
 - The explanations depend on the training data, which are mostly qualifying laps.
 
+**Possible bias in the explanations** (added 2026-12-07; counts from `data/processed/lap_features.csv.gz`, 1,899 laps of 2022–2024 used by the final model):
+- **Session mix differs by circuit.** All 302 Silverstone 2022 laps and all 232 Spa 2024 laps are practice laps; every other circuit-season is qualifying-type. For these two circuits, part of what SHAP shows was learned from practice driving (more fuel, mixed programmes), and the classes differ in more than layout alone.
+- **Unequal class shares.** The classes range from Silverstone 23.3 % to Suzuka 11.7 % of the training laps. SHAP values start from each class's base value (the average training score), so the explanations of different classes do not start from the same point.
+- **Unequal driver and team shares.** Top teams reach Q3 and drive more laps: Mercedes has 249 laps, Kick Sauber 42; the top 5 of 26 drivers have 32 % of the laps; one driver (COL) has 1 lap. The fingerprints are therefore weighted towards fast drivers' lines.
+- **One era of cars.** The explanations describe 2022–2025 cars and dry, maximum-attack laps; for other conditions they are untested.
+
 ## 12. Application and deployment
 
 - **Saved model:** `models/track_dna_model.joblib` holds the complete fitted pipeline, the feature configuration, the feature order, the class labels and the real metrics. Reloading it reproduces all 620 test predictions exactly.

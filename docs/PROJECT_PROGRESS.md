@@ -248,3 +248,15 @@ Newest entries at the bottom. Every entry records what was done, files touched, 
 - New: `docs/REPRODUCIBILITY.md`, `tests/test_provenance.py`. README/handover test counts → 58. `pytest -q` → **58 passed**.
 - **Unchanged:** model (SHA-256 1e18d245…), evaluation results, notebooks.
 - **Next exact action:** commit + push this checkpoint and re-verify live. Then Priority 6: re-read `References/ML_Project_Requirements_Final.pdf` (5 pages) and rebuild `docs/REQUIREMENTS_CHECKLIST.md` with PASS/PARTIAL/FAIL/N/A/UNVERIFIED + file + notebook section + evidence for every item. Then Priority 7 (full page-by-page QA of hardcoded numbers) and Priority 8 (docs consistency: STUDY_NOTES, DISCUSSION_QUESTIONS, FINAL_REPORT).
+
+## Checkpoint 19 — Priority 6: requirements audit (2026-12-07)
+- Re-read `References/ML_Project_Requirements_Final.pdf` (5 pages). Machine-checked the executed notebooks: main 114 cells / 62 code cells, appendix 77 / 39, all executed, 0 errors; all 21 cited figures exist.
+- `docs/REQUIREMENTS_CHECKLIST.md` rewritten in the PDF's wording, with Status / file / notebook section / evidence / remaining issue. **71 rows: 64 PASS, 2 PARTIAL, 0 FAIL, 4 N/A, 1 UNVERIFIED**:
+  - PARTIAL: the test was evaluated more than once (disclosed incident); input validation cannot detect an unknown circuit (closed set);
+  - UNVERIFIED: the short demo video is not in the repo; the team must record it.
+- **Found and fixed:**
+  - the app's Requirements page hardcoded "✅ met" for every row; it now reads the Status column (new test `test_requirements_checklist_has_a_real_status_for_every_row`);
+  - XAI "note bias" was missing → an evidence-based bias note was added to FINAL_REPORT §11 and the Explainable AI page (practice-lap circuits, class/driver/team shares); the locked notebook is unchanged;
+  - "invalid combinations" check: new `src/check_invalid_combinations.py` → `results/quality/` (development data only; 0 physically impossible combinations).
+- `pytest -q` → 59 passed. Local browser: Requirements and XAI pages render, 0 errors.
+- **Next exact action:** commit/push, then Priority 7 (page-by-page check of every hardcoded number against the saved CSVs, plus mobile layout) and Priority 8 (STUDY_NOTES, DISCUSSION_QUESTIONS, FINAL_REPORT consistency with REAL_DATA_AUDIT / FINAL_AUDIT §16).

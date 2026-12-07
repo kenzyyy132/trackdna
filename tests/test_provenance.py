@@ -37,3 +37,19 @@ def test_evaluation_reproduction_matches_saved_results():
     report = json.loads((ROOT / "results" / "reproduction" / "evaluation_reproduction.json").read_text())
     assert report["all_checks_pass"]
     assert report["metrics"]["correct"] + report["metrics"]["errors"] == report["test_laps"] == 620
+
+
+def test_requirements_checklist_has_a_real_status_for_every_row():
+    """The app's Requirements page reads these statuses; every row must have one, and the summary must match."""
+    import re
+    text = (ROOT / "docs" / "REQUIREMENTS_CHECKLIST.md").read_text(encoding="utf-8")
+    rows = [line for line in text.splitlines() if line.startswith("| ") and not line.startswith("| Requirement")]
+    statuses = [[c.strip() for c in r.strip().strip("|").split("|")][1] for r in rows]
+    allowed = {"PASS", "PARTIAL", "FAIL", "NOT APPLICABLE", "UNVERIFIED"}
+    assert statuses and set(statuses) <= allowed
+    summary = re.search(r"(\d+) rows: (\d+) PASS, (\d+) PARTIAL, (\d+) FAIL, (\d+) NOT APPLICABLE[^,]*, (\d+) UNVERIFIED",
+                        text)
+    assert summary, "summary line missing"
+    total, *counts = map(int, summary.groups())
+    assert total == len(statuses)
+    assert counts == [statuses.count(s) for s in ("PASS", "PARTIAL", "FAIL", "NOT APPLICABLE", "UNVERIFIED")]

@@ -14,7 +14,8 @@ qa("A traceability matrix from the course requirements to the implementation.",
    "it.",
    "Parsed live from docs/REQUIREMENTS_CHECKLIST.md (based on References/ML_Project_Requirements_Final.pdf) and "
    "linked to the pages of this application.",
-   "All technical requirements are met with executed evidence; the short demo video is left to the team.",
+   "Status per requirement is read from the checklist: PARTIAL and UNVERIFIED items are shown with their "
+   "remaining issue (e.g. the short demo video, which the team must record).",
    "Each number in the app can be traced back to a notebook section and a saved file.")
 
 APP_PAGE = {"01": "Scientific Problem · Dataset Explorer · Data Dictionary", "02": "Data Cleaning · EDA Lab (outliers)",
@@ -24,28 +25,30 @@ APP_PAGE = {"01": "Scientific Problem · Dataset Explorer · Data Dictionary", "
             "08": "Live Demo · Race Control", "Fi": "Our Story & Journey · Conclusion"}
 
 
+ICON = {"PASS": "✅ PASS", "PARTIAL": "🟡 PARTIAL", "FAIL": "❌ FAIL", "NOT APPLICABLE": "➖ N/A",
+        "UNVERIFIED": "❔ UNVERIFIED"}
+
+
 @st.cache_data(show_spinner=False)
 def checklist():
+    """One row per requirement; the status is READ from the checklist file (never assumed)."""
     text = (ROOT / "docs" / "REQUIREMENTS_CHECKLIST.md").read_text(encoding="utf-8")
     rows, area = [], None
     for line in text.splitlines():
         if line.startswith("## "):
             area = line[3:].strip()
             continue
-        if not line.startswith("|") or line.startswith("|---") or area is None or area.startswith("Academic"):
+        if area is None or not (area[:2].isdigit() or area.startswith("Final")):
             continue
-        cells = [c.strip() for c in line.strip("|").split("|")]
-        if cells[0] in ("Requirement", "Item from the review"):
+        if not line.startswith("|") or line.startswith("|---"):
             continue
-        req, impl, ev = (cells + ["", ""])[:3] if len(cells) >= 3 else (cells[0], "", cells[-1])
-        if area.startswith("Final"):
-            req, impl, ev = cells[0], "", cells[1]
-        nb = ", ".join(re.findall(r"NB §\s?[\d.]+(?:\s?[A-H])?", impl + " " + ev))
-        apx = ", ".join(re.findall(r"Appendix §\s?[\d.–]+", impl + " " + ev))
-        status = "⏳ pending (team)" if "to be recorded" in ev else "✅ met"
-        rows.append({"area": area, "requirement": req, "status": status, "notebook": nb or "—", "appendix": apx or "—",
-                     "implementation": impl or "—", "evidence / artifacts": ev,
-                     "app page": APP_PAGE.get(area[:2], "—")})
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if cells[0] == "Requirement" or len(cells) < 6:
+            continue
+        req, status, impl, section_, ev, issue = cells[:6]
+        rows.append({"area": area, "requirement": req, "status": ICON.get(status, status),
+                     "notebook / appendix": section_, "implementation": impl, "evidence": ev,
+                     "remaining issue": issue, "app page": APP_PAGE.get(area[:2], "—")})
     return pd.DataFrame(rows)
 
 
@@ -53,16 +56,16 @@ table = checklist()
 c1, c2, c3 = st.columns([2, 1.4, 1])
 q = c1.text_input("Search requirements", placeholder="e.g. VIF, confusion, GridSearchCV")
 areas = c2.multiselect("Area", table["area"].unique().tolist())
-pending = c3.toggle("Only open items")
+open_only = c3.toggle("Only items not PASS")
 view = table
 if q:
     view = view[view.apply(lambda r: q.lower() in " ".join(map(str, r.values)).lower(), axis=1)]
 if areas:
     view = view[view["area"].isin(areas)]
-if pending:
-    view = view[view["status"].str.contains("pending")]
-st.caption(f"{len(view)} of {len(table)} requirements · {int(table['status'].str.contains('met').sum())} met · "
-           f"{int(table['status'].str.contains('pending').sum())} pending")
+if open_only:
+    view = view[~view["status"].str.contains("PASS|N/A")]
+counts = table["status"].value_counts()
+st.caption(f"{len(view)} of {len(table)} rows · " + " · ".join(f"{k} {v}" for k, v in counts.items()))
 st.dataframe(view, width="stretch", hide_index=True, height=520)
 
 section("Supporting documents")

@@ -1,128 +1,117 @@
 # TRACK DNA — Requirements Checklist
 
-Source: `References/ML_Project_Requirements_Final.pdf` (pages 1–5). "NB §" = section of `notebooks/TRACK_DNA.ipynb`. All items verified on 2026-12-05 by executing the notebook end-to-end (0 errors) and `pytest` (29 passed after the audit). Independent audit with evidence: `docs/FINAL_AUDIT.md`.
+**Source:** `References/ML_Project_Requirements_Final.pdf`, all 5 pages, re-read on 2026-12-07. Each row uses the PDF's own wording.
+**Status values:** PASS (executed evidence exists) · PARTIAL (met only in part; the gap is stated) · FAIL · NOT APPLICABLE · UNVERIFIED (cannot be checked from the repository).
+**Evidence rule:** "NB §" = section of the executed `notebooks/TRACK_DNA.ipynb` (114 cells, 62 code cells, all executed, 0 errors); "Appendix §" = `notebooks/TRACK_DNA_Academic_Appendix.ipynb` (77 cells, all executed, 0 errors). All 21 figures the notebook saves exist in `results/figures/`. The app's *Requirements & Evidence* page reads the Status column of this file.
 
-## 01 Problem definition & data understanding
-| Requirement | Implementation | Evidence |
-|---|---|---|
-| Real-world problem, users, why ML | NB §1.1, README, FINAL_REPORT §1 | text |
-| Objectives, expected output, measurable success criteria | NB §1.1 (target 97–100 % accuracy / macro F1 on unseen season) | text |
-| Dataset source, collection method, licence, limitations | NB §1.2, DATA_DICTIONARY §1, `src/collect_data.py` | collection log table (32 sessions) |
-| Load data, random records, shape, dtypes | NB §1.3 | lap table 9,917 × 29; telemetry 5.45 M rows |
-| Column names, statistics, unique counts | NB §1.3 | `describe()`, `nunique()` tables |
-| Task type | NB header: supervised multiclass classification | text |
-| Target and meaningful inputs | NB §1.3 feature-role table | table |
-| Target balance / class frequencies | NB §1.3 crosstab, §2.3 A | max/min class ratio 1.99 |
-| Flag IDs, personal identifiers, leakage | NB §1.3 role table, §2.4 schema check, §3.6.1 check (4) | assert: no forbidden columns |
-| Who benefits, how the app is used | NB §1.1 | text |
+**Summary (2026-12-07, counted from the tables below):** 71 rows: 64 PASS, 2 PARTIAL, 0 FAIL, 4 NOT APPLICABLE (regression/clustering alternatives), 1 UNVERIFIED (demo video).
 
-## 02 Data cleaning
-| Requirement | Implementation | Evidence |
-|---|---|---|
-| Missing values + justified handling | NB §1.4.1 | LapTime missing 3,013 → removed (no imputation of laps) |
-| Duplicates | NB §1.4.2 | 0 duplicate laps / telemetry rows |
-| Invalid values, types, misleading labels | NB §1.4.3, `validate_lap` | 624 throttle samples > 100 % → clipped; range table |
-| Outliers (IQR / z / plots) | NB §2.3 C (IQR within circuit), boxplots §2.3 B | outlier table (0.1–1.8 % of laps) |
-| Justify keeping/removing outliers | NB §2.3 C | kept: valid real laps |
-| Before/after evidence | NB §1.4.4 waterfall, §1.4.7 table + figure 01 | 9,917 → 2,519 laps |
+## 01 Problem Definition & Data Understanding
+| Requirement | Status | Implementation | Notebook / appendix | Evidence | Remaining issue / correction |
+|---|---|---|---|---|---|
+| State the real-world problem, intended users and why ML is useful | PASS | README, FINAL_REPORT §1, app *Scientific Problem* | NB §1.1 | problem/users/why-ML text | — |
+| Define objectives, expected output and measurable success criteria | PASS | FINAL_REPORT §1 | NB §1.1 | target ≥ 97 % accuracy and macro F1 on an unseen season | — |
+| Describe the dataset source, collection method, license and limitations | PASS | `src/collect_data.py`, `docs/DATASET_PROVENANCE.md`, DATA_DICTIONARY | NB §1.2 | collection log (32 sessions); licence section states that no open-data licence was found | licence is "academic non-commercial use", not an explicit open licence (stated honestly) |
+| Load the data, inspect random records and report shape and data types | PASS | `src/dataset.py` | NB §1.3 | `.sample()` tables; lap table 9,917 × 29; telemetry 5,450,678 rows; dtypes | — |
+| Review column names, statistics and unique-value counts | PASS | — | NB §1.3 | `describe()`, `nunique()`, column role table | — |
+| Identify the task type: classification, regression or clustering | PASS | — | NB §1.1 | supervised multiclass classification (6 classes) | — |
+| Define the target (if supervised) and meaningful input features | PASS | `src/features.py` | NB §1.3, NB §2.2 | target = Circuit; inputs = 273 telemetry features | — |
+| Inspect target balance and class frequencies when applicable | PASS | — | NB §1.3, NB §2.3 A | class counts; ratio 1.99 (development) / 1.69 (all seasons) | — |
+| Flag IDs, personal identifiers and potential target leakage | PASS | `src/features.py` (no metadata used) | NB §1.3, NB §2.4, NB §3.6.1 | role table; assert: no forbidden column; FINAL_AUDIT §4 and §16 (0 shared sessions, imputer fitted on 2022–24 only) | — |
+| Explain who benefits and how the application will be used | PASS | app *Live Demo* intro, FINAL_REPORT §1 | NB §1.1 | decision support for telemetry with missing/doubtful circuit metadata | — |
 
-## 03 EDA
-| Requirement | Implementation | Evidence |
-|---|---|---|
-| Histograms / density | NB §2.3 A | figures 04, 05 |
-| Boxplots | NB §2.3 B | figure 06 |
-| Count plots | NB §2.3 A | figures 03, 05 (brake, gear) |
-| Skewness / kurtosis (optional) | NB §2.3 A | table |
-| Correlation heatmap | NB §2.3 E | figure 08 |
-| Scatter plots | NB §2.3 D | figure 07 |
-| Feature vs target | NB §2.3 B, D | boxplots by circuit, scatter |
-| GroupBy summaries | NB §2.3 D | circuit summary table |
-| VIF | NB §2.3 E | VIF table |
-| Unusual patterns / invalid combinations | NB §1.4.4 (weather/tyre), §2.3 C | tables |
-| PCA (optional) | NB §2.3 G | figure 12 |
-| Rare categories | NB §2.3 G | COL 1 lap; smallest cells |
-| ≥ 3 evidence-based findings | NB §2.3 H (5 findings) | text |
-| Explain important figures, link to features/risks | interpretations after figures | text |
-| F1-specific plots | NB §2.3 F | figures 09, 10, 11 |
+## 02 Data Cleaning
+| Requirement | Status | Implementation | Notebook / appendix | Evidence | Remaining issue / correction |
+|---|---|---|---|---|---|
+| Find missing values and justify imputation, retention or removal | PASS | `src/dataset.py`, `validate_lap` | NB §1.4.1 | 3,013 laps without lap time removed (not imputed); median imputer in the pipeline (0 NaN in final features) | — |
+| Detect duplicates and drop only genuinely duplicated records | PASS | — | NB §1.4.2 | 0 duplicate laps / telemetry rows; nothing dropped; re-checked FINAL_AUDIT §16 | — |
+| Correct invalid values, inconsistent types or misleading labels | PASS | `features.validate_lap` | NB §1.4.3 | range table; 624 throttle readings > 100 % clipped; Brake/True-False types unified | — |
+| Detect outliers with IQR, Z-scores or suitable visualizations | PASS | — | NB §2.3 B, NB §2.3 C | IQR within circuit (0.1–1.8 % of laps); boxplots (figure 06) | Z-scores not used (IQR is one of the PDF's options) |
+| Justify keeping, capping, transforming or removing outliers | PASS | — | NB §2.3 C | kept: real, rule-compliant laps; reasoning in the notebook | — |
+| Show before/after data-quality evidence and cleaning choices | PASS | `src/build_showcase_data.py` (counts asserted) | NB §1.4.4, NB §1.4.7 | waterfall 9,917 → 2,519; figure 01; `docs/DATASET_PROVENANCE.md` §3 | — |
 
-## 04 Preprocessing
-| Requirement | Implementation | Evidence |
-|---|---|---|
-| Define X and y | NB §2.4 | code |
-| Appropriate split (group/time-aware) | NB §2.1 season split + LeaveOneGroupOut | split table, integrity asserts |
-| Fit transforms on training only | Pipelines (imputer, scaler) inside CV | NB §2.4 `make_pipeline` |
-| New features justified | NB §2.2 feature tables | text |
-| Record created/modified/removed features | NB §2.2, §1.3 roles, DATA_DICTIONARY §4 | tables |
-| Compare with/without new features | NB §2.5 | `results/feature_set_comparison.csv` |
-| Class imbalance only if needed | NB §2.3 A, §2.4 (ratio 1.99 → no resampling) | text |
+## 03 Exploratory Data Analysis
+| Requirement | Status | Implementation | Notebook / appendix | Evidence | Remaining issue / correction |
+|---|---|---|---|---|---|
+| Show numerical distributions (histograms / density plots) | PASS | — | NB §2.3 A | figures 04, 05 | — |
+| Use boxplots to inspect spread and unusual values | PASS | — | NB §2.3 B | figure 06 | — |
+| Use count plots for important categorical features | PASS | — | NB §2.3 A | figure 03 (circuit), figure 05 (brake, gear) | — |
+| Optional: skewness, kurtosis or useful transformations | PASS | — | NB §2.3 A | skewness/kurtosis table | optional |
+| Use correlations / heatmaps where statistically meaningful | PASS | — | NB §2.3 E | figure 08 | — |
+| Use scatter plots for numerical feature relationships | PASS | — | NB §2.3 D | figure 07 | — |
+| Compare features to targets with suitable plots | PASS | — | NB §2.3 B, NB §2.3 D, NB §2.3 F | boxplots by circuit, scatter, fingerprints (figures 09–11) | — |
+| Use GroupBy summaries to explain meaningful differences | PASS | — | NB §2.3 D | circuit summary table | — |
+| Check multicollinearity (e.g., VIF) if relevant | PASS | `results/showcase/vif.csv` | NB §2.3 E | VIF table (max 607.5; 9 of 14 > 10) | — |
+| Investigate unusual patterns and invalid combinations | PASS | `src/check_invalid_combinations.py` (supplementary, 2026-12-07) | NB §1.4.3, NB §1.4.4, NB §2.3 C | single-signal checks in the notebook; cross-signal check `results/quality/invalid_combination_check.csv`: impossible combinations (< 50 km/h in gear ≥ 7; RPM < 4,000 above 150 km/h) = 0; brake + full throttle 0.26 % of readings (pedal transitions; channels sampled at different times) | the cross-signal check was added after the locked evaluation; descriptive only, nothing removed |
+| Optional: pairplots, PCA or cluster visualization | PASS | — | NB §2.3 G | figure 12 (PCA) | optional |
+| Identify rare categories that may affect generalization | PASS | — | NB §2.3 G | drivers with < 10 laps (COL: 1 lap); smallest circuit-season cells | — |
+| Write at least 3 evidence-based findings from the EDA | PASS | — | NB §2.3 H | 5 findings | — |
+| Explain what each important figure demonstrates | PASS | — | NB §2.3 A–G | interpretation under each figure | — |
+| Relate findings to feature design and possible risks | PASS | — | NB §2.3 H, NB §2.5 | finding 2 → segment features; finding 5 → season validation | — |
+| Optional: automated EDA report or visual dashboard | PASS | app *EDA Lab* | — | interactive dashboard | optional |
 
-## 05 Build & train models
-| Requirement | Implementation | Evidence |
-|---|---|---|
-| Three different algorithms, researched | KNN, DT, RF — NB §3.1 | research table |
-| Consistent features and pipelines | NB §2.4/§3.2 same X, same folds | code |
-| Default baselines before tuning | NB §3.2; default hyperparameters listed in Appendix §3 | baseline table; `get_params()` table |
-| Validation scores, runtime, complexity | NB §3.2 | fit s, predict ms/lap, depth/leaves/nodes |
-| Appropriate CV | leave-one-season-out (2 folds); 3 folds on 2022–24 | NB §2.4, §3.5. Appendix §4–5: exact folds, per-fold scores, mean ± SD (accuracy and macro F1), train–validation gaps, and why season folds rather than random folds (`results/academic_review/cv_fold_assignment.csv`, figures A01–A03) |
-| Tune documented hyperparameters on training data | GridSearchCV, NB §3.3 | 24/32/32 candidates; all 88 candidates with fold scores in Appendix §7 (`results/academic_review/grid_*.csv`) |
-| Default vs tuned, justify selection | NB §3.4; Appendix §7.4–7.5 (ranks of the defaults, ties, default-vs-tuned with SD) | `results/model_comparison.csv`, figures 14 and A07 |
+## 04 Data Preprocessing
+| Requirement | Status | Implementation | Notebook / appendix | Evidence | Remaining issue / correction |
+|---|---|---|---|---|---|
+| Define input X and target y for supervised learning; use X only for clustering | PASS | — | NB §2.4 | X = 273 features, y = Circuit | — |
+| Create an appropriate train/test or group/time-aware split where needed | PASS | — | NB §2.1 | 2022–23 train · 2024 validation · 2025 test; 0 sessions in two partitions | — |
+| Fit imputation, encoding, scaling and learned transforms on training data only | PASS | `Pipeline` (imputer, scaler for KNN) | NB §2.4, Appendix §3 | fitted inside each CV fold; the saved imputer equals the 2022–24 medians (FINAL_AUDIT §16) | — |
+| Create useful new features (e.g., ratios, counts, date components) if justified | PASS | `src/features.py` | NB §2.2 | 23 statistical + 250 segment features, with reasons | — |
+| Record which features were created, modified or removed and explain why | PASS | DATA_DICTIONARY | NB §2.2, Appendix §2 | 29-row Added/Changed/Removed table | — |
+| Compare validation results with and without new features where feasible | PASS | `results/feature_set_comparison.csv` | NB §2.5 | statistical 0.9646 vs combined 0.9992 mean 2024 macro F1 | — |
+| Address class imbalance only if needed, without leaking into validation data | PASS | — | NB §2.3 A, NB §2.4 | ratio 1.99 → no resampling; macro metrics reported | — |
 
-## 06 Evaluation, error analysis, reliability
-| Requirement | Implementation | Evidence |
-|---|---|---|
-| Accuracy, precision, recall, F1 | NB §3.6 | all 1.000 on 620 test laps |
-| ROC-AUC (if suitable) | NB §3.6 one-vs-rest | 1.000, figure 15 |
-| Confusion matrix | NB §3.6 | figure 15, `results/confusion_matrix.csv` |
-| Error analysis | NB §3.7 (0 test errors → least confident laps studied); development-stage error analysis in Appendix §6 (out-of-fold predictions, classification reports, confusion matrices, DT decision path) | figures 16, A04, A05 |
-| Reliability: score interpretation, no calibrated claims | NB §3.8.1, app labels "model score" | figure 17 |
-| Select by validation, test once | NB §3.4–3.6, EXPERIMENT_LOG E3 | selection fixed before test; one accidental, unobserved execution documented in FINAL_AUDIT §3 |
-| Extra checks for a perfect score | NB §3.6.1 (CI, duplicates, permutation test) | outputs |
-| Robustness | NB §3.8.2 | `results/robustness.csv` |
+## 05 Build & Train Models
+| Requirement | Status | Implementation | Notebook / appendix | Evidence | Remaining issue / correction |
+|---|---|---|---|---|---|
+| Research and justify three suitable, meaningfully different ML algorithms | PASS | app *Algorithm Encyclopedia* | NB §3.1 | KNN (distance), Decision Tree (rules), Random Forest (ensemble) | — |
+| Use consistent feature definitions and model pipelines for fair comparison | PASS | — | NB §2.4, NB §3.2 | same X, same folds, same `make_pipeline` | — |
+| Train default baselines before any hyperparameter tuning | PASS | — | NB §3.2, Appendix §3 | default table; `get_params()` | — |
+| Record validation scores, relevant runtime and model complexity | PASS | `results/academic_review/appendix_runtime.csv` | NB §3.2, Appendix §5 | fit s, predict ms/lap, depth/leaves/nodes | — |
+| Use cross-validation appropriate to the problem and dataset structure | PASS | `LeaveOneGroupOut` (groups = season) | NB §2.4, Appendix §4, Appendix §5 | per-fold scores, mean ± SD; random folds overstate DT (0.9992 vs 0.9794) | only 2 folds: SD is a rough indication (stated) |
+| Tune a sensible, documented set of hyperparameters using training data | PASS | GridSearchCV | NB §3.3, Appendix §7 | 88 candidates (24/32/32) on 2022–23 season folds | — |
+| Compare default versus tuned models and justify the candidate selected | PASS | `results/model_comparison.csv` | NB §3.4, Appendix §7.4–7.5 | pre-registered rule; RF default, KNN tuned and RF tuned tie at 1.000 → tie-break to the default; app says "not uniquely superior" | — |
 
-## 07 Explainable AI
-| Requirement | Implementation | Evidence |
-|---|---|---|
-| Suitable method | SHAP TreeExplainer (exact for RF); additivity verified | NB §3.9 |
-| Global behaviour | top-20 features, signal shares, segment importance, track maps | figures 18–21 |
-| Local behaviour | waterfall plots for two test laps; app explanations | figures 22 |
-| Plain-language explanation | NB §3.9 interpretations, app sentences | text |
-| Compare with domain knowledge; bias & limitations | NB §3.9 global interpretation | text |
+## 06 Model Evaluation, Error Analysis & Reliability
+| Requirement | Status | Implementation | Notebook / appendix | Evidence | Remaining issue / correction |
+|---|---|---|---|---|---|
+| Classification: Accuracy, Precision, Recall, F1, ROC-AUC; confusion matrix | PASS | `src/reproduce_evaluation.py` | NB §3.6 | all 1.000 on 620 laps; figure 15; reproduced independently (`results/reproduction/`) | — |
+| Regression: MAE, RMSE, R²; residual and actual-vs-predicted plots | NOT APPLICABLE | — | — | classification task | — |
+| Clustering: Silhouette, Davies-Bouldin, Calinski-Harabasz | NOT APPLICABLE | — | — | classification task | — |
+| Error analysis: study misclassifications | PASS | — | NB §3.7, Appendix §6 | 0 test errors (stated, none invented) → least-confident test laps; development errors KNN 2 / DT 21 / RF 0 analysed | — |
+| Reliability: check confidence / score interpretation; do not assume raw scores are calibrated | PASS | app score notes | NB §3.8.1 | figure 17; scores labelled "vote share, not calibrated" | — |
+| Select by validation evidence; use untouched test data once at the end | PARTIAL | — | NB §3.4–3.6 | selection fixed before the test | the test cell ran more than once: one accidental, unobserved run, the official run, and one re-run with identical output (FINAL_AUDIT §3). The 2026-12-07 reproduction also re-reads the test laps. No decision changed; disclosed in NB §3.6 and DISCUSSION_QUESTIONS Q12 |
 
-## 08 Application & deployment
-| Requirement | Implementation | Evidence |
-|---|---|---|
-| Save & reload full fitted pipeline | `models/track_dna_model.joblib`; reload check | NB §3.10 asserts; test_predict_and_app |
-| Streamlit interface matching the use case | `app.py` + `showcase/` (20-page academic showcase; Live Demo · Race Control with step-by-step prediction and the blind challenge; circuit labels hidden until after the prediction) | AppTest (every page renders, demo flows), Playwright browser check (2026-12-06) |
-| Validate fields, types, ranges, missing entries, unknown categories | `features.validate_lap` + `check_lap_completeness` (app path); no categorical inputs; an unknown circuit cannot be detected (stated in the app) | tests (17 + 5 invalid-input cases) |
-| Friendly errors, no crash | app error messages | browser test: missing columns, half lap, binary file, part-laps (FINAL_AUDIT §12) |
-| Same feature schema as trained pipeline | `predict_lap` asserts feature order | test_artifact_contents |
-| Prediction + XAI output | Live Demo steps 1–6: raw telemetry → fingerprint → 273-value feature vector → scores → SHAP explanation → reveal; Explainable AI page (global + local) | screenshot, AppTest |
-| Scores labelled (not calibrated probabilities) | app note under scores | text |
-| Local launch instructions | README §4 | — |
-| GUI complements the notebook | every app page names its notebook / appendix section and saved files; Requirements & Evidence page parses this checklist | `showcase/p_requirements.py` |
+## 07 Explainable AI (XAI)
+| Requirement | Status | Implementation | Notebook / appendix | Evidence | Remaining issue / correction |
+|---|---|---|---|---|---|
+| Select SHAP, LIME or an explanation method suitable for the trained model | PASS | `src/predict.py` | NB §3.9 | SHAP TreeExplainer (exact for RF); additivity checked in tests | — |
+| Show global behavior: key features that influence predictions overall | PASS | app *Explainable AI* | NB §3.9 | figures 18–21, `results/shap_global.csv` | — |
+| Show local behavior: why one or more individual outputs were produced | PASS | app *Live Demo* step 5 | NB §3.9 | figure 22 (Monaco, Spa); live SHAP for each lap | — |
+| Use clear charts and explain important factors in plain language | PASS | `explanation_sentences()` | NB §3.9 | plain-language sentences | — |
+| Compare explanations with domain knowledge; note bias and limitations | PASS | FINAL_REPORT §11, app *Explainable AI* (bias expander, 2026-12-07) | NB §3.9 | domain match (La Source, Monaco hairpin, Monza straights); association ≠ causation; training-data bias (practice-lap circuits, class/driver/team shares) | the bias note was added to the report and app on 2026-12-07; the locked notebook text is unchanged |
+| For clustering, use cluster profiles / representative examples | NOT APPLICABLE | — | — | classification task | — |
 
-## Final submission
-| Requirement | Evidence |
-|---|---|
-| Organised code, provenance, dependency file | folder structure, DATA_DICTIONARY, `requirements.txt` |
-| Written workflow (objectives, EDA, cleaning, features) | notebook, FINAL_REPORT |
-| Baseline/tuned comparison, error analysis, reliability, XAI | notebook §3, FINAL_REPORT |
-| Saved model, working app, launch guide | `models/`, `app.py`, README |
-| Short demo | *to be recorded by the team* (suggested script in FINAL_REPORT §9) |
+## 08 Application & Deployment (Streamlit)
+| Requirement | Status | Implementation | Notebook / appendix | Evidence | Remaining issue / correction |
+|---|---|---|---|---|---|
+| Save and reload the complete fitted model with its preprocessing steps | PASS | `models/track_dna_model.joblib` | NB §3.10 | reload reproduces every test prediction (assert); `tests/test_predict_and_app.py` | — |
+| Build a Streamlit interface that matches the project use case | PASS | `app.py`, `showcase/` | — | 20 pages; live and local browser checks 2026-12-07 (REAL_DATA_AUDIT §9) | — |
+| Validate required fields, types, ranges, missing entries and unknown categories | PARTIAL | `features.validate_lap`, `check_lap_completeness` | — | `tests/test_features.py` (corrupted copies of real laps) | there are no categorical inputs; an unknown **circuit** cannot be detected (closed-set model) — stated in the app; completeness is only heuristic |
+| Show clear, user-friendly errors for invalid input instead of crashing | PASS | `showcase/p_demo.py` | — | browser tests: missing columns, half lap, part-laps (FINAL_AUDIT §12) | — |
+| Confirm the app uses the same feature schema as the trained pipeline | PASS | `src/predict.py` | NB §3.10 | `feature_names()` == artifact order (test) | — |
+| Show an understandable prediction / estimate and corresponding XAI output | PASS | Live Demo steps 1–6 | — | live check 10/10 interactions | — |
+| For classification, show calibrated probabilities only when justified; otherwise label scores | PASS | app notes | NB §3.8.1 | "model score … not calibrated probabilities" | — |
+| For regression, include uncertainty information if it can be supported | NOT APPLICABLE | — | — | classification task | — |
+| Deploy online or provide reproducible local launch instructions | PASS | https://machine-project.streamlit.app/, README, `docs/REPRODUCIBILITY.md` | — | live app verified 2026-12-07 (commit `9367573`) | — |
 
-## Academic appendix (added 2026-12-05, development data 2022–2024 only)
-`notebooks/TRACK_DNA_Academic_Appendix.ipynb` was executed top to bottom without errors. It closes every incomplete or missing item of `docs/ACADEMIC_REVIEW.md`, which now has 56 items: 52 Correct, 4 N/A.
+## Final Project Submission
+| Requirement | Status | Implementation | Notebook / appendix | Evidence | Remaining issue / correction |
+|---|---|---|---|---|---|
+| Organized source code, dataset provenance and environment/dependency file | PASS | `src/`, `showcase/`, `requirements.txt`, `docs/DATASET_PROVENANCE.md` | — | 2,519/2,519 laps traced to the archive | — |
+| Written workflow: objectives, EDA findings, cleaning and feature choices | PASS | FINAL_REPORT | NB §1–2 | — | — |
+| Baseline/tuned comparison, error analysis, reliability and XAI findings | PASS | FINAL_REPORT §8–11 | NB §3 | — | — |
+| Saved model, working app, deployment link or launch guide and short demo | UNVERIFIED | model, app, link, guide present | — | demo script in FINAL_REPORT Appendix B | **short demo video not found in the repository**; the team must record it (≈ 3 min) and add the link |
 
-| Item from the review | Where | Evidence (executed output) |
-|---|---|---|
-| Default hyperparameters | Appendix §3 | `get_params()` table for KNN, DT, RF and the preprocessing steps |
-| Added / Changed / Removed feature table | Appendix §2 | 29-row `changes` table + ✅ checks (23 + 250 = 273 inputs, no metadata) |
-| Individual fold scores + exact folds | Appendix §4.1, §5.1 | fold table (2023→2022, 2022→2023, 0 overlap), per-fold train/validation scores |
-| Mean ± SD of accuracy and macro F1 | Appendix §5.2 | e.g. DT 0.9794 ± 0.0206 / 0.9694 ± 0.0306 |
-| Train–validation gap, overfitting | Appendix §5.1–5.4 | KNN 0.0017, DT 0.0206, RF 0; DT complexity curve |
-| Development error analysis | Appendix §6 | out-of-fold errors KNN 2 / DT 21 / RF 0; reports, confusion matrices |
-| Complete GridSearchCV results, default vs tuned | Appendix §7 | 88 candidates, identical to the saved files (automatic check) |
-| Why 2 season folds; limits of 2-fold tuning | Appendix §4.2, §8 | random 5-fold overstates DT accuracy (0.9992 vs 0.9794) |
-| Exploratory LR / SVM (not candidates) | Appendix §9 | LR 1.000 with segments, 6 errors on 2024 with statistics only |
-
-The locked model, the test predictions and the final metrics were not changed (checked in the appendix's last cell).
+## Status counts
+The 2 PARTIAL items are disclosed limitations: of the design (closed-set model, heuristic completeness check) and of the history (the test was evaluated more than once). None can be "fixed" without new data or a new model, and changing the model after the test would itself break the requirements.

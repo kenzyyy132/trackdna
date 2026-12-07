@@ -120,6 +120,19 @@ callout("SHAP explains the <b>model</b>, not the physics: 'segment 10 speed supp
         "value as evidence for Monza, not that the speed causes the circuit. A feature with a large SHAP value may also "
         "stand in for correlated neighbours.", "teal")
 
+with st.expander("Possible bias in these explanations (training-data composition)"):
+    st.markdown(
+        "Counted on the 1,899 laps of 2022–2024 used by the final model (`data/processed/lap_features.csv.gz`):\n\n"
+        "- **Session mix differs by circuit:** all 302 Silverstone 2022 laps and all 232 Spa 2024 laps are practice "
+        "laps; all other circuit-seasons are qualifying-type. Part of what SHAP shows for these two circuits was "
+        "learned from practice driving.\n"
+        "- **Unequal class shares** (Silverstone 23.3 % … Suzuka 11.7 %): SHAP starts from each class's base value, "
+        "so explanations of different classes do not start from the same point.\n"
+        "- **Unequal driver and team shares:** top teams reach Q3 and drive more laps (Mercedes 249 vs Kick Sauber "
+        "42; the top 5 of 26 drivers have 32 % of the laps), so the fingerprints lean towards fast drivers' lines.\n"
+        "- **One car era, dry maximum-attack laps:** explanations for race laps, wet laps or other regulations are "
+        "untested.")
+
 section("Notebook figures")
 a, b = st.columns(2)
 with a:
