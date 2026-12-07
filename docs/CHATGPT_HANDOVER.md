@@ -71,7 +71,7 @@ Extreme but real F1 values (354 km/h, 13,000+ RPM) are kept. Within-circuit IQR 
 |---|---|---|---|---|
 | Train (+ 2 season CV folds) | 2022–2023 | 1,231 | 14 | 25 |
 | Development validation | 2024 | 668 | 7 | 21 |
-| Final test (used once) | 2025 | 620 | 7 | 21 |
+| Final test (held out) | 2025 | 620 | 7 | 21 |
 
 Laps per circuit (train / validation / test):
 

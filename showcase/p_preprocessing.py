@@ -72,7 +72,7 @@ with t2:
  <div class="season" style="background:#2A2B33">2022<small>training + CV fold</small></div>
  <div class="season" style="background:#2A2B33">2023<small>training + CV fold</small></div>
  <div class="season" style="background:#5A4A10">2024<small>development validation</small></div>
- <div class="season" style="background:#5A0A06">2025<small>final test — used once</small></div>
+ <div class="season" style="background:#5A0A06">2025<small>final test — held out</small></div>
 </div>""", unsafe_allow_html=True)
     kpis([("Train 2022–23", f"{O['partition laps']['train']:,}", f"{O['partition sessions']['train']} sessions · "
                                                                   f"{O['partition drivers']['train']} drivers"),
@@ -87,7 +87,7 @@ with t2:
 | **Training data** | 2022–2023: used to fit models and, inside it, the two season CV folds |
 | **Cross-validation folds** | train on one season, validate on the other (2023→2022, 2022→2023) — used for tuning and model comparison |
 | **Development validation** | 2024: a third, later season to check the chosen settings; used in the selection rule |
-| **Final test** | 2025: evaluated once, after the model was locked; never used for any decision |
+| **Final test** | 2025: held out until the model was locked; never used for any decision |
 | **Final model refit** | after selection, the locked configuration (default Random Forest) was refit on all development data 2022–2024 (1,899 laps), as is standard practice, before the single test evaluation |
 """)
     section("Partition sizes per circuit")
@@ -146,7 +146,7 @@ with t4:
 | First official look at test results | 19:49 UTC, in the first official full run with all decisions locked; a later re-execution gave identical test outputs |
 | Also disclosed | the §3.6.1 sanity checks (confidence interval, duplicate check, permutation test) were added after the first official test run; they are diagnostics and changed no model or choice |
 """)
-    st.markdown("The test season therefore still served as a single, final evaluation; the incident is disclosed in the "
+    st.markdown("The test season therefore never influenced a decision (strictly, its laps were evaluated more than once: this accidental run, the official run and an identical re-run); the incident is disclosed in the "
                 "notebook (§3.6 note), PROJECT_PROGRESS, DISCUSSION_QUESTIONS Q12 and the final audit.")
 evidence(nb="2.1, 2.4, 3.5", files=["docs/FINAL_AUDIT.md §3–4", "results/showcase/overview.json",
                                      "results/academic_review/appendix_fold_definition.csv"])

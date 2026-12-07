@@ -14,8 +14,8 @@ page_title("Chapter 14", "Final comparison & evaluation",
 qa("The single evaluation of the locked model on the 2025 test season, compared with baselines and the other "
    "development candidates.",
    "Only a season never used for any decision gives an honest estimate of performance on new data.",
-   "The default Random Forest (selected on 2022–2024 evidence) was refit on 2022–2024 and evaluated once on 620 "
-   "test laps (main notebook §3.5–3.6).",
+   "The default Random Forest (selected on 2022–2024 evidence) was refit on 2022–2024 and then evaluated on the 620 "
+   "test laps, with every decision locked beforehand (main notebook §3.5–3.6).",
    f"{TM['test_laps'] - TM['errors']}/{TM['test_laps']} correct — accuracy, macro precision, recall, F1 and ROC-AUC "
    "all 1.000.",
    "A perfect score on correlated laps from 7 sessions is strong evidence, but not a guarantee.")
@@ -28,7 +28,7 @@ kpis([("Selected model", ARTIFACT["model_name"], f"{ARTIFACT['stage']} settings"
 section("Evaluation stages")
 st.dataframe(R["stages"].style.format("{:.4f}"), width="stretch")
 st.markdown('<span class="note">Training accuracy = laps the model has seen (optimistic). Season CV and 2024 validation '
-            'were used to choose the model. The 2025 final test was evaluated once, after the model was locked.</span>',
+            'were used to choose the model. The 2025 final test was run only after the model was locked and was never used for a decision (evaluation history: Preprocessing &amp; Split page).</span>',
             unsafe_allow_html=True)
 
 section("Baselines and all candidates")

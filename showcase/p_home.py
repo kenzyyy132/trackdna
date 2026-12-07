@@ -74,7 +74,7 @@ kpis([("Circuits", "6", "supervised classes"),
       ("Clean laps", f"{D['clean_laps']:,}", f"{D['drivers']} drivers · {D['sessions']} sessions"),
       ("Features", f"{len(ARTIFACT['feature_names'])}", "23 statistics + 250 Circuit DNA"),
       ("Locked model", ARTIFACT["model_name"], f"{ARTIFACT['stage']} settings · trained 2022–2024"),
-      ("Final test 2025", f"{TM['test_laps'] - TM['errors']}/{TM['test_laps']}", "laps correct (evaluated once)")])
+      ("Final test 2025", f"{TM['test_laps'] - TM['errors']}/{TM['test_laps']}", "laps correct (locked model)")])
 callout("A perfect score on 620 test laps is <b>not</b> a guarantee. The laps come from only 7 sessions on 6 race "
         "weekends and are strongly correlated; see <b>Final Evaluation</b> and <b>Limitations &amp; Integrity</b> for "
         "the honest interpretation.", "red")

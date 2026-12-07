@@ -118,3 +118,26 @@ Its out-of-fold errors show it (Appendix §6). 18 of its 21 errors are 2023 Spa 
 
 **35. Did tuning help?**
 Hardly, because most candidates tie at the ceiling (14/24 KNN, 16/32 DT, 32/32 RF). For the Decision Tree, the CV-best setting (entropy) was even worse on 2024 (4 errors vs 1). With only 2 folds, tuning results are noisy, so our selection rule prefers the default when scores tie.
+
+## Data integrity (added 2026-12-07)
+
+**36. Did you use any dummy, synthetic or fake data?**
+Not in the ML system. Every training, validation and test lap, every demo lap and every chart comes from real F1 telemetry or is calculated from it. A repository-wide audit (`docs/REAL_DATA_AUDIT.md`) found one artificial item: a generated sine-wave lap used only by the unit tests. We replaced it with two real recorded laps. The "Dummy" rows in our results are scikit-learn's `DummyClassifier` baselines, evaluated on the real test laps; the app now calls them "Majority-class" and "Random-guess" baselines.
+
+**37. How can you prove your data is real?**
+We downloaded all 2,519 laps used by the model again from the original TracingInsights archive. Every one matches our raw files, and we store the SHA-256 checksum of each original file. Recomputing the features from that raw telemetry reproduces our processed table exactly. The manifest (`results/provenance/dataset_manifest.csv.gz`) gives the source URL of each of the 9,917 raw laps. Limit: this proves our files equal the archive, not that the unofficial archive equals the official F1 feed.
+
+**38. What does your model do with a lap from another circuit?**
+It still answers with one of the six. We tried a real 2024 Austrian GP qualifying lap: the answer was "Silverstone" with score 0.46. That is far below the lowest score on the 620 test laps (0.90), but we did not build or test a threshold, so we do not claim the score can detect unknown circuits. The app says this on the demo page and the Limitations page.
+
+**39. Was the 2025 test set really used only once?**
+Not strictly, and we disclose it. The test cell ran once by accident, with no output seen; then came the official run, and one re-run after adding text gave identical results (FINAL_AUDIT §3). On 2026-12-07 we re-ran the saved model on the same laps to reproduce the numbers. All model choices were locked before any test result was seen, and nothing was changed afterwards. Our requirements checklist marks this item PARTIAL instead of PASS.
+
+**40. Is 100 % too good to be true?**
+We checked it: no shared sessions or duplicate laps between development and test; test laps are not near-copies of training laps; shuffled labels give chance accuracy (0.166); the result reproduces from the saved model. It is plausible because each circuit has a fixed sequence of corners, and the 250 segment features capture where on the lap the car brakes and accelerates. With only whole-lap statistics, a depth-3 tree reaches 0.689. But 100 % on 620 laps from 7 sessions does not mean the model is never wrong. It covers six circuits, 2022–2025 cars and dry qualifying-type laps.
+
+**41. Which course requirements are not fully met?**
+Our checklist (71 rows) has 64 PASS, 2 PARTIAL and 1 UNVERIFIED; the other 4 rows do not apply. The PARTIAL items are: the test was evaluated more than once (Q39), and input validation cannot detect an unknown circuit (Q38). The UNVERIFIED item is the short demo video, which we must record ourselves.
+
+**42. Are you allowed to publish this data?**
+F1 data is © Formula One World Championship Ltd, and FastF1 and TracingInsights are unofficial. We found no open licence, so we do not redistribute the raw or cleaned telemetry (git-ignored, re-created with our script). The public repository holds derived features, 24 demo laps, a few example laps and metadata, for non-commercial academic use. If the rights holder objected, we would remove the published laps.

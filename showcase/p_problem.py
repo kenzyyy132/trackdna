@@ -37,7 +37,7 @@ with c2:
 1. Build a real lap-level telemetry dataset from public FastF1-processed data.
 2. Engineer a fixed-length *Circuit DNA* representation of a lap.
 3. Compare **KNN, Decision Tree and Random Forest** with season-aware validation (defaults, then GridSearchCV).
-4. Evaluate the locked model **once** on an unseen season (2025).
+4. Evaluate the locked model on an unseen season (2025) and make no decision based on it.
 5. Explain predictions with SHAP and deploy the model in this application.
 """)
     section("Why Machine Learning?")

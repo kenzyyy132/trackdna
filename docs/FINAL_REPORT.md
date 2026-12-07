@@ -7,7 +7,7 @@ Kenzy Amir Mahmoud (692400300) · Mohammad Mostafa Shalaby (692400135) · Group 
 
 ### Abstract
 
-We built a supervised classifier that identifies which of six Formula 1 circuits (Bahrain, Monaco, Monza, Silverstone, Spa-Francorchamps, Suzuka) a complete lap was driven on. It uses only the lap's car telemetry: speed, RPM, throttle, brake and gear along the lap. Real 2022–2025 F1 timing data (9,917 laps, 5.45 million telemetry samples) were cleaned with eight eligibility rules fixed in advance, giving 2,519 representative dry push laps. Each lap is converted to relative distance, resampled to 1,000 points and described by 273 features: 23 whole-lap statistics plus a "Circuit DNA" of 50 lap segments × 5 signals. K-Nearest Neighbors, a Decision Tree and a Random Forest were compared with leave-one-season-out cross-validation on 2022–2023 and validated on 2024. A default Random Forest was selected by a rule fixed in advance. On the untouched 2025 season, used once, it classified **620 of 620 laps correctly** (accuracy and macro F1 = 1.000; lap-level 95 % CI 0.994–1.000, optimistic because laps from the same session are not independent). Leakage, duplicate and permutation checks found no flaw in the evaluation. SHAP explanations show that the model relies on circuit-specific places in the lap, such as hairpins, chicanes and long straights. A Streamlit application makes the model usable with uploaded laps and explains each prediction.
+We built a supervised classifier that identifies which of six Formula 1 circuits (Bahrain, Monaco, Monza, Silverstone, Spa-Francorchamps, Suzuka) a complete lap was driven on. It uses only the lap's car telemetry: speed, RPM, throttle, brake and gear along the lap. Real 2022–2025 F1 timing data (9,917 laps, 5.45 million telemetry samples) were cleaned with eight eligibility rules fixed in advance, giving 2,519 representative dry push laps. Each lap is converted to relative distance, resampled to 1,000 points and described by 273 features: 23 whole-lap statistics plus a "Circuit DNA" of 50 lap segments × 5 signals. K-Nearest Neighbors, a Decision Tree and a Random Forest were compared with leave-one-season-out cross-validation on 2022–2023 and validated on 2024. A default Random Forest was selected by a rule fixed in advance. On the 2025 season, held out until the model was locked, it classified **620 of 620 laps correctly** (accuracy and macro F1 = 1.000; lap-level 95 % CI 0.994–1.000, optimistic because laps from the same session are not independent). Leakage, duplicate and permutation checks found no flaw in the evaluation. SHAP explanations show that the model relies on circuit-specific places in the lap, such as hairpins, chicanes and long straights. A Streamlit application makes the model usable with uploaded laps and explains each prediction.
 
 ---
 
@@ -65,7 +65,7 @@ Laps from the same session are strongly correlated, so a random split would over
 |---|---|---|---|---|
 | Training (+ season CV) | 2022–2023 | 1,231 | 14 | 25 |
 | Development validation | 2024 | 668 | 7 | 21 |
-| Final test (used once) | 2025 | 620 | 7 | 21 |
+| Final test (held out) | 2025 | 620 | 7 | 21 |
 
 Every session belongs to exactly one partition (checked). The 2025 data were excluded from EDA, feature selection and tuning.
 
@@ -157,7 +157,7 @@ The findings:
 * **Grid search.** All 88 candidates are listed in the appendix. Most of them tie at the ceiling: 14/24 KNN, 16/32 DT and 32/32 RF. The tuned Decision Tree is better in CV (0.9883) but worse on 2024 (4 errors vs 1). With only two folds, tuning results are noisy, and the appendix (§8) discusses this limitation.
 * **Season folds.** On the same laps, 5 random folds would have reported 0.9992 accuracy for the Decision Tree instead of 0.9794. Season folds are the stricter and more realistic test.
 
-## 9. Final evaluation on 2025 (used once)
+## 9. Final evaluation on 2025 (decisions locked before the test)
 
 | Metric | Value |
 |---|---|
@@ -185,7 +185,7 @@ Every circuit has precision and recall 1.000, and the confusion matrix is diagon
 
 The perfect score is therefore not explained by leakage. It is plausible because every circuit has a fixed and unique sequence of corners, and the six selected circuits differ strongly. The interval treats the 620 laps as independent, which they are not: a driver's laps in one session are near-identical, and all test laps come from 7 sessions on 6 weekends. Counting units instead of laps, the 95 % lower bound is 0.974 for 140 driver-sessions and only 0.59 for 7 sessions (`docs/FINAL_AUDIT.md` §9). The honest conclusion: no error was observed on a full new season, which is strong evidence for these six circuits, but not "never wrong", and the lap-level bound is optimistic.
 
-**Process integrity.** During development, one automated run of an unfinished notebook executed the test cell by accident (a guard that should stop development runs before the test section had not been installed). It computed predictions in memory and crashed in the next cell; nothing was printed, saved or viewed, and no decision changed. The sanity checks above were added after the first official test run; they are diagnostics and changed nothing. Full account: `docs/FINAL_AUDIT.md` §3.
+**Process integrity.** During development, one automated run of an unfinished notebook executed the test cell by accident (a guard that should stop development runs before the test section had not been installed). It computed predictions in memory and crashed in the next cell; nothing was printed, saved or viewed, and no decision changed. The sanity checks above were added after the first official test run; they are diagnostics and changed nothing. Full account: `docs/FINAL_AUDIT.md` §3. Strictly, the test laps were therefore evaluated more than once: the accidental unobserved run, the official run, and an identical re-run after adding text. On 2026-12-07 the saved model was run again on the same laps to reproduce the numbers (`src/reproduce_evaluation.py`: identical). No choice was made or changed after any test result; the requirements checklist marks this item PARTIAL.
 
 ## 10. Error analysis, reliability and robustness
 

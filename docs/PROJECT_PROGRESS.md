@@ -269,3 +269,10 @@ Newest entries at the bottom. Every entry records what was done, files touched, 
 - **Mobile:** 390 px viewport, home/demo/evaluation/requirements: no horizontal overflow, readable.
 - `pytest -q` → 59 passed.
 - **Next exact action:** commit/push; Priority 8 docs (STUDY_NOTES, DISCUSSION_QUESTIONS, FINAL_REPORT/README consistency); Priority 9 final fresh-clone test + live re-verification.
+
+## Checkpoint 21 — Priority 8: documentation consistency (2026-12-07)
+- STUDY_NOTES §15 (data integrity and provenance), test count 59; DISCUSSION_QUESTIONS Q36–Q42 (dummy data, proof of real data, unknown circuit, test used more than once, why 100 %, unmet requirements, data rights).
+- **Wording:** "test used once" / "evaluated once" is now "held out until the model was locked" / "decisions locked beforehand" in the app (home, problem, preprocessing, evaluation, limitations, conclusion), README, FINAL_REPORT (abstract, §9 title and table, process-integrity note) and CHATGPT_HANDOVER. Reason: strictly, the test laps were evaluated more than once (accidental unobserved run, official run, identical re-run, 2026-12-07 reproduction); none of these runs informed a decision. The incident disclosure itself is unchanged.
+- Main notebook unchanged (its own "used once" text is part of the locked, executed evidence; FINAL_AUDIT §3 and §16 give the precise account).
+- `pytest -q` → 59 passed.
+- **Next exact action:** commit/push → Priority 9: fresh clone in a temp folder + new venv, full tests, local app, live re-verification of all pages.

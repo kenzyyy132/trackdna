@@ -22,7 +22,7 @@ st.markdown(f"""
 - **Models:** KNN, Decision Tree and Random Forest, compared on 2 season folds, GridSearchCV (88 configurations) and the
   2024 season. Default RF, tuned RF and tuned KNN tied at 1.000; the pre-defined tie-break locked the **default Random
   Forest**. The Decision Tree was the least stable (one season-shifted threshold caused 18 of its 21 OOF errors).
-- **Final test (2025, evaluated once):** {TM['test_laps'] - TM['errors']}/{TM['test_laps']} laps correct — accuracy,
+- **Final test (2025, decisions locked beforehand):** {TM['test_laps'] - TM['errors']}/{TM['test_laps']} laps correct — accuracy,
   macro F1 and ROC-AUC 1.000.
 - **Explanations:** SHAP shows the model relies mainly on segment speed, gear and throttle at specific lap positions.
 """)

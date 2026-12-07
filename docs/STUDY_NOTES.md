@@ -65,7 +65,7 @@ Why it matters: with only the 23 statistics the Decision Tree reaches 0.916 macr
   - **Why not 5 random folds?** On the same laps, random folds give the Decision Tree 0.9992 accuracy instead of 0.9794. With random folds the model has already seen laps of the "new" season, so the score measures memory, not generalisation (Appendix §4.2).
   - **Price of 2 folds:** a mean of 2 numbers, and an SD that is just half their difference. It is not a confidence interval, and many tuning candidates tie (Appendix §8).
 - **Out-of-fold (OOF) predictions** (`cross_val_predict`): every training lap is predicted once by a model that did not see its season. This allows error analysis before the test. OOF errors: KNN 2, Decision Tree 21 (18 are 2023 Spa laps called Suzuka), Random Forest 0.
-- **Test set used once:** the model and all choices were locked before 2025 was evaluated. Using the test set to choose would make its score optimistic.
+- **Test set never used for a decision:** the model and all choices were locked before 2025 was evaluated. Using the test set to choose would make its score optimistic. (Strictly, the test laps were evaluated more than once — see DISCUSSION_QUESTIONS Q39 — but never to choose anything.)
 - **Refit on 2022–2024** before the test: standard practice — more data, same locked configuration.
 
 ## 7. Preprocessing
@@ -151,4 +151,13 @@ Why it is still plausible: each circuit has a fixed, unique sequence of corners.
 - **`predict_lap()`** (`src/predict.py`): validate → extract features → check feature order → `predict_proba`. Used by the app and the tests.
 - **Streamlit:** Python framework for data apps. `@st.cache_resource` loads the model once; `st.session_state` remembers the Blind Circuit Challenge between clicks; `st.file_uploader` reads the CSV.
 - **Input validation:** missing columns, text, out-of-range values, too short/long or gaps → a friendly message instead of a crash.
-- **Tests:** `pytest` (29 tests), including Streamlit's `AppTest` that clicks the buttons of the real app.
+- **Tests:** `pytest` (59 tests since 2026-12-07; the feature tests use real recorded laps, not generated data), including Streamlit's `AppTest` that clicks the buttons of the real app.
+
+## 15. Data integrity and provenance (checked 2026-12-07)
+
+- **No dummy data in the ML system.** Training, validation, test, demo laps and app charts are real F1 telemetry or calculations on it. The only generated data was a sine-wave lap in the unit tests; it was replaced by two real laps (`tests/fixtures/`). "Dummy" in the notebook means scikit-learn's `DummyClassifier`: a chance-level baseline evaluated on the real test laps (`docs/REAL_DATA_AUDIT.md`).
+- **Provenance chain:** F1 live timing → FastF1 (merges and interpolates channels; `Distance` = speed integrated over time) → TracingInsights archive (one JSON file per lap) → `src/collect_data.py` → `data/raw/`.
+- **Proof that the data is real:** `src/build_provenance_manifest.py --remote` downloaded all 2,519 used laps again from the archive. All match, the SHA-256 of every original file is stored, and re-extracting the features reproduces the processed table exactly (difference 0.0). `results/provenance/dataset_manifest.csv.gz` lists every one of the 9,917 raw laps with its URL, eligibility and partition.
+- **Reproduced result:** `src/reproduce_evaluation.py` re-runs the saved model: 620/620, identical predictions, all metrics 1.000. This repeats the same test; it is not new evidence.
+- **Closed set:** a real 2024 Austrian GP lap is classified as "Silverstone" (score 0.46). The model cannot say "unknown".
+- **Sampling rate:** resampling to 1,000 points reduces, but does not remove, the effect of the telemetry rate. With a third of the readings, single segments in braking zones moved by up to 20 km/h on a real Spa lap; the lap average moved by less than 0.1 km/h.

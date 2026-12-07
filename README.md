@@ -9,7 +9,7 @@ TRACK DNA identifies **which of six Formula 1 circuits** a complete lap was driv
 | Data | real 2022–2025 F1 qualifying telemetry (FastF1 data, TracingInsights archive) — 2,519 clean laps |
 | Features | "Circuit DNA": 50 lap segments × 5 signals + 23 lap statistics = 273 features |
 | Models | K-Nearest Neighbors, Decision Tree, Random Forest (selected: Random Forest, default settings) |
-| Evaluation | train 2022–2023 · validate 2024 · **final test 2025, used once** |
+| Evaluation | train 2022–2023 · validate 2024 · **final test 2025, held out until the model was locked** |
 | Result | **2025 test: 620/620 laps correct — accuracy 1.000, macro F1 1.000** (lap-level 95 % CI 0.994–1.000; laps are not independent, see `docs/FINAL_AUDIT.md` §9) |
 | Explainability | SHAP TreeExplainer — global and local |
 | App | Streamlit dashboard: Race Control, Blind Circuit Challenge, Circuit Lab, Model Performance, Explainable AI, About |
@@ -136,7 +136,7 @@ Invalid files (missing columns, text values, out-of-range values, too short/long
 |---|---|---|
 | Season CV 2022–2023 (2 folds) | 1.000 | 1.000 |
 | Development validation 2024 | 1.000 | 1.000 |
-| **Final test 2025 (once)** | **1.000** | **1.000** |
+| **Final test 2025 (held out)** | **1.000** | **1.000** |
 | Baseline: most frequent class | 0.142 | 0.041 |
 | Baseline: depth-3 tree on lap statistics | 0.689 | 0.556 |
 

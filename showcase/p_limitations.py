@@ -49,7 +49,7 @@ with c2:
 - Split by season decided **before EDA**; eligibility rules fixed before modelling (EXPERIMENT_LOG E0).
 - Selection rule written **before** tuning; ties broken in favour of defaults.
 - No metadata, position, lap time or absolute distance among the features (schema assertions, permutation test).
-- 2025 test evaluated once with locked decisions; results saved and verified (620/620, FINAL_AUDIT §8).
+- 2025 test evaluated with locked decisions (evaluation history disclosed below); results saved and verified (620/620, FINAL_AUDIT §8).
 - Post-test material (robustness, SHAP, appendix) is descriptive and changed no model or choice.
 """)
     callout("<b>Evaluation-history disclosure.</b> On 2026-12-05 a development run executed the 2025 test cell once by "
