@@ -300,3 +300,4 @@ Newest entries at the bottom. Every entry records what was done, files touched, 
 - **Claims corrected:** "no open licence" and "derived data only" (README, app Dataset Explorer and Limitations, FINAL_REPORT §2.1 and §13, DISCUSSION Q42, new Q43, checklist licence row). Limitations now says the 2026 cars are untested.
 - `pytest -q` → 60 passed. Original 2025 results unchanged (hash-checked).
 - **Open for the team:** ask the instructor and/or F1 (brandprotection@f1.com) about the data terms; record the demo video.
+- **Published and verified (Checkpoint 23):** commit `645402f` pushed (fast-forward). Fresh clone: provenance and freeze tests 5/5 pass, so the line-ending-independent hashes hold. Live app serves `645402f`: 20/20 pages, 0 page errors; the Dataset Explorer shows the new terms wording and Limitations lists the 2026 cars as untested. URLs unchanged.
