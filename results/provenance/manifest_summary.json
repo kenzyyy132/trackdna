@@ -1,0 +1,52 @@
+{
+  "found": {
+    "raw laps": 9917,
+    "clean laps": 2519,
+    "train": 1231,
+    "validation": 668,
+    "test": 620,
+    "features": 273
+  },
+  "documented": {
+    "raw laps": 9917,
+    "clean laps": 2519,
+    "train": 1231,
+    "validation": 668,
+    "test": 620,
+    "features": 273
+  },
+  "checks": {
+    "documented counts reproduced": true,
+    "re-extracted lap set == processed lap set": true,
+    "partitions == processed table": true,
+    "feature values reproduced (max abs diff < 1e-6)": true,
+    "every clean lap has a telemetry URL and rows": true,
+    "every clean lap matches the original archive": true
+  },
+  "max_abs_feature_diff": 0.0,
+  "eligible_laps": 2521,
+  "rejected_by_telemetry_checks": [
+    [
+      "2024_Monaco_Qualifying_ALB_28",
+      "rejected: no telemetry"
+    ],
+    [
+      "2024_Suzuka_Qualifying_MAG_2",
+      "rejected: no telemetry"
+    ]
+  ],
+  "first_failed_rule_counts": {
+    "has_lap_time": 3013,
+    "none (eligible)": 2521,
+    "not_pit_lap": 2380,
+    "push_lap": 1077,
+    "slick_tyres": 597,
+    "green_flag": 156,
+    "not_deleted": 115,
+    "no_rain": 56,
+    "accurate_timing": 2
+  },
+  "sessions": 32,
+  "sessions_with_clean_laps": 28,
+  "created_utc": "2026-12-07T17:33:53+00:00"
+}

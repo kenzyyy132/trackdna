@@ -345,3 +345,29 @@ The word "probability" is used only in negations.
 
 ## 15. Addendum 2026-12-07 — real-data audit
 A repository-wide and live-app search for dummy, synthetic or fabricated data found no artificial data in training, validation, testing, evaluation or the app's results. Three issues were fixed: synthetic unit-test fixtures (replaced by real laps), the label "(Dummy)" for scikit-learn baselines on the live Final Evaluation page (relabelled), and "simulated part-laps" (reworded: they are cut from real laps). The live demo no longer shows a previous lap's prediction after the input changes. All 36 published telemetry items match the original TracingInsights archive. On real laps, resampling reduces but does not remove sampling-rate dependence. The earlier sections are unchanged. Full record: `docs/REAL_DATA_AUDIT.md`.
+
+## 16. Addendum 2026-12-07 — independent re-verification (provenance, leakage, 100 % result)
+Nothing below changed the model, its parameters, the selection rules or any saved result.
+
+**Provenance** (`docs/DATASET_PROVENANCE.md`): all documented counts reproduce exactly (9,917 → 2,519; 1,231 / 668 / 620; 273 features). Every one of the 2,519 used laps was downloaded again from the TracingInsights archive and matches the local raw data. Re-extracting the features reproduces `lap_features.csv.gz` exactly (max difference 0.0).
+
+**Leakage, re-checked on the data** (in addition to §4):
+
+| Check | Result |
+|---|---|
+| sessions / events (season + circuit) in more than one partition | 0 / 0 |
+| duplicate LapIds; duplicate feature rows; feature rows shared by dev and test | 0; 0; 0 |
+| nearest-neighbour distance (standardised): test → nearest dev lap vs dev → nearest other dev lap | median 4.95 vs 4.13; minimum test distance 2.27 → no test lap is a copy of a development lap |
+| final pipeline's imputer statistics | equal the medians of the 1,899 laps of 2022–2024 → preprocessing never saw 2025 |
+| model inputs | 273 telemetry-derived features only; no circuit, driver, team, session, file, lap id, timestamp, GPS, lap time or absolute length |
+
+**100 % result reproduced** (`src/reproduce_evaluation.py` → `results/reproduction/`). This re-runs the saved model on the same 620 laps; it is **not** a new independent test:
+- the model SHA-256 is recorded; 620/620 predictions equal `results/test_predictions.csv`; accuracy, macro precision/recall/F1 and macro ROC-AUC are all 1.000, as in `final_metrics.json`; the confusion matrix is diagonal;
+- lowest top score 0.90 (no lap below 0.6);
+- the 3 baselines are re-fitted identically: majority class 0.142, random guess 0.192, depth-3 tree on the 23 statistics 0.689;
+- shuffled-label check on development data: 0.166 (chance 1/6);
+- per session: 7/7 test sessions at 100 % (48–132 laps each); unseen 2025 drivers (ANT, BEA, BOR, DOO, HAD): 123/123.
+
+**Why the score is so high, and what it does not mean.** The six circuits have very different, fixed layouts. A maximum-attack qualifying lap traces almost the same speed/gear/brake profile along relative distance every time, so the 250 segment features act as a circuit "barcode". Whole-lap statistics alone separate the circuits less well (depth-3 tree 0.689 on test; 2024 macro F1 0.916–0.990 for the three algorithms). The 100 % is a closed-set result for **these six circuits, 2022–2025 cars and qualifying-type dry laps**. It does not show that every future lap will be correct. In particular, it does not cover other circuits (always assigned to one of the six), wet or partial laps, or new car regulations. The 620 laps come from only 7 sessions, so the lap-level confidence interval overstates the independent evidence (§9).
+
+**No methodological flaw requiring a new test was found**, so no correction or re-evaluation was made. A genuinely new external test would need new data, for example 2026 laps (new regulations, so also a domain shift). It was not run.

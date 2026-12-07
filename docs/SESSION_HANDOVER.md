@@ -24,7 +24,7 @@ Two CS students' final ML project: classify which of 6 F1 circuits (Bahrain, Mon
 | `src/build_showcase_data.py` | creates `results/showcase/` (dev-only samples/profiles/EDA, verified cleaning counts) — run after the notebook |
 | `assets/circuits/`, `docs/ASSET_CREDITS.md` | licensed circuit photos/maps and their credits |
 | `assets/team/team.json` | team names/IDs/course — empty values show placeholders; put illustrations next to it |
-| `tests/` | pytest (55 tests, incl. every app page and the appendix/app/CSV wording check); `tests/fixtures/` = 2 real archived laps |
+| `tests/` | pytest (58 tests, incl. every app page and the appendix/app/CSV wording check); `tests/fixtures/` = 2 real archived laps |
 | `docs/FINAL_AUDIT.md` | final audit: evidence, incident timeline, fixes, limitations, verdict |
 | `docs/ACADEMIC_REVIEW.md` + `src/academic_review_cv.py` | comparison with Task 2/3 techniques (56 items: 52 Correct, 4 N/A); per-fold CV and grid evidence (dev data only) in `results/academic_review/`; §9 = appendix summary |
 

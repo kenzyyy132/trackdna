@@ -219,7 +219,7 @@ results/                    final metrics, predictions, SHAP tables, figures/, a
 data/processed/lap_features.csv.gz   2,519 × 281 (273 features + 8 metadata)
 data/samples/               24 real 2025 test laps for the demo
 assets/                     circuit_outlines.csv, circuits/ (CC BY-SA photos + maps), team/team.json
-tests/                      pytest: 53 tests (features, model, SHAP, demo flows, every page renders)
+tests/                      pytest: 58 tests (features, model, SHAP, demo flows, every page renders)
 docs/                       FINAL_REPORT, FINAL_AUDIT, STUDY_NOTES, DISCUSSION_QUESTIONS, REQUIREMENTS_CHECKLIST,
                             DATA_DICTIONARY, EXPERIMENT_LOG, ACADEMIC_REVIEW, ASSET_CREDITS, PROJECT_PROGRESS,
                             SESSION_HANDOVER, this file
@@ -242,7 +242,7 @@ docs/                       FINAL_REPORT, FINAL_AUDIT, STUDY_NOTES, DISCUSSION_Q
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 .venv\Scripts\python.exe -m streamlit run app.py      # http://localhost:8501
-.venv\Scripts\python.exe -m pytest -q                 # 53 tests
+.venv\Scripts\python.exe -m pytest -q                 # 58 tests
 ```
 
 The app needs only the files in the repository: model, results, `data/processed`, `data/samples`, assets. Re-running the notebook needs the raw data (`src/collect_data.py`, ~20 min, ~120 MB).

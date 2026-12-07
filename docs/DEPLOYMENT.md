@@ -4,7 +4,7 @@ The app is a **Streamlit** app (`app.py`). It needs a host that keeps a Python s
 
 **Vercel cannot run it.** Vercel serves static sites and short serverless functions, so Streamlit would not work there.
 
-**Checked on 2026-12-06:** a fresh clone of the repository passes all 53 tests, including every app page. Everything the app needs is in the repo:
+**Checked on 2026-12-06** (53 tests then; 58 since 2026-12-07): a fresh clone of the repository passes all tests, including every app page. Everything the app needs is in the repo:
 - the model;
 - `results/`;
 - `data/processed` and `data/samples`;

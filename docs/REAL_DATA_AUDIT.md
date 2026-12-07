@@ -45,7 +45,7 @@ No hardcoded predictions, no random fallback telemetry and no placeholder result
 
 This extends the independent check by ChatGPT (lap_01–03), which this audit confirms, to all 36 published telemetry items. One archive quirk: the 2025 Spa Sprint Qualifying folder is spelled with a space (`Sprint Qualifying`) while our LapId drops it. The script tries both spellings, as `collect_data.py` does.
 
-**Not yet covered here** (Priority 3): tracing all 2,519 processed laps in `data/processed/lap_features.csv.gz` back to raw telemetry and recomputing their features. This is the next task.
+**Extended after publication (Priority 3):** all 2,519 processed laps were traced back to the archive and their features recomputed — see `docs/DATASET_PROVENANCE.md`.
 
 ## 4. Finding exposed by the real-data tests
 With the synthetic sine lap, the test "resampling is sampling-rate independent" passed with every segment mean speed within ±2 km/h. On real laps, keeping every 3rd reading changes:
@@ -71,14 +71,21 @@ So resampling *reduces* the sampling-rate dependence but does not remove it. The
 | Item | Status |
 |---|---|
 | GitHub repository | https://github.com/kenzyyy132/trackdna (branch `main`, URL unchanged) |
-| Commit with these corrections | *filled in after the push, see §9* |
+| Commit with these corrections | `9367573` (`93675738539fa8f8ff77424bc43a0008b647eb67`), pushed as a fast-forward from `58d3638`, no history rewrite |
 | Streamlit app | https://machine-project.streamlit.app/ (URL unchanged) |
-| Live verification | *filled in after redeployment, see §9* |
+| Live verification | **verified 2026-12-07** (§9) |
 
 ## 9. Publication record
-*(updated after the push and the live check)*
+- **GitHub:** `git ls-remote origin main` showed `93675738…`. Raw files fetched from `raw.githubusercontent.com/kenzyyy132/trackdna/9367573/…` contain the new labels; `tests/test_features.py` on `main` no longer contains `synthetic_lap`.
+- **Streamlit Community Cloud:** the app redeployed automatically from `main` after the push. Deployment logs and the reboot button need the owner's login at share.streamlit.io, so they were **not inspected**. The served version was verified from outside instead:
+  - before the push (2026-12-07), the live app (woken from sleep) showed "Most frequent class (Dummy)" and "simulated part-laps";
+  - after the push, a headless browser visited all **20/20** pages with no exceptions. The new caption ("…random-guess baselines are scikit-learn DummyClassifier rules…"), the demo provenance note and the "cut from real 2022–2024 laps" wording are present, and the old labels are gone;
+  - live interaction check, **10/10**: sample-lap prediction; switching to Upload CSV clears the old result; CSV upload A → prediction; uploading B clears A's result → prediction; switching back clears it; Blind Challenge ask + reveal; 0 page exceptions.
+- **URLs unchanged:** https://github.com/kenzyyy132/trackdna and https://machine-project.streamlit.app/.
+- **Follow-up (same day, Priority 3/5):** all 2,519 used laps were checked against the original archive (2,519/2,519 match) and the full manifest was built (`docs/DATASET_PROVENANCE.md`). The locked evaluation was reproduced independently (`results/reproduction/`).
 
 ## 10. Remaining limitations
-- The full dataset provenance (2,519 processed laps) and feature re-extraction are Priority 3 and not yet done.
+- Full dataset provenance and feature re-extraction: done after publication, see `docs/DATASET_PROVENANCE.md` (2,519/2,519 laps match the archive; features reproduced exactly).
+- Streamlit Cloud deployment logs were not inspected (owner login needed); the live version was verified from outside.
 - The provenance check proves that the published files equal the TracingInsights archive. It cannot prove that the archive itself equals the official F1 timing feed: TracingInsights and FastF1 are unofficial.
 - The app's text summaries contain some hardcoded numbers (for example CV means). The ones spot-checked match the saved CSVs; a full page-by-page check is part of Priority 7.

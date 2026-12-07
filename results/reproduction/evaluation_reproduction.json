@@ -1,0 +1,159 @@
+{
+  "model_sha256": "1e18d245802cb5af7bd008f2674e701fe7c52fccc81396adf3a1a64b8e4c88cc",
+  "model": "Random Forest (Default)",
+  "test_laps": 620,
+  "metrics": {
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "roc_auc_ovr_macro": 1.0,
+    "correct": 620,
+    "errors": 0
+  },
+  "per_class": {
+    "Bahrain": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "laps": 76
+    },
+    "Monaco": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "laps": 132
+    },
+    "Monza": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "laps": 99
+    },
+    "Silverstone": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "laps": 88
+    },
+    "Spa-Francorchamps": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "laps": 131
+    },
+    "Suzuka": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "laps": 94
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Bahrain",
+      "Monaco",
+      "Monza",
+      "Silverstone",
+      "Spa-Francorchamps",
+      "Suzuka"
+    ],
+    "matrix": [
+      [
+        76,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        132,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        99,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        88,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        131,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        94
+      ]
+    ]
+  },
+  "matches_saved": {
+    "predictions == results/test_predictions.csv": true,
+    "top scores == saved (rounded to 2 decimals)": true,
+    "metrics == results/final_metrics.json": true
+  },
+  "score_margins": {
+    "min top score": 0.9,
+    "laps with top score < 0.6": 0,
+    "median top score": 1.0
+  },
+  "baselines": {
+    "Most frequent class (Dummy)": {
+      "accuracy": 0.14193548387096774,
+      "macro_f1": 0.04143126177024482,
+      "saved_accuracy": 0.14193548387096774,
+      "matches_saved": true
+    },
+    "Stratified random guess (Dummy)": {
+      "accuracy": 0.19193548387096773,
+      "macro_f1": 0.1891662819010581,
+      "saved_accuracy": 0.19193548387096773,
+      "matches_saved": true
+    },
+    "Decision Tree depth 3, statistical features": {
+      "accuracy": 0.6887096774193548,
+      "macro_f1": 0.5557527332681756,
+      "saved_accuracy": 0.6887096774193548,
+      "matches_saved": true
+    }
+  },
+  "shuffled_label_check_2024": {
+    "accuracy": 0.1661676646706587,
+    "chance (1/6)": 0.16666666666666666
+  },
+  "sessions_in_test": 7,
+  "unseen_drivers": {
+    "drivers": [
+      "ANT",
+      "BEA",
+      "BOR",
+      "DOO",
+      "HAD"
+    ],
+    "laps": 123,
+    "accuracy": 1.0
+  },
+  "all_checks_pass": true
+}

@@ -109,7 +109,7 @@ python src\build_showcase_data.py
 
 It writes `results/showcase/` (cleaning counts — checked against the documented 9,917 → 2,519 — column profiles, small development samples, VIF). No model is trained or evaluated.
 
-**Step 4 — tests:** `python -m pytest -q` (53 tests: feature extraction, invalid inputs, lap-completeness check, saved model, SHAP additivity, the demo and blind-challenge flows, hidden labels before prediction, the 273-feature catalogue, and every one of the 20 app pages rendering without an exception).
+**Step 4 — tests:** `python -m pytest -q` (58 tests, on real recorded laps — no synthetic data: feature extraction, invalid inputs, lap-completeness check, saved model, SHAP additivity, the demo and blind-challenge flows, hidden labels before prediction, the 273-feature catalogue, and every one of the 20 app pages rendering without an exception).
 
 ## 4. Launch the app
 
@@ -140,7 +140,7 @@ Invalid files (missing columns, text values, out-of-range values, too short/long
 | Baseline: most frequent class | 0.142 | 0.041 |
 | Baseline: depth-3 tree on lap statistics | 0.689 | 0.556 |
 
-Feature engineering matters: with whole-lap statistics only, the Decision Tree reaches 0.916 macro F1 on 2024; with the Circuit DNA segments 0.998. Robustness checks (new drivers, half sampling rate, sensor noise, 431 wet laps from training-season events) all stayed at 1.000; they are descriptive and limited (see `docs/FINAL_AUDIT.md` §11). A perfect score was checked for leakage (no shared sessions or duplicate laps; label-permutation test → chance level).
+Feature engineering matters: with whole-lap statistics only, the Decision Tree reaches 0.916 macro F1 on 2024; with the Circuit DNA segments 0.998. Robustness checks (new drivers, half sampling rate, sensor noise, 431 wet laps from training-season events) all stayed at 1.000; they are descriptive and limited (see `docs/FINAL_AUDIT.md` §11). A perfect score was checked for leakage (no shared sessions or duplicate laps; label-permutation test → chance level) and reproduced independently from the saved model (`src/reproduce_evaluation.py`, FINAL_AUDIT §16).
 
 **Limitations:** only six known circuits (no "unknown" class); mostly qualifying laps; the 620 test laps come from 7 sessions, so the lap-level confidence interval is optimistic; completeness of an uploaded lap can only partly be checked; scores are vote shares, not calibrated probabilities. See `docs/FINAL_REPORT.md` and `docs/FINAL_AUDIT.md`.
 
@@ -152,6 +152,9 @@ Feature engineering matters: with whole-lap statistics only, the Decision Tree r
 | `docs/STUDY_NOTES.md` | every concept explained simply, for the oral discussion |
 | `docs/DISCUSSION_QUESTIONS.md` | likely examiner questions with answers based on our results |
 | `docs/REQUIREMENTS_CHECKLIST.md` | course requirements → implementation → evidence |
+| `docs/REAL_DATA_AUDIT.md` | 2026-12-07 audit: no dummy/synthetic data; published laps checked against the original archive |
+| `docs/DATASET_PROVENANCE.md` | full provenance: all 2,519 laps traced to the TracingInsights archive, features reproduced exactly; manifest in `results/provenance/` |
+| `docs/REPRODUCIBILITY.md` | how to reproduce everything, with or without the raw data |
 | `docs/FINAL_AUDIT.md` | final academic/technical audit: requirement evidence, leakage audit, test-cell incident, issues and fixes |
 | `docs/ACADEMIC_REVIEW.md` | comparison with the Task 2/Task 3 reference notebooks and the requirements PDF (56 items) |
 | `notebooks/TRACK_DNA_Academic_Appendix.ipynb` | per-fold CV, mean ± SD, train–validation gaps, out-of-fold error analysis, full GridSearchCV tables, exploratory LR/SVM (development data only) |
