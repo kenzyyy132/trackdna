@@ -84,6 +84,14 @@ So resampling *reduces* the sampling-rate dependence but does not remove it. The
 - **URLs unchanged:** https://github.com/kenzyyy132/trackdna and https://machine-project.streamlit.app/.
 - **Follow-up (same day, Priority 3/5):** all 2,519 used laps were checked against the original archive (2,519/2,519 match) and the full manifest was built (`docs/DATASET_PROVENANCE.md`). The locked evaluation was reproduced independently (`results/reproduction/`).
 
+### Final verification (Priority 9, 2026-12-07, commit `e6baaea`)
+- **Fresh clone** of `main` into an empty folder, new Python 3.13 venv, `pip install -r requirements.txt`: **59 tests passed**. `src/reproduce_evaluation.py` runs without the raw data (620/620).
+- **Live app** (https://machine-project.streamlit.app/) serves `e6baaea`. 20/20 pages load with 0 page exceptions. No "(Dummy)", "simulated part-laps" or "evaluated once" text remains. The Requirements page shows the real statuses (64 PASS, 2 PARTIAL, 4 N/A, 1 UNVERIFIED). Checks passed:
+  - interaction check 10/10;
+  - invalid uploads (binary, empty, missing column, half lap, out-of-range) → friendly errors;
+  - a real 2024 Austrian GP lap → "Silverstone" 0.46 with the closed-set note.
+- Commits of this audit, in order: `9367573` (Priority 1), `6b0e84d` (Priorities 3 and 5), `6bb8656` (Priority 6), `5eb4306` (Priority 7), `e6baaea` (Priority 8), plus the final documentation commit that follows it.
+
 ## 10. Remaining limitations
 - Full dataset provenance and feature re-extraction: done after publication, see `docs/DATASET_PROVENANCE.md` (2,519/2,519 laps match the archive; features reproduced exactly).
 - Streamlit Cloud deployment logs were not inspected (owner login needed); the live version was verified from outside.

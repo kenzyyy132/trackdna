@@ -40,6 +40,13 @@ Two CS students' final ML project: classify which of 6 F1 circuits (Bahrain, Mon
 ## Current state / exact next step
 **Complete and audited** (Checkpoint 7, `docs/FINAL_AUDIT.md`), academic appendix added (Checkpoint 9), the GUI turned into a 20-page **academic showcase** (Checkpoint 10), and the last appendix/app inconsistency resolved (Checkpoint 11: the N = 20 row of Appendix §2 now matches `results/feature_set_comparison.csv`; wording only, appendix not re-executed). The model and all evaluation files are unchanged (SHA-256 checked); 53 tests pass; all pages were checked in a browser. No known inconsistency between notebooks, docs and app remains. Checkpoint 12: team details filled in, CSS/SVG/Plotly animations added, `docs/CHATGPT_HANDOVER.md` written for the teammate (Part 2), and the project pushed to the private GitHub repo `kenzyyy132/trackdna` (branch `main`). Vercel cannot host Streamlit; use Streamlit Community Cloud (see the handover §10). Checkpoint 13: race-start loading screen (`intro_overlay()`). Checkpoint 14: 3D car showroom on the home page (Sketchfab embed, CC BY 4.0). All pushed to `kenzyyy132/trackdna` (main). Checkpoint 15: fresh clone passes all 53 tests; deployment steps in `docs/DEPLOYMENT.md` (Streamlit Community Cloud). Checkpoint 16: the GitHub repo is now **public** (team decision); raw/cleaned telemetry and References/ are still excluded. Never commit them.
 **Checkpoint 17 (2026-12-07): real-data audit** — see `docs/REAL_DATA_AUDIT.md`. A new instruction set (Priorities 1–9) authorises commits, pushes and redeploys of the existing repo/app; the URLs stay unchanged and history is never rewritten. Progress per priority is in the last checkpoint of `docs/PROJECT_PROGRESS.md`. New: `src/verify_provenance.py`, `tests/fixtures/` (real laps, no synthetic data).
+**Checkpoints 18–22 (2026-12-07): Priorities 1–9 of the real-data / integrity instruction set are complete and verified live.** Results:
+- no dummy data in the ML system (`docs/REAL_DATA_AUDIT.md`);
+- full provenance: 2,519/2,519 laps match the archive, features reproduced exactly (`docs/DATASET_PROVENANCE.md`, `results/provenance/`);
+- evaluation reproduced (`results/reproduction/`, FINAL_AUDIT §16);
+- requirements checklist with real statuses: 64 PASS, 2 PARTIAL, 4 N/A, 1 UNVERIFIED (demo video);
+- QA (Checkpoint 20); fresh clone passes 59 tests; live app verified.
+New scripts: `src/verify_provenance.py`, `src/build_provenance_manifest.py`, `src/reproduce_evaluation.py`, `src/check_invalid_combinations.py`. How to re-run: `docs/REPRODUCIBILITY.md`.
 Remaining work belongs to the team:
 - optional: add the course name in `assets/team/team.json`;
 - record the demo (script in FINAL_REPORT Appendix B).

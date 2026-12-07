@@ -276,3 +276,16 @@ Newest entries at the bottom. Every entry records what was done, files touched, 
 - Main notebook unchanged (its own "used once" text is part of the locked, executed evidence; FINAL_AUDIT §3 and §16 give the precise account).
 - `pytest -q` → 59 passed.
 - **Next exact action:** commit/push → Priority 9: fresh clone in a temp folder + new venv, full tests, local app, live re-verification of all pages.
+
+## Checkpoint 22 — Priority 9: final verification and publication (2026-12-07)
+- **Fresh clone** of `main` (commit `e6baaea`) into an empty folder; new Python 3.13 venv; `pip install -r requirements.txt` OK; `pytest -q` → **59 passed**; `src/reproduce_evaluation.py` works without the raw data.
+- **Live app** (https://machine-project.streamlit.app/, same URL) serves `e6baaea`:
+  - 20/20 pages, 0 page exceptions; no stale labels;
+  - Requirements page 64 PASS / 2 PARTIAL / 4 N/A / 1 UNVERIFIED; XAI bias note present;
+  - demo interactions 10/10; invalid uploads give friendly errors; unsupported-circuit note shown.
+- **GitHub** https://github.com/kenzyyy132/trackdna, `main`, fast-forward pushes only (no history rewrite). Audit commits: `9367573`, `6b0e84d`, `6bb8656`, `5eb4306`, `e6baaea`, then this documentation commit.
+- **Not done / blockers:**
+  - Streamlit Cloud deployment logs were not inspected (owner login at share.streamlit.io); the live version was verified from outside instead;
+  - the **short demo video** is still to be recorded by the team (script: FINAL_REPORT Appendix B), the only UNVERIFIED requirement;
+  - optional: a genuinely new external test (for example 2026 laps, new regulations) was not run.
+- **Unchanged throughout:** model (SHA-256 `1e18d245…`), all evaluation results, both notebooks, `data/processed`, `data/samples`.
