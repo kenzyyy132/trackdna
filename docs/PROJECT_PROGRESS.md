@@ -330,3 +330,8 @@ Newest entries at the bottom. Every entry records what was done, files touched, 
 - Browser check (local, Playwright): 19 groups, 33/33 figures, 192 code blocks, 0 exceptions, 0 error or warning boxes; checked at 1400 px and 400 px (mobile).
 - **Unchanged:** model, schema, partitions, selection rule, 2025 results, notebooks (hash-checked). No new algorithm, no 2026 experiment.
 - **Mandatory requirements still open:** only the short demo video (team task; instructions written). Team items: Colab link, data-terms question to the instructor.
+- **Published and verified (Checkpoint 24):** commit `ee30596` pushed (fast-forward). Live https://machine-project.streamlit.app/ml-notebook was served on the first check:
+  - 19 groups, 192 code blocks, 33/33 figures loaded, 0 exceptions, 0 error boxes, 0 browser page errors;
+  - "Verified on page load … 620/620 correct" and the live-prediction match are shown;
+  - the Colab button shows "link pending".
+  - URLs unchanged. **Development frozen.**
